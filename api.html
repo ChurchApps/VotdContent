@@ -123,7 +123,7 @@
             <!-- Query Parameters -->
             <div class="api-card">
               <h3 class="mb-3"><i class="bi bi-question-circle"></i> Viewer &amp; Download Query Parameters</h3>
-              <p class="text-muted">Base URL: <code>https://churchapps.github.io/VotdContent/v2/</code></p>
+              <p class="text-muted">Base URL: <code>https://votd.org/v2/</code></p>
               <div class="table-responsive">
                 <table class="table table-sm align-middle mb-0">
                   <thead>
@@ -192,7 +192,7 @@
             <div class="api-card">
               <h3 class="mb-3"><i class="bi bi-code-slash"></i> Public JavaScript Module</h3>
               <p class="text-muted">Import <code>v2/votd.js</code> directly in any browser app to fetch verses and render images on the fly:</p>
-<pre><code>import { getDay, getVotd, renderVotd } from "https://churchapps.github.io/VotdContent/v2/votd.js";
+<pre><code>import { getDay, getVotd, renderVotd } from "https://votd.org/v2/votd.js";
 
 // 1. Get today's verse (or pass { day: 1, lang: "en", translation: "net" })
 const votd = await getVotd();
@@ -255,7 +255,7 @@ document.body.appendChild(canvas);</code></pre>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
   <script type="module">
-    const base = new URL("./v2/", window.location.href).href;
+    const base = "https://votd.org/v2/";
     const els = {
       day: document.getElementById("qDay"),
       trans: document.getElementById("qTrans"),
