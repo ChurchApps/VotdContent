@@ -1,0 +1,68 @@
+{
+  "style": "filter: contrast(1.35);",
+  "verse": {
+    "style": "font-family: Atmospheric; font-weight: 500; text-align: left; color: #ffffff; text-shadow: rgba(0, 0, 0, 0.45); padding: 2%; line-height: 1.38;"
+  },
+  "reference": {
+    "style": "font-family: Atmospheric; font-weight: 500; text-align: center; color: #000000; background: #ffffff; text-shadow: none; padding: 1.5%;"
+  },
+  "aspects": {
+    "16x9": {
+      "crop": {
+        "x": 0.5,
+        "y": 0.571,
+        "zoom": 1
+      },
+      "verse": {
+        "x": 0.035,
+        "y": 0.068,
+        "width": 0.819,
+        "height": 0.579
+      },
+      "reference": {
+        "x": 0.035,
+        "y": 0.873,
+        "width": 0.242,
+        "height": 0.066
+      }
+    },
+    "9x16": {
+      "crop": {
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      },
+      "verse": {
+        "x": 0.053,
+        "y": 0.168,
+        "width": 0.901,
+        "height": 0.578
+      },
+      "reference": {
+        "x": 0.602,
+        "y": 0.916,
+        "width": 0.359,
+        "height": 0.05
+      }
+    },
+    "1x1": {
+      "crop": {
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      },
+      "verse": {
+        "x": 0.087,
+        "y": 0.098,
+        "width": 0.822,
+        "height": 0.646
+      },
+      "reference": {
+        "x": 0.337,
+        "y": 0.861,
+        "width": 0.288,
+        "height": 0.05
+      }
+    }
+  }
+}
