@@ -1,29 +1,30 @@
 {
   "style": "",
   "verse": {
-    "style": "font-family: PaytoneOne; font-weight: 600; text-align: center; color: #ffffff; text-transform: uppercase; line-height: 1.32; text-shadow: 0 3px 14px rgba(0, 0, 0, 0.65); padding: 2%;"
+    "style": "font-family: PaytoneOne; font-weight: 400; text-align: center; color: #ffffff; background: rgba(0, 0, 0, 0.52); line-height: 1.3; text-shadow: 0 2px 10px rgba(0, 0, 0, 0.6); padding: 3%;",
+    "strong": "color: #fbbf24;"
   },
   "reference": {
-    "style": "font-family: PaytoneOne; font-weight: 500; text-align: center; color: #ffffff; background: rgba(0, 0, 0, 0.55); text-transform: uppercase; text-shadow: none; padding: 1%;"
+    "style": "font-family: PaytoneOne; font-weight: 400; text-align: center; color: #000000; background: #fbbf24; text-transform: uppercase; text-shadow: none; padding: 1%;"
   },
   "aspects": {
     "16x9": {
       "crop": {
         "x": 0.5,
-        "y": 0.32,
+        "y": 0.45,
         "zoom": 1
       },
       "verse": {
-        "y": 0.42,
-        "width": 0.8,
-        "height": 0.42,
-        "x": 0.1
+        "x": 0.08,
+        "y": 0.12,
+        "width": 0.84,
+        "height": 0.62
       },
       "reference": {
-        "y": 0.86,
-        "width": 0.4,
-        "height": 0.075,
-        "x": 0.3
+        "x": 0.32,
+        "y": 0.78,
+        "width": 0.36,
+        "height": 0.08
       }
     },
     "9x16": {
@@ -33,35 +34,35 @@
         "zoom": 1
       },
       "verse": {
-        "y": 0.46,
-        "width": 0.84,
-        "height": 0.4,
-        "x": 0.08
+        "x": 0.06,
+        "y": 0.18,
+        "width": 0.88,
+        "height": 0.56
       },
       "reference": {
-        "y": 0.89,
+        "x": 0.2,
+        "y": 0.77,
         "width": 0.6,
-        "height": 0.05,
-        "x": 0.2
+        "height": 0.05
       }
     },
     "1x1": {
       "crop": {
         "x": 0.5,
-        "y": 0.35,
+        "y": 0.45,
         "zoom": 1
       },
       "verse": {
-        "y": 0.44,
-        "width": 0.82,
-        "height": 0.4,
-        "x": 0.09
+        "x": 0.08,
+        "y": 0.14,
+        "width": 0.84,
+        "height": 0.62
       },
       "reference": {
-        "y": 0.87,
+        "x": 0.25,
+        "y": 0.79,
         "width": 0.5,
-        "height": 0.065,
-        "x": 0.25
+        "height": 0.065
       }
     }
   }

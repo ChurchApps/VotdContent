@@ -12,7 +12,8 @@
     },
     "3": {
       "reference": "ESAJAS 40:29",
-      "text": "han giver den trætte Kraft, den svage Fylde af Styrke."
+      "text": "han giver den trætte Kraft, den svage Fylde af Styrke.",
+      "html": "han giver den <strong>trætte</strong> <strong>Kraft</strong>, den svage Fylde af Styrke."
     },
     "4": {
       "reference": "JAKOB 1:5",
@@ -24,7 +25,8 @@
     },
     "6": {
       "reference": "1 JOHANNES 2:15-16",
-      "text": "Elsker ikke Verden, ikke heller de Ting, som ere i Verden! Dersom nogen elsker Verden, er Faderens Kærlighed ikke i ham. Thi alt det, som er i Verden, Kødets Lyst og Øjnenes Lyst og Livets Hoffærdighed, er ikke af Faderen, men af Verden."
+      "text": "Elsker ikke Verden, ikke heller de Ting, som ere i Verden! Dersom nogen elsker Verden, er Faderens Kærlighed ikke i ham. Thi alt det, som er i Verden, Kødets Lyst og Øjnenes Lyst og Livets Hoffærdighed, er ikke af Faderen, men af Verden.",
+      "html": "Elsker ikke Verden, ikke heller de Ting, som ere i Verden! Dersom nogen elsker Verden, er Faderens <strong>Kærlighed</strong> ikke i ham. Thi alt det, som er i Verden, Kødets Lyst og Øjnenes Lyst og Livets Hoffærdighed, er ikke af <strong>Faderen</strong>, men af Verden."
     },
     "7": {
       "reference": "SALME 34:8",
@@ -32,7 +34,8 @@
     },
     "8": {
       "reference": "2 KORINTERNE 1:4",
-      "text": "som trøster os under al vor Trængsel, for at vi må kunne trøste dem, som ere i alle Hånde Trængsel, med den Trøst, hvormed vi selv trøstes af Gud!"
+      "text": "som trøster os under al vor Trængsel, for at vi må kunne trøste dem, som ere i alle Hånde Trængsel, med den Trøst, hvormed vi selv trøstes af Gud!",
+      "html": "som trøster os under al vor Trængsel, for at vi må kunne trøste dem, som ere i alle Hånde Trængsel, med den Trøst, hvormed vi selv trøstes af <em>Gud</em>!"
     },
     "9": {
       "reference": "EFESERNE 3:16",
@@ -40,19 +43,23 @@
     },
     "10": {
       "reference": "SALME 121:2",
-      "text": "Fra HERREN kommer min Hjælp, fra Himlens og Jordens Skaber."
+      "text": "Fra HERREN kommer min Hjælp, fra Himlens og Jordens Skaber.",
+      "html": "Fra <em>HERREN</em> kommer min Hjælp, fra Himlens og Jordens Skaber."
     },
     "11": {
       "reference": "MATTHÆUS 6:33",
-      "text": "Men søger først Guds Rige og hans Retfærdighed, så skulle alle disse Ting gives eder i Tilgift."
+      "text": "Men søger først Guds Rige og hans Retfærdighed, så skulle alle disse Ting gives eder i Tilgift.",
+      "html": "Men søger først Guds <em>Rige</em> og hans <em>Retfærdighed</em>, så skulle alle disse Ting gives eder i Tilgift."
     },
     "12": {
       "reference": "MARKUS 16:15",
-      "text": "[Og han sagde til dem: “Går ud i al Verden og prædiker Evangeliet for al Skabningen!]"
+      "text": "[Og han sagde til dem: “Går ud i al Verden og prædiker Evangeliet for al Skabningen!]",
+      "html": "[Og han sagde til dem: “Går ud i al <em>Verden</em> og prædiker <em>Evangeliet</em> for al Skabningen!]"
     },
     "13": {
       "reference": "2 TIMOTEUS 3:16",
-      "text": "Hvert Skrift er indåndet af Gud og nyttig til Belæring, til Irettesættelse, til Forbedring, til Optugtelse i Retfærdighed,"
+      "text": "Hvert Skrift er indåndet af Gud og nyttig til Belæring, til Irettesættelse, til Forbedring, til Optugtelse i Retfærdighed,",
+      "html": "Hvert Skrift er indåndet af <em>Gud</em> og nyttig til Belæring, til Irettesættelse, til Forbedring, til Optugtelse i <em>Retfærdighed</em>,"
     },
     "14": {
       "reference": "JOHANNES 1:3",
@@ -60,15 +67,18 @@
     },
     "15": {
       "reference": "JOHANNES 16:7",
-      "text": "Men jeg siger eder Sandheden: Det er eder gavnligt, at jeg går bort, thi går jeg ikke bort, kommer Talsmanden ikke til eder; men går jeg bort, så vil jeg sende ham til eder."
+      "text": "Men jeg siger eder Sandheden: Det er eder gavnligt, at jeg går bort, thi går jeg ikke bort, kommer Talsmanden ikke til eder; men går jeg bort, så vil jeg sende ham til eder.",
+      "html": "Men jeg siger eder <em>Sandheden</em>: Det er eder gavnligt, at jeg går bort, thi går jeg ikke bort, kommer <em>Talsmanden</em> ikke til eder; men går jeg bort, så vil jeg sende ham til eder."
     },
     "16": {
       "reference": "MATTHÆUS 6:9",
-      "text": "Derfor skulle I bede således: Vor Fader, du, som er i Himlene! Helliget vorde dit Navn;"
+      "text": "Derfor skulle I bede således: Vor Fader, du, som er i Himlene! Helliget vorde dit Navn;",
+      "html": "Derfor skulle I bede således: Vor <em>Fader</em>, du, som er i Himlene! Helliget vorde dit Navn;"
     },
     "17": {
       "reference": "GALATERNE 6:7",
-      "text": "Farer ikke vild; Gud lader sig ikke spotte; thi hvad et Menneske sår, det skal han også høste."
+      "text": "Farer ikke vild; Gud lader sig ikke spotte; thi hvad et Menneske sår, det skal han også høste.",
+      "html": "Farer ikke vild; <strong>Gud</strong> lader sig ikke spotte; thi hvad et Menneske <strong>sår</strong>, det skal han også <strong>høste</strong>."
     },
     "18": {
       "reference": "ROMERNE 12:2",
@@ -76,19 +86,23 @@
     },
     "19": {
       "reference": "JOHANNES 4:10",
-      "text": "Jesus svarede og sagde til hende: “Dersom du kendte Guds Gave, og hvem det er, som siger til dig: Giv mig noget at drikke, da bad du ham, og han gav dig levende Vand.”"
+      "text": "Jesus svarede og sagde til hende: “Dersom du kendte Guds Gave, og hvem det er, som siger til dig: Giv mig noget at drikke, da bad du ham, og han gav dig levende Vand.”",
+      "html": "Jesus svarede og sagde til hende: “Dersom du kendte Guds Gave, og hvem det er, som siger til dig: Giv mig noget at drikke, da bad du ham, og han gav dig <em>levende Vand</em>.”"
     },
     "20": {
       "reference": "JOHANNES 7:37",
-      "text": "Men på den sidste, den store Højtidsdag stod Jesus og råbte og sagde: “Om nogen tørster, han komme til mig og drikke!"
+      "text": "Men på den sidste, den store Højtidsdag stod Jesus og råbte og sagde: “Om nogen tørster, han komme til mig og drikke!",
+      "html": "Men på den sidste, den store Højtidsdag stod Jesus og råbte og sagde: “Om nogen <em>tørster</em>, han komme til mig og drikke!"
     },
     "21": {
       "reference": "JAKOB 1:17",
-      "text": "Al god Gave og al fuldkommen Gave er ovenfra og kommer ned fra Lysenes Fader, hos hvem der ikke er Forandring eller skiftende Skygge*. { [*som Tilfældet er med Himmellysene smlgn. Visd. 7, 17-19.] }"
+      "text": "Al god Gave og al fuldkommen Gave er ovenfra og kommer ned fra Lysenes Fader, hos hvem der ikke er Forandring eller skiftende Skygge*. { [*som Tilfældet er med Himmellysene smlgn. Visd. 7, 17-19.] }",
+      "html": "Al god Gave og al fuldkommen Gave er ovenfra og kommer ned fra Lysenes <strong>Fader</strong>, hos hvem der ikke er Forandring eller skiftende Skygge*. { [*som Tilfældet er med Himmellysene smlgn. Visd. 7, 17-19.] }"
     },
     "22": {
       "reference": "HEBRÆERNE 11:1",
-      "text": "Men Tro er en Fortrøstning til det, som håbes, en Overbevisning om Ting, som ikke ses."
+      "text": "Men Tro er en Fortrøstning til det, som håbes, en Overbevisning om Ting, som ikke ses.",
+      "html": "Men <em>Tro</em> er en Fortrøstning til det, som håbes, en Overbevisning om Ting, som ikke ses."
     },
     "23": {
       "reference": "HEBRÆERNE 4:15",
@@ -96,15 +110,18 @@
     },
     "24": {
       "reference": "ROMERNE 8:1",
-      "text": "Så er der da nu ingen Fordømmelse for dem, som ere i Kristus Jesus."
+      "text": "Så er der da nu ingen Fordømmelse for dem, som ere i Kristus Jesus.",
+      "html": "Så er der da nu ingen Fordømmelse for dem, som ere i <em>Kristus</em> <em>Jesus</em>."
     },
     "25": {
       "reference": "ROMERNE 5:1",
-      "text": "Altså retfærdiggjorte af Tro have vi Fred med Gud ved vor Herre Jesus Kristus,"
+      "text": "Altså retfærdiggjorte af Tro have vi Fred med Gud ved vor Herre Jesus Kristus,",
+      "html": "Altså retfærdiggjorte af <em>Tro</em> have vi <em>Fred</em> med Gud ved vor Herre Jesus Kristus,"
     },
     "26": {
       "reference": "JOHANNES 17:20",
-      "text": "Men jeg beder ikke alene for disse, men også for dem, som ved deres Ord tro på mig,"
+      "text": "Men jeg beder ikke alene for disse, men også for dem, som ved deres Ord tro på mig,",
+      "html": "Men jeg beder ikke alene for disse, men også for dem, som ved deres Ord <em>tro</em> på mig,"
     },
     "27": {
       "reference": "ORDSPROGENE 22:6",
@@ -112,35 +129,43 @@
     },
     "28": {
       "reference": "ESAJAS 40:31",
-      "text": "ny Kraft får de, der bier på HERREN, de får nye Svingfjer som Ørnen; de løber uden at mattes, vandrer uden at trættes."
+      "text": "ny Kraft får de, der bier på HERREN, de får nye Svingfjer som Ørnen; de løber uden at mattes, vandrer uden at trættes.",
+      "html": "ny <em>Kraft</em> får de, der bier på <em>HERREN</em>, de får nye Svingfjer som Ørnen; de løber uden at mattes, vandrer uden at trættes."
     },
     "29": {
       "reference": "ESAJAS 53:5",
-      "text": "Men han blev såret for vore Overtrædelser, knust for vor Brødres Skyld; os til Fred kom Straf over ham, vi fik Lægedom ved hans Sår."
+      "text": "Men han blev såret for vore Overtrædelser, knust for vor Brødres Skyld; os til Fred kom Straf over ham, vi fik Lægedom ved hans Sår.",
+      "html": "Men han blev såret for vore Overtrædelser, knust for vor Brødres Skyld; os til <strong>Fred</strong> kom Straf over ham, vi fik Lægedom ved hans Sår."
     },
     "30": {
       "reference": "JOHANNES 16:33",
-      "text": "Dette har jeg talt til eder, for at I skulle have Fred i mig. I Verden have I Trængsel; men værer frimodige, jeg har overvundet Verden.”"
+      "text": "Dette har jeg talt til eder, for at I skulle have Fred i mig. I Verden have I Trængsel; men værer frimodige, jeg har overvundet Verden.”",
+      "html": "Dette har jeg talt til eder, for at I skulle have <strong>Fred</strong> i mig. I Verden have I Trængsel; men værer frimodige, jeg har overvundet Verden.”"
     },
     "31": {
       "reference": "JOHANNES 4:24",
-      "text": "Gud er Ånd, og de, som tilbede ham, bør tilbede i Ånd og Sandhed.”"
+      "text": "Gud er Ånd, og de, som tilbede ham, bør tilbede i Ånd og Sandhed.”",
+      "html": "<strong>Gud</strong> er Ånd, og de, som tilbede ham, bør tilbede i Ånd og <strong>Sandhed</strong>.”"
     },
     "32": {
       "reference": "APOSTELENES GERNINGER 16:31",
-      "text": "Men de sagde: “Tro på den Herre Jesus Kristus, så skal du blive frelst, du og dit Hus.”"
+      "text": "Men de sagde: “Tro på den Herre Jesus Kristus, så skal du blive frelst, du og dit Hus.”",
+      "html": "Men de sagde: “<em>Tro</em> på den <em>Herre</em> Jesus Kristus, så skal du blive frelst, du og dit Hus.”"
     },
     "33": {
       "reference": "APOSTELENES GERNINGER 1:8",
-      "text": "Men I skulle få Kraft, når den Helligånd kommer over eder; og I skulle være mine Vidner både i Jerusalem og i hele Judæa og Samaria og indtil Jordens Ende.”"
+      "text": "Men I skulle få Kraft, når den Helligånd kommer over eder; og I skulle være mine Vidner både i Jerusalem og i hele Judæa og Samaria og indtil Jordens Ende.”",
+      "html": "Men I skulle få <em>Kraft</em>, når den <em>Hellig</em>ånd kommer over eder; og I skulle være mine Vidner både i Jerusalem og i hele Judæa og Samaria og indtil Jordens Ende.”"
     },
     "34": {
       "reference": "MATTHÆUS 7:21",
-      "text": "Ikke enhver, som siger til mig: Herre, Herre! skal komme ind i Himmeriges Rige, men den, der gør min Faders Villie, som er i Himlene."
+      "text": "Ikke enhver, som siger til mig: Herre, Herre! skal komme ind i Himmeriges Rige, men den, der gør min Faders Villie, som er i Himlene.",
+      "html": "Ikke enhver, som siger til mig: <em>Herre</em>, <em>Herre</em>! skal komme ind i Himmeriges Rige, men den, der gør min Faders Villie, som er i Himlene."
     },
     "35": {
       "reference": "1 JOHANNES 4:7",
-      "text": "I elskede! lader os elske hverandre, thi Kærligheden er af Gud, og hver den, som elsker, er født at Gud og kender Gud."
+      "text": "I elskede! lader os elske hverandre, thi Kærligheden er af Gud, og hver den, som elsker, er født at Gud og kender Gud.",
+      "html": "I elskede! lader os elske hverandre, thi Kærligheden er af <strong>Gud</strong>, og hver den, som elsker, er født at <strong>Gud</strong> og kender Gud."
     },
     "36": {
       "reference": "MATTHÆUS 11:28",
@@ -148,7 +173,8 @@
     },
     "37": {
       "reference": "HEBRÆERNE 10:24",
-      "text": "og lader os give Agt på hverandre, så vi opflamme hverandre til Kærlighed og gode Gerninger"
+      "text": "og lader os give Agt på hverandre, så vi opflamme hverandre til Kærlighed og gode Gerninger",
+      "html": "og lader os give Agt på hverandre, så vi opflamme hverandre til <strong>Kærlighed</strong> og gode Gerninger"
     },
     "38": {
       "reference": "MATTHÆUS 7:8",
@@ -156,11 +182,13 @@
     },
     "39": {
       "reference": "JOHANNES 1:4",
-      "text": "I det var Liv, og Livet var Menneskenes Lys."
+      "text": "I det var Liv, og Livet var Menneskenes Lys.",
+      "html": "I det var <em>Liv</em>, og Livet var Menneskenes <em>Lys</em>."
     },
     "40": {
       "reference": "MATTHÆUS 28:18",
-      "text": "Og Jesus trådte frem, talte til dem og sagde: “Mig er given al Magt i Himmelen og på Jorden."
+      "text": "Og Jesus trådte frem, talte til dem og sagde: “Mig er given al Magt i Himmelen og på Jorden.",
+      "html": "Og <strong>Jesus</strong> trådte frem, talte til dem og sagde: “Mig er given al Magt i Himmelen og på Jorden."
     },
     "41": {
       "reference": "JOHANNES 10:30",
@@ -172,23 +200,28 @@
     },
     "43": {
       "reference": "EFESERNE 2:8",
-      "text": "Thi af Nåden ere I frelste ved Tro, og det ikke af eder selv, Guds er Gaven;"
+      "text": "Thi af Nåden ere I frelste ved Tro, og det ikke af eder selv, Guds er Gaven;",
+      "html": "Thi af Nåden ere I frelste ved <strong>Tro</strong>, og det ikke af eder selv, Guds er Gaven;"
     },
     "44": {
       "reference": "JOHANNES 5:24",
-      "text": "Sandelig, sandelig, siger jeg eder, den, som hører mit Ord og tror den, som sendte mig, har et evigt Liv og kommer ikke til Dom, men er gået over fra Døden til Livet."
+      "text": "Sandelig, sandelig, siger jeg eder, den, som hører mit Ord og tror den, som sendte mig, har et evigt Liv og kommer ikke til Dom, men er gået over fra Døden til Livet.",
+      "html": "Sandelig, sandelig, siger jeg eder, den, som hører mit Ord og tror den, som sendte mig, har et evigt <strong>Liv</strong> og kommer ikke til Dom, men er gået over fra Døden til Livet."
     },
     "45": {
       "reference": "HEBRÆERNE 11:6",
-      "text": "Men uden Tro er det umuligt at behage ham; thi den, som kommer frem for Gud, bør tro, at han er til, og at han bliver deres Belønner, som søge ham."
+      "text": "Men uden Tro er det umuligt at behage ham; thi den, som kommer frem for Gud, bør tro, at han er til, og at han bliver deres Belønner, som søge ham.",
+      "html": "Men uden <strong>Tro</strong> er det umuligt at behage ham; thi den, som kommer frem for <strong>Gud</strong>, bør tro, at han er til, og at han bliver deres Belønner, som søge ham."
     },
     "46": {
       "reference": "JOHANNES 5:19",
-      "text": "Så svarede Jesus og sagde til dem: “Sandelig, sandelig, siger jeg eder, Sønnen kan slet intet gøre af sig selv, uden hvad han ser Faderen gøre; thi hvad han gør, det gør også Sønnen ligeså."
+      "text": "Så svarede Jesus og sagde til dem: “Sandelig, sandelig, siger jeg eder, Sønnen kan slet intet gøre af sig selv, uden hvad han ser Faderen gøre; thi hvad han gør, det gør også Sønnen ligeså.",
+      "html": "Så svarede <strong>Jesus</strong> og sagde til dem: “Sandelig, sandelig, siger jeg eder, Sønnen kan slet intet gøre af sig selv, uden hvad han ser Faderen gøre; thi hvad han gør, det gør også Sønnen ligeså."
     },
     "47": {
       "reference": "APOSTELENES GERNINGER 20:28",
-      "text": "Så giver Agt på eder selv og den hele Hjord, i hvilken den Helligånd satte eder som Tilsynsmænd, til at vogte Guds Menighed, som han erhvervede sig med sit eget Blod."
+      "text": "Så giver Agt på eder selv og den hele Hjord, i hvilken den Helligånd satte eder som Tilsynsmænd, til at vogte Guds Menighed, som han erhvervede sig med sit eget Blod.",
+      "html": "Så giver Agt på eder selv og den hele Hjord, i hvilken den <strong>Hellig</strong><strong>ånd</strong> satte eder som Tilsynsmænd, til at vogte Guds Menighed, som han erhvervede sig med sit eget Blod."
     },
     "48": {
       "reference": "EFESERNE 1:7",
@@ -196,15 +229,18 @@
     },
     "49": {
       "reference": "ROMERNE 1:16",
-      "text": "Thi jeg skammer mig ikke ved Evangeliet; thi det er en Guds Kraft til Frelse for hver den, som tror, både for Jøde først og for Græker."
+      "text": "Thi jeg skammer mig ikke ved Evangeliet; thi det er en Guds Kraft til Frelse for hver den, som tror, både for Jøde først og for Græker.",
+      "html": "Thi jeg skammer mig ikke ved Evangeliet; thi det er en Guds <strong>Kraft</strong> til <strong>Frelse</strong> for hver den, som tror, både for Jøde først og for Græker."
     },
     "50": {
       "reference": "JOHANNES 14:6",
-      "text": "Jesus siger til ham: “Jeg er Vejen og Sandheden og Livet; der kommer ingen til Faderen uden ved mig."
+      "text": "Jesus siger til ham: “Jeg er Vejen og Sandheden og Livet; der kommer ingen til Faderen uden ved mig.",
+      "html": "<em>Jesus</em> siger til ham: “Jeg er Vejen og Sandheden og Livet; der kommer ingen til Faderen uden ved mig."
     },
     "51": {
       "reference": "JOHANNES 13:1",
-      "text": "Men før Påskehøjtiden, da Jesus vidste, at hans Time var kommen, til at han skulde gå bort fra denne Verden til Faderen, da, ligesom han havde elsket sine egne, som vare i Verden, så elskede han dem indtil Enden."
+      "text": "Men før Påskehøjtiden, da Jesus vidste, at hans Time var kommen, til at han skulde gå bort fra denne Verden til Faderen, da, ligesom han havde elsket sine egne, som vare i Verden, så elskede han dem indtil Enden.",
+      "html": "Men før Påskehøjtiden, da <strong>Jesus</strong> vidste, at hans Time var kommen, til at han skulde gå bort fra denne Verden til Faderen, da, ligesom han havde elsket sine egne, som vare i Verden, så elskede han dem indtil Enden."
     },
     "52": {
       "reference": "JOHANNES 15:5",
@@ -220,11 +256,13 @@
     },
     "55": {
       "reference": "MIKAS 6:8",
-      "text": "Det er sagt dig, o Menneske, hvad der er godt, og hvad HERREN kræver af dig: hvad andet end at øve Ret, gerne vise Kærlighed og vandre ydmygt med din Gud."
+      "text": "Det er sagt dig, o Menneske, hvad der er godt, og hvad HERREN kræver af dig: hvad andet end at øve Ret, gerne vise Kærlighed og vandre ydmygt med din Gud.",
+      "html": "Det er sagt dig, o Menneske, hvad der er godt, og hvad <strong>HERREN</strong> kræver af dig: hvad andet end at øve Ret, gerne vise <strong>Kærlighed</strong> og vandre ydmygt med din Gud."
     },
     "56": {
       "reference": "JOHANNES 4:23",
-      "text": "Men den Time kommer, ja, den er nu, da de sande Tilbedere skulle tilbede Faderen i Ånd og Sandhed; thi det er sådanne Tilbedere, Faderen vil have."
+      "text": "Men den Time kommer, ja, den er nu, da de sande Tilbedere skulle tilbede Faderen i Ånd og Sandhed; thi det er sådanne Tilbedere, Faderen vil have.",
+      "html": "Men den Time kommer, ja, den er nu, da de sande Tilbedere skulle tilbede Faderen i Ånd og <strong>Sandhed</strong>; thi det er sådanne Tilbedere, Faderen vil have."
     },
     "57": {
       "reference": "FILIPPERNE 1:6",
@@ -232,19 +270,23 @@
     },
     "58": {
       "reference": "ROMERNE 8:28",
-      "text": "Men vi vide, at alle Ting samvirke til gode for dem, som elske Gud, dem, som efter hans Beslutning ere kaldede."
+      "text": "Men vi vide, at alle Ting samvirke til gode for dem, som elske Gud, dem, som efter hans Beslutning ere kaldede.",
+      "html": "Men vi vide, at alle Ting samvirke til gode for dem, som elske <strong>Gud</strong>, dem, som efter hans Beslutning ere kaldede."
     },
     "59": {
       "reference": "JOHANNES 1:7",
-      "text": "Denne kom til et Vidnesbyrd, for at han skulde vidne om Lyset, for at alle skulde tro ved ham."
+      "text": "Denne kom til et Vidnesbyrd, for at han skulde vidne om Lyset, for at alle skulde tro ved ham.",
+      "html": "Denne kom til et Vidnesbyrd, for at han skulde vidne om Lyset, for at alle skulde <strong>tro</strong> ved ham."
     },
     "60": {
       "reference": "1 MOSEBOG 1:3",
-      "text": "Og Gud sagde: “Der blive Lys!” Og der blev Lys."
+      "text": "Og Gud sagde: “Der blive Lys!” Og der blev Lys.",
+      "html": "Og <strong>Gud</strong> sagde: “Der blive <strong>Lys</strong>!” Og der blev Lys."
     },
     "61": {
       "reference": "2 KORINTERNE 5:17",
-      "text": "Derfor, om nogen er i Kristus, da er han en ny Skabning; det gamle er forbigangent, se, det er blevet nyt!"
+      "text": "Derfor, om nogen er i Kristus, da er han en ny Skabning; det gamle er forbigangent, se, det er blevet nyt!",
+      "html": "Derfor, om nogen er i <strong>Kristus</strong>, da er han en ny Skabning; det gamle er forbigangent, se, det er blevet nyt!"
     },
     "62": {
       "reference": "HEBRÆERNE 12:1",
@@ -252,23 +294,28 @@
     },
     "63": {
       "reference": "JOHANNES 10:11",
-      "text": "Jeg er den gode Hyrde; den gode Hyrde sætter sit Liv til for Fårene."
+      "text": "Jeg er den gode Hyrde; den gode Hyrde sætter sit Liv til for Fårene.",
+      "html": "Jeg er den gode <strong>Hyrde</strong>; den gode <strong>Hyrde</strong> sætter sit Liv til for Fårene."
     },
     "64": {
       "reference": "TITUS 2:11",
-      "text": "Thi Guds Nåde er bleven åbenbaret til Frelse for alle Mennesker"
+      "text": "Thi Guds Nåde er bleven åbenbaret til Frelse for alle Mennesker",
+      "html": "Thi Guds <strong>Nåde</strong> er bleven åbenbaret til <strong>Frelse</strong> for alle Mennesker"
     },
     "65": {
       "reference": "JOHANNES 1:14",
-      "text": "Og Ordet blev Kød og tog Bolig iblandt os, og vi så hans Herlighed, en Herlighed, som en enbåren Søn har den fra sin Fader, fuld af Nåde og Sandhed."
+      "text": "Og Ordet blev Kød og tog Bolig iblandt os, og vi så hans Herlighed, en Herlighed, som en enbåren Søn har den fra sin Fader, fuld af Nåde og Sandhed.",
+      "html": "Og Ordet blev Kød og tog Bolig iblandt os, og vi så hans <strong>Herlighed</strong>, en <strong>Herlighed</strong>, som en enbåren Søn har den fra sin Fader, fuld af Nåde og Sandhed."
     },
     "66": {
       "reference": "MATTHÆUS 5:14",
-      "text": "I ere Verdens Lys; en Stad, som ligger på et Bjerg, kan ikke skjules."
+      "text": "I ere Verdens Lys; en Stad, som ligger på et Bjerg, kan ikke skjules.",
+      "html": "I ere Verdens <strong>Lys</strong>; en Stad, som ligger på et Bjerg, kan ikke skjules."
     },
     "67": {
       "reference": "JOHANNES 10:10",
-      "text": "Tyven kommer ikke uden for at stjæle og slagte og ødelægge; jeg er kommen, for at de skulle have Liv og have Overflod."
+      "text": "Tyven kommer ikke uden for at stjæle og slagte og ødelægge; jeg er kommen, for at de skulle have Liv og have Overflod.",
+      "html": "Tyven kommer ikke uden for at stjæle og slagte og ødelægge; jeg er kommen, for at de skulle have <strong>Liv</strong> og have Overflod."
     },
     "68": {
       "reference": "ROMERNE 8:29",
@@ -276,7 +323,8 @@
     },
     "69": {
       "reference": "ROMERNE 6:23",
-      "text": "thi Syndens Sold er Død, men Guds Nådegave er et evigt Liv i Kristus Jesus, vor Herre."
+      "text": "thi Syndens Sold er Død, men Guds Nådegave er et evigt Liv i Kristus Jesus, vor Herre.",
+      "html": "thi Syndens Sold er Død, men Guds Nådegave er et evigt <strong>Liv</strong> i <strong>Kristus</strong> Jesus, vor Herre."
     },
     "70": {
       "reference": "1 JOHANNES 1:9",
@@ -284,7 +332,8 @@
     },
     "71": {
       "reference": "ROMERNE 12:1",
-      "text": "Jeg formaner eder altså, Brødre! ved Guds Barmhjertighed, til at fremstille eder Legemer som et levende, helligt, Gud velbehageligt Offer; dette er eders fornuftige Gudsdyrkelse."
+      "text": "Jeg formaner eder altså, Brødre! ved Guds Barmhjertighed, til at fremstille eder Legemer som et levende, helligt, Gud velbehageligt Offer; dette er eders fornuftige Gudsdyrkelse.",
+      "html": "Jeg formaner eder altså, Brødre! ved Guds <em>Barmhjertighed</em>, til at fremstille eder Legemer som et levende, helligt, <em>Gud</em> velbehageligt Offer; dette er eders fornuftige Gudsdyrkelse."
     },
     "72": {
       "reference": "KOLOSSENSERN 1:16",
@@ -292,7 +341,8 @@
     },
     "73": {
       "reference": "JOHANNES 8:12",
-      "text": "Jesus talte da atter til dem og sagde: “Jeg er Verdens Lys; den, som følger mig, skal ikke vandre i Mørket, men have Livets Lys.”"
+      "text": "Jesus talte da atter til dem og sagde: “Jeg er Verdens Lys; den, som følger mig, skal ikke vandre i Mørket, men have Livets Lys.”",
+      "html": "<em>Jesus</em> talte da atter til dem og sagde: “Jeg er Verdens <em>Lys</em>; den, som følger mig, skal ikke vandre i Mørket, men have Livets Lys.”"
     },
     "74": {
       "reference": "ROMERNE 8:14",
@@ -300,11 +350,13 @@
     },
     "75": {
       "reference": "ROMERNE 8:31",
-      "text": "Hvad skulle vi da sige til dette? Er Gud for os, hvem kan da være imod os?"
+      "text": "Hvad skulle vi da sige til dette? Er Gud for os, hvem kan da være imod os?",
+      "html": "Hvad skulle vi da sige til dette? Er <strong>Gud</strong> for os, hvem kan da være imod os?"
     },
     "76": {
       "reference": "JOHANNES 15:1",
-      "text": "“Jeg er det sande Vintræ, og min Fader er Vingårdsmanden."
+      "text": "“Jeg er det sande Vintræ, og min Fader er Vingårdsmanden.",
+      "html": "“Jeg er det sande Vintræ, og min <strong>Fader</strong> er Vingårdsmanden."
     },
     "77": {
       "reference": "JAKOB 5:16",
@@ -312,31 +364,38 @@
     },
     "78": {
       "reference": "1 KORINTERNE 15:3",
-      "text": "Jeg overleverede eder nemlig som noget af det første, hvad jeg også har modtaget: at Kristus døde for vore Synder, efter Skrifterne;"
+      "text": "Jeg overleverede eder nemlig som noget af det første, hvad jeg også har modtaget: at Kristus døde for vore Synder, efter Skrifterne;",
+      "html": "Jeg overleverede eder nemlig som noget af det første, hvad jeg også har modtaget: at <strong>Kristus</strong> døde for vore Synder, efter Skrifterne;"
     },
     "79": {
       "reference": "1 PETER 2:9",
-      "text": "Men I ere en udvalgt Slægt, et kongeligt Præsteskab, et helligt Folk, et Folk til Ejendom, for at I skulle forkynde hans Dyder, som kaldte eder fra Mørke til sit underfulde Lys,"
+      "text": "Men I ere en udvalgt Slægt, et kongeligt Præsteskab, et helligt Folk, et Folk til Ejendom, for at I skulle forkynde hans Dyder, som kaldte eder fra Mørke til sit underfulde Lys,",
+      "html": "Men I ere en udvalgt Slægt, et kongeligt Præsteskab, et helligt Folk, et Folk til Ejendom, for at I skulle forkynde hans Dyder, som kaldte eder fra Mørke til sit underfulde <strong>Lys</strong>,"
     },
     "80": {
       "reference": "MATTHÆUS 28:19",
-      "text": "Går derfor hen og gører alle Folkeslagene til mine Disciple, idet I døbe dem til Faderens og Sønnens og den Helligånds Navn,"
+      "text": "Går derfor hen og gører alle Folkeslagene til mine Disciple, idet I døbe dem til Faderens og Sønnens og den Helligånds Navn,",
+      "html": "Går derfor hen og gører alle Folkeslagene til mine Disciple, idet I døbe dem til Faderens og Sønnens og den <strong>Hellig</strong>ånds Navn,"
     },
     "81": {
       "reference": "SALME 119:105",
-      "text": "Dit Ord er en Lygte for min Fod, et Lys på min Sti."
+      "text": "Dit Ord er en Lygte for min Fod, et Lys på min Sti.",
+      "html": "Dit Ord er en Lygte for min Fod, et <strong>Lys</strong> på min Sti."
     },
     "82": {
       "reference": "JOHANNES 14:26",
-      "text": "Men Talsmanden, den Helligånd, som Faderen vil sende i mit Navn, han skal lære eder alle Ting og minde eder om alle Ting, som jeg har sagt eder."
+      "text": "Men Talsmanden, den Helligånd, som Faderen vil sende i mit Navn, han skal lære eder alle Ting og minde eder om alle Ting, som jeg har sagt eder.",
+      "html": "Men Talsmanden, den <strong>Hellig</strong><strong>ånd</strong>, som Faderen vil sende i mit Navn, han skal lære eder alle Ting og minde eder om alle Ting, som jeg har sagt eder."
     },
     "83": {
       "reference": "EFESERNE 6:10",
-      "text": "For øvrigt bliver stærke i Herren og i hans Styrkes Vælde!"
+      "text": "For øvrigt bliver stærke i Herren og i hans Styrkes Vælde!",
+      "html": "For øvrigt bliver stærke i <strong>Herren</strong> og i hans Styrkes Vælde!"
     },
     "84": {
       "reference": "JOHANNES 17:17",
-      "text": "Hellige dem i Sandheden; dit Ord er Sandhed."
+      "text": "Hellige dem i Sandheden; dit Ord er Sandhed.",
+      "html": "Hellige dem i Sandheden; dit Ord er <strong>Sandhed</strong>."
     },
     "85": {
       "reference": "AABENBARINGEN 3:20",
@@ -344,7 +403,8 @@
     },
     "86": {
       "reference": "KOLOSSENSERN 3:1",
-      "text": "Når I altså, ere blevne oprejste med Kristus, da søger det, som er oventil, hvor Kristus sidder ved Guds højre Hånd."
+      "text": "Når I altså, ere blevne oprejste med Kristus, da søger det, som er oventil, hvor Kristus sidder ved Guds højre Hånd.",
+      "html": "Når I altså, ere blevne oprejste med <strong>Kristus</strong>, da søger det, som er oventil, hvor <strong>Kristus</strong> sidder ved Guds højre Hånd."
     },
     "87": {
       "reference": "JOHANNES 1:5",
@@ -356,19 +416,23 @@
     },
     "89": {
       "reference": "1 MOSEBOG 2:7",
-      "text": "da dannede Gud HERREN Mennesket af Agerjordens Muld og blæste Livsånde i hans Næsebor, så at Mennesket blev et levende Væsen."
+      "text": "da dannede Gud HERREN Mennesket af Agerjordens Muld og blæste Livsånde i hans Næsebor, så at Mennesket blev et levende Væsen.",
+      "html": "da dannede <strong>Gud</strong> <strong>HERREN</strong> Mennesket af Agerjordens Muld og blæste Livsånde i hans Næsebor, så at Mennesket blev et levende Væsen."
     },
     "90": {
       "reference": "1 MOSEBOG 1:1",
-      "text": "I Begyndelsen skabte Gud Himmelen og Jorden."
+      "text": "I Begyndelsen skabte Gud Himmelen og Jorden.",
+      "html": "I Begyndelsen skabte <em>Gud</em> Himmelen og Jorden."
     },
     "91": {
       "reference": "KOLOSSENSERN 3:16",
-      "text": "Lad Kristi Ord bo rigeligt iblandt eder, så I med al Visdom lære og påminde hverandre med Salmer, Lovsange og åndelige Viser, idet I synge med Ynde i eders Hjerter for Gud."
+      "text": "Lad Kristi Ord bo rigeligt iblandt eder, så I med al Visdom lære og påminde hverandre med Salmer, Lovsange og åndelige Viser, idet I synge med Ynde i eders Hjerter for Gud.",
+      "html": "Lad Kristi Ord bo rigeligt iblandt eder, så I med al <strong>Visdom</strong> lære og påminde hverandre med Salmer, Lovsange og åndelige Viser, idet I synge med Ynde i eders Hjerter for <strong>Gud</strong>."
     },
     "92": {
       "reference": "FILIPPERNE 4:6",
-      "text": "Værer ikke bekymrede for noget, men lader i alle Ting eders Begæringer komme frem for Gud i Påkaldelse og Bøn med Taksigelse;"
+      "text": "Værer ikke bekymrede for noget, men lader i alle Ting eders Begæringer komme frem for Gud i Påkaldelse og Bøn med Taksigelse;",
+      "html": "Værer ikke bekymrede for noget, men lader i alle Ting eders Begæringer komme frem for <strong>Gud</strong> i Påkaldelse og Bøn med Taksigelse;"
     },
     "93": {
       "reference": "JOHANNES 14:15",
@@ -384,19 +448,23 @@
     },
     "96": {
       "reference": "1 PETER 3:15",
-      "text": "men helliger den Herre Kristus i eders Hjerter, altid rede til at forsvare eder over for enhver, som kræver eder til Regnskab for det Håb, der er i eder, men med Sagtmodighed og Frygt,"
+      "text": "men helliger den Herre Kristus i eders Hjerter, altid rede til at forsvare eder over for enhver, som kræver eder til Regnskab for det Håb, der er i eder, men med Sagtmodighed og Frygt,",
+      "html": "men helliger den <strong>Herre</strong> <strong>Kristus</strong> i eders Hjerter, altid rede til at forsvare eder over for enhver, som kræver eder til Regnskab for det Håb, der er i eder, men med Sagtmodighed og Frygt,"
     },
     "97": {
       "reference": "TITUS 3:5",
-      "text": "frelste han os, ikke for de Retfærdigheds Gerningers Skyld, som vi havde gjort, men efter sin Barmhjertighed, ved Igenfødelsens Bad og Fornyelsen i den Helligånd,"
+      "text": "frelste han os, ikke for de Retfærdigheds Gerningers Skyld, som vi havde gjort, men efter sin Barmhjertighed, ved Igenfødelsens Bad og Fornyelsen i den Helligånd,",
+      "html": "frelste han os, ikke for de Retfærdigheds Gerningers Skyld, som vi havde gjort, men efter sin <strong>Barmhjertighed</strong>, ved Igenfødelsens Bad og Fornyelsen i den <strong>Hellig</strong>ånd,"
     },
     "98": {
       "reference": "APOSTELENES GERNINGER 2:4",
-      "text": "Og de bleve alle fyldte med den Helligånd, og de begyndte at tale i andre Tungemål, efter hvad Ånden gav dem at udsige."
+      "text": "Og de bleve alle fyldte med den Helligånd, og de begyndte at tale i andre Tungemål, efter hvad Ånden gav dem at udsige.",
+      "html": "Og de bleve alle fyldte med den <strong>Hellig</strong><strong>ånd</strong>, og de begyndte at tale i andre Tungemål, efter hvad Ånden gav dem at udsige."
     },
     "99": {
       "reference": "LUKAS 11:1",
-      "text": "Og det skete, da han var på et Sted og bad, at en af hans Disciple sagde til ham, da han holdt op: “Herre! lær os at bede, som også Johannes lærte sine Disciple.”"
+      "text": "Og det skete, da han var på et Sted og bad, at en af hans Disciple sagde til ham, da han holdt op: “Herre! lær os at bede, som også Johannes lærte sine Disciple.”",
+      "html": "Og det skete, da han var på et Sted og bad, at en af hans Disciple sagde til ham, da han holdt op: “<strong>Herre</strong>! lær os at bede, som også Johannes lærte sine Disciple.”"
     },
     "100": {
       "reference": "EFESERNE 4:11",
@@ -408,27 +476,33 @@
     },
     "102": {
       "reference": "1 PETER 3:18",
-      "text": "Thi også Kristus led én Gang for Synder, en retfærdig for uretfærdige, for at han kunde føre os hen til Gud, han, som led Døden i Kødet, men blev levendegjort i Ånden,"
+      "text": "Thi også Kristus led én Gang for Synder, en retfærdig for uretfærdige, for at han kunde føre os hen til Gud, han, som led Døden i Kødet, men blev levendegjort i Ånden,",
+      "html": "Thi også <strong>Kristus</strong> led én Gang for Synder, en retfærdig for uretfærdige, for at han kunde føre os hen til <strong>Gud</strong>, han, som led Døden i Kødet, men blev levendegjort i Ånden,"
     },
     "103": {
       "reference": "APOSTELENES GERNINGER 4:12",
-      "text": "Og der er ikke Frelse i nogen anden; thi der er ikke noget andet Navn under Himmelen, givet iblandt Mennesker, ved hvilket vi skulle blive frelste.”"
+      "text": "Og der er ikke Frelse i nogen anden; thi der er ikke noget andet Navn under Himmelen, givet iblandt Mennesker, ved hvilket vi skulle blive frelste.”",
+      "html": "Og der er ikke <strong>Frelse</strong> i nogen anden; thi der er ikke noget andet Navn under Himmelen, givet iblandt Mennesker, ved hvilket vi skulle blive frelste.”"
     },
     "104": {
       "reference": "2 PETER 1:21",
-      "text": "Thi aldrig er nogen Profeti bleven fremført ved et Menneskes Villie; men drevne af den Helligånd talte hellige Guds Mænd."
+      "text": "Thi aldrig er nogen Profeti bleven fremført ved et Menneskes Villie; men drevne af den Helligånd talte hellige Guds Mænd.",
+      "html": "Thi aldrig er nogen Profeti bleven fremført ved et Menneskes Villie; men drevne af den <strong>Hellig</strong><strong>ånd</strong> talte hellige Guds Mænd."
     },
     "105": {
       "reference": "JOHANNES 14:1",
-      "text": "“Eders Hjerte forfærdes ikke! Tror på Gud, og tror på mig!"
+      "text": "“Eders Hjerte forfærdes ikke! Tror på Gud, og tror på mig!",
+      "html": "“Eders <strong>Hjerte</strong> forfærdes ikke! Tror på <strong>Gud</strong>, og tror på mig!"
     },
     "106": {
       "reference": "TITUS 2:13",
-      "text": "forventende det salige Håb og den store Guds og vor Frelsers Jesu Kristi Herligheds Åbenbarelse,"
+      "text": "forventende det salige Håb og den store Guds og vor Frelsers Jesu Kristi Herligheds Åbenbarelse,",
+      "html": "forventende det salige <em>Håb</em> og den store Guds og vor Frelsers Jesu Kristi Herligheds Åbenbarelse,"
     },
     "107": {
       "reference": "GALATERNE 5:22-23",
-      "text": "Men Åndens Frugt er Kærlighed, Glæde, Fred, Langmodighed, Mildhed, Godhed, Trofasthed, Sagtmodighed, Afholdenhed Imod sådanne er Loven ikke,"
+      "text": "Men Åndens Frugt er Kærlighed, Glæde, Fred, Langmodighed, Mildhed, Godhed, Trofasthed, Sagtmodighed, Afholdenhed Imod sådanne er Loven ikke,",
+      "html": "Men Åndens Frugt er <em>Kærlighed</em>, <em>Glæde</em>, Fred, Langmodighed, Mildhed, Godhed, Trofasthed, Sagtmodighed, Afholdenhed Imod sådanne er Loven ikke,"
     },
     "108": {
       "reference": "ROMERNE 10:13",
@@ -436,7 +510,8 @@
     },
     "109": {
       "reference": "ROMERNE 6:4",
-      "text": "Vi bleve altså begravne med ham ved Dåben til Døden, for at, ligesom Kristus blev oprejst fra de døde ved Faderens Herlighed, således også vi skulle vandre i et nyt Levned."
+      "text": "Vi bleve altså begravne med ham ved Dåben til Døden, for at, ligesom Kristus blev oprejst fra de døde ved Faderens Herlighed, således også vi skulle vandre i et nyt Levned.",
+      "html": "Vi bleve altså begravne med ham ved Dåben til Døden, for at, ligesom <strong>Kristus</strong> blev oprejst fra de døde ved Faderens <strong>Herlighed</strong>, således også vi skulle vandre i et nyt Levned."
     },
     "110": {
       "reference": "JOHANNES 16:13",
@@ -444,23 +519,28 @@
     },
     "111": {
       "reference": "ROMERNE 13:1",
-      "text": "Hver Sjæl underordne sig de foresatte Øvrigheder; thi der er ikke Øvrighed uden af Gud, men de, som ere, ere indsatte af Gud,"
+      "text": "Hver Sjæl underordne sig de foresatte Øvrigheder; thi der er ikke Øvrighed uden af Gud, men de, som ere, ere indsatte af Gud,",
+      "html": "Hver Sjæl underordne sig de foresatte Øvrigheder; thi der er ikke Øvrighed uden af <strong>Gud</strong>, men de, som ere, ere indsatte af <strong>Gud</strong>,"
     },
     "112": {
       "reference": "GALATERNE 5:1",
-      "text": "Til Friheden har Kristus frigjort os. Så står nu fast, og lader eder ikke atter holde under Trældoms Åg!"
+      "text": "Til Friheden har Kristus frigjort os. Så står nu fast, og lader eder ikke atter holde under Trældoms Åg!",
+      "html": "Til Friheden har <strong>Kristus</strong> frigjort os. Så står nu fast, og lader eder ikke atter holde under Trældoms Åg!"
     },
     "113": {
       "reference": "KOLOSSENSERN 3:12",
-      "text": "Så ifører eder da som Guds udvalgte, hellige og elskede inderlig Barmhjertighed, Godhed, Ydmyghed, Sagtmodighed, Langmodighed,"
+      "text": "Så ifører eder da som Guds udvalgte, hellige og elskede inderlig Barmhjertighed, Godhed, Ydmyghed, Sagtmodighed, Langmodighed,",
+      "html": "Så ifører eder da som Guds udvalgte, hellige og elskede inderlig <strong>Barmhjertighed</strong>, Godhed, Ydmyghed, Sagtmodighed, Langmodighed,"
     },
     "114": {
       "reference": "APOSTELENES GERNINGER 2:38",
-      "text": "Men Peter sagde til dem: “Omvender eder, og hver af eder lade sig døbe på Jesu Kristi Navn til eders Synders Forladelse; og I skulle få den Helligånds Gave."
+      "text": "Men Peter sagde til dem: “Omvender eder, og hver af eder lade sig døbe på Jesu Kristi Navn til eders Synders Forladelse; og I skulle få den Helligånds Gave.",
+      "html": "Men Peter sagde til dem: “Omvender eder, og hver af eder lade sig døbe på Jesu Kristi Navn til eders Synders Forladelse; og I skulle få den <strong>Hellig</strong>ånds Gave."
     },
     "115": {
       "reference": "JOHANNES 8:31",
-      "text": "Jesus sagde da til de Jøder, som vare komne til Tro på ham: “Dersom I blive i mit Ord, ere I sandelig mine Disciple,"
+      "text": "Jesus sagde da til de Jøder, som vare komne til Tro på ham: “Dersom I blive i mit Ord, ere I sandelig mine Disciple,",
+      "html": "<strong>Jesus</strong> sagde da til de Jøder, som vare komne til <strong>Tro</strong> på ham: “Dersom I blive i mit Ord, ere I sandelig mine Disciple,"
     },
     "116": {
       "reference": "GALATERNE 5:14",
@@ -468,7 +548,8 @@
     },
     "117": {
       "reference": "ROMERNE 5:8",
-      "text": "men Gud beviser sin Kærlighed over for os, ved at Kristus døde for os, medens vi endnu vare Syndere."
+      "text": "men Gud beviser sin Kærlighed over for os, ved at Kristus døde for os, medens vi endnu vare Syndere.",
+      "html": "men <em>Gud</em> beviser sin <em>Kærlighed</em> over for os, ved at Kristus døde for os, medens vi endnu vare Syndere."
     },
     "118": {
       "reference": "MATTHÆUS 7:7",
@@ -476,35 +557,43 @@
     },
     "119": {
       "reference": "2 TIMOTEUS 2:15",
-      "text": "Gør dig Flid for at fremstille dig selv som prøvet for Gud, som en, Arbejder, der ikke behøver at skamme sig, som rettelig lærer Sandhedens Ord."
+      "text": "Gør dig Flid for at fremstille dig selv som prøvet for Gud, som en, Arbejder, der ikke behøver at skamme sig, som rettelig lærer Sandhedens Ord.",
+      "html": "Gør dig Flid for at fremstille dig selv som prøvet for <strong>Gud</strong>, som en, Arbejder, der ikke behøver at skamme sig, som rettelig lærer Sandhedens Ord."
     },
     "120": {
       "reference": "GALATERNE 3:26",
-      "text": "Thi alle ere I Guds Børn ved Troen på Kristus Jesus."
+      "text": "Thi alle ere I Guds Børn ved Troen på Kristus Jesus.",
+      "html": "Thi alle ere I Guds Børn ved Troen på <strong>Kristus</strong> <strong>Jesus</strong>."
     },
     "121": {
       "reference": "1 MOSEBOG 1:11",
-      "text": "Derpå sagde Gud: “Jorden lade fremspire grønne Urter, der bærer Frø, og Frugttræer, der bærer Frugt med Kærne, på Jorden!” Og således skete det:"
+      "text": "Derpå sagde Gud: “Jorden lade fremspire grønne Urter, der bærer Frø, og Frugttræer, der bærer Frugt med Kærne, på Jorden!” Og således skete det:",
+      "html": "Derpå sagde <strong>Gud</strong>: “Jorden lade fremspire grønne Urter, der bærer Frø, og Frugttræer, der bærer Frugt med Kærne, på Jorden!” Og således skete det:"
     },
     "122": {
       "reference": "1 TIMOTEUS 2:5",
-      "text": "Thi der er én Gud, og også én Mellemmand imellem Gud og Mennesker, Mennesket Kristus Jesus,"
+      "text": "Thi der er én Gud, og også én Mellemmand imellem Gud og Mennesker, Mennesket Kristus Jesus,",
+      "html": "Thi der er én <strong>Gud</strong>, og også én Mellemmand imellem <strong>Gud</strong> og Mennesker, Mennesket Kristus Jesus,"
     },
     "123": {
       "reference": "MATTHÆUS 5:7",
-      "text": "Salige ere de barmhjertige, thi dem skal vises Barmhjertighed."
+      "text": "Salige ere de barmhjertige, thi dem skal vises Barmhjertighed.",
+      "html": "Salige ere de barmhjertige, thi dem skal vises <em>Barmhjertighed</em>."
     },
     "124": {
       "reference": "MATTHÆUS 5:16",
-      "text": "Lader således eders Lys skinne for Menneskene, at de må se eders gode Gerninger og ære eders Fader, som er i Himlene."
+      "text": "Lader således eders Lys skinne for Menneskene, at de må se eders gode Gerninger og ære eders Fader, som er i Himlene.",
+      "html": "Lader således eders <em>Lys</em> skinne for Menneskene, at de må se eders gode Gerninger og ære eders <em>Fader</em>, som er i Himlene."
     },
     "125": {
       "reference": "JOHANNES 20:19",
-      "text": "Da det nu var Aften på den samme Dag, den første Dag i Ugen, og Dørene der, hvor Disciplene opholdt sig, vare lukkede af Frygt for Jøderne, kom Jesus og stod midt iblandt dem, og han siger til dem: “Fred være med eder!”"
+      "text": "Da det nu var Aften på den samme Dag, den første Dag i Ugen, og Dørene der, hvor Disciplene opholdt sig, vare lukkede af Frygt for Jøderne, kom Jesus og stod midt iblandt dem, og han siger til dem: “Fred være med eder!”",
+      "html": "Da det nu var Aften på den samme Dag, den første Dag i Ugen, og Dørene der, hvor Disciplene opholdt sig, vare lukkede af Frygt for Jøderne, kom <em>Jesus</em> og stod midt iblandt dem, og han siger til dem: “<em>Fred</em> være med eder!”"
     },
     "126": {
       "reference": "JOHANNES 14:23",
-      "text": "Jesus svarede og sagde til ham: “Om nogen elsker mig, vil han holde mit Ord; og min Fader skal elske ham, og vi skulle komme til ham og tage Bolig hos ham."
+      "text": "Jesus svarede og sagde til ham: “Om nogen elsker mig, vil han holde mit Ord; og min Fader skal elske ham, og vi skulle komme til ham og tage Bolig hos ham.",
+      "html": "<em>Jesus</em> svarede og sagde til ham: “Om nogen elsker mig, vil han holde mit Ord; og min <em>Fader</em> skal elske ham, og vi skulle komme til ham og tage Bolig hos ham."
     },
     "127": {
       "reference": "JOHANNES 10:27",
@@ -512,11 +601,13 @@
     },
     "128": {
       "reference": "2 PETER 3:9",
-      "text": "Herren forhaler ikke Forjættelsen (som nogle agte det for en Forhaling), men han er langmodig for eders Skyld, idet han ikke vil, at nogen skal fortabes, men at alle skulle komme til Omvendelse."
+      "text": "Herren forhaler ikke Forjættelsen (som nogle agte det for en Forhaling), men han er langmodig for eders Skyld, idet han ikke vil, at nogen skal fortabes, men at alle skulle komme til Omvendelse.",
+      "html": "<strong>Herren</strong> forhaler ikke Forjættelsen (som nogle agte det for en Forhaling), men han er langmodig for eders Skyld, idet han ikke vil, at nogen skal fortabes, men at alle skulle komme til Omvendelse."
     },
     "129": {
       "reference": "JOHANNES 1:29",
-      "text": "Den næste Dag ser han Jesus komme til sig, og han siger: “Se det Guds Lam, som bærer Verdens Synd!"
+      "text": "Den næste Dag ser han Jesus komme til sig, og han siger: “Se det Guds Lam, som bærer Verdens Synd!",
+      "html": "Den næste Dag ser han <strong>Jesus</strong> komme til sig, og han siger: “Se det Guds Lam, som bærer Verdens Synd!"
     },
     "130": {
       "reference": "1 JOHANNES 1:7",
@@ -524,7 +615,8 @@
     },
     "131": {
       "reference": "JOHANNES 17:3",
-      "text": "Men dette er det evige Liv, at de kende dig, den eneste sande Gud, og den, du udsendte, Jesus Kristus."
+      "text": "Men dette er det evige Liv, at de kende dig, den eneste sande Gud, og den, du udsendte, Jesus Kristus.",
+      "html": "Men dette er det evige <strong>Liv</strong>, at de kende dig, den eneste sande <strong>Gud</strong>, og den, du udsendte, Jesus Kristus."
     },
     "132": {
       "reference": "LUKAS 18:1",
@@ -532,15 +624,18 @@
     },
     "133": {
       "reference": "HEBRÆERNE 13:8",
-      "text": "Jesus Kristus er i Går og i Dag den samme, ja, til evig Tid."
+      "text": "Jesus Kristus er i Går og i Dag den samme, ja, til evig Tid.",
+      "html": "<strong>Jesus</strong> <strong>Kristus</strong> er i Går og i Dag den samme, ja, til evig Tid."
     },
     "134": {
       "reference": "MATTHÆUS 22:37",
-      "text": "Men han sagde til ham: “Du skal elske Herren din Gud med hele dit Hjerte og med hele din Sjæl og med hele dit Sind."
+      "text": "Men han sagde til ham: “Du skal elske Herren din Gud med hele dit Hjerte og med hele din Sjæl og med hele dit Sind.",
+      "html": "Men han sagde til ham: “Du skal elske <em>Herren</em> din <em>Gud</em> med hele dit Hjerte og med hele din Sjæl og med hele dit Sind."
     },
     "135": {
       "reference": "2 KORINTERNE 5:21",
-      "text": "Den, som ikke kendte Synd, har han gjort til Synd for os, for at vi skulle blive Guds Retfærdighed i ham."
+      "text": "Den, som ikke kendte Synd, har han gjort til Synd for os, for at vi skulle blive Guds Retfærdighed i ham.",
+      "html": "Den, som ikke kendte Synd, har han gjort til Synd for os, for at vi skulle blive Guds <strong>Retfærdighed</strong> i ham."
     },
     "136": {
       "reference": "LUKAS 9:23",
@@ -548,7 +643,8 @@
     },
     "137": {
       "reference": "JOHANNES 14:27",
-      "text": "Fred efterlader jeg eder, min Fred giver jeg eder; jeg giver eder ikke, som Verden giver. Eders Hjerte forfærdes ikke og forsage ikke!"
+      "text": "Fred efterlader jeg eder, min Fred giver jeg eder; jeg giver eder ikke, som Verden giver. Eders Hjerte forfærdes ikke og forsage ikke!",
+      "html": "<strong>Fred</strong> efterlader jeg eder, min <strong>Fred</strong> giver jeg eder; jeg giver eder ikke, som Verden giver. Eders Hjerte forfærdes ikke og forsage ikke!"
     },
     "138": {
       "reference": "ROMERNE 8:26",
@@ -560,7 +656,8 @@
     },
     "140": {
       "reference": "JOHANNES 8:58",
-      "text": "Jesus sagde til dem: “Sandelig, sandelig, siger jeg eder, førend Abraham blev til, har jeg været.”"
+      "text": "Jesus sagde til dem: “Sandelig, sandelig, siger jeg eder, førend Abraham blev til, har jeg været.”",
+      "html": "<strong>Jesus</strong> sagde til dem: “Sandelig, sandelig, siger jeg eder, førend Abraham blev til, har jeg været.”"
     },
     "141": {
       "reference": "HEBRÆERNE 13:5",
@@ -572,7 +669,8 @@
     },
     "143": {
       "reference": "EFESERNE 2:10",
-      "text": "Thi vi ere hans Værk, skabte i Kristus Jesus til gode Gerninger, som Gud forud beredte, for at vi skulde vandre i dem."
+      "text": "Thi vi ere hans Værk, skabte i Kristus Jesus til gode Gerninger, som Gud forud beredte, for at vi skulde vandre i dem.",
+      "html": "Thi vi ere hans Værk, skabte i <strong>Kristus</strong> <strong>Jesus</strong> til gode Gerninger, som Gud forud beredte, for at vi skulde vandre i dem."
     },
     "144": {
       "reference": "EFESERNE 2:1",
@@ -580,11 +678,13 @@
     },
     "145": {
       "reference": "JOHANNES 1:1",
-      "text": "I Begyndelsen var Ordet, og Ordet var hos Gud, og Ordet var Gud."
+      "text": "I Begyndelsen var Ordet, og Ordet var hos Gud, og Ordet var Gud.",
+      "html": "I Begyndelsen var Ordet, og Ordet var hos <strong>Gud</strong>, og Ordet var <strong>Gud</strong>."
     },
     "146": {
       "reference": "ORDSPROGENE 3:5",
-      "text": "Stol på HERREN af hele dit Hjerte, men forlad dig ikke på din Forstand;"
+      "text": "Stol på HERREN af hele dit Hjerte, men forlad dig ikke på din Forstand;",
+      "html": "Stol på <em>HERREN</em> af hele dit <em>Hjerte</em>, men forlad dig ikke på din Forstand;"
     },
     "147": {
       "reference": "JOHANNES 6:37",
@@ -592,11 +692,13 @@
     },
     "148": {
       "reference": "2 MOSEBOG 3:14",
-      "text": "Gud svarede Moses: “Jeg er den, jeg er!” Og han sagde: “Således skal du sige til Israelitterne: JEG ER* har sendt mig til eder!” { [*Tydnig af Navnet Jahve (se Ordforklaringen under Herren.)] }"
+      "text": "Gud svarede Moses: “Jeg er den, jeg er!” Og han sagde: “Således skal du sige til Israelitterne: JEG ER* har sendt mig til eder!” { [*Tydnig af Navnet Jahve (se Ordforklaringen under Herren.)] }",
+      "html": "<strong>Gud</strong> svarede Moses: “Jeg er den, jeg er!” Og han sagde: “Således skal du sige til Israelitterne: JEG ER* har sendt mig til eder!” { [*Tydnig af Navnet Jahve (se Ordforklaringen under <strong>Herren</strong>.)] }"
     },
     "149": {
       "reference": "2 KORINTERNE 1:2",
-      "text": "Nåde være med eder og Fred fra Gud vor Fader og den Herre Jesus Kristus!"
+      "text": "Nåde være med eder og Fred fra Gud vor Fader og den Herre Jesus Kristus!",
+      "html": "<strong>Nåde</strong> være med eder og <strong>Fred</strong> fra Gud vor Fader og den Herre Jesus Kristus!"
     },
     "150": {
       "reference": "JOEL 2:28",
@@ -620,11 +722,13 @@
     },
     "155": {
       "reference": "EFESERNE 1:3",
-      "text": "Lovet være Gud og vor Herres Jesu Kristi Fader, som har velsignet os med al åndelig Velsignelse i det himmelske i Kristus,"
+      "text": "Lovet være Gud og vor Herres Jesu Kristi Fader, som har velsignet os med al åndelig Velsignelse i det himmelske i Kristus,",
+      "html": "Lovet være <em>Gud</em> og vor Herres Jesu Kristi <em>Fader</em>, som har velsignet os med al åndelig Velsignelse i det himmelske i Kristus,"
     },
     "156": {
       "reference": "GALATERNE 3:28",
-      "text": "Her er ikke Jøde eller Græker; her er ikke Træl eller fri; her er ikke Mand og Kvinde; thi alle ere I én i Kristus Jesus."
+      "text": "Her er ikke Jøde eller Græker; her er ikke Træl eller fri; her er ikke Mand og Kvinde; thi alle ere I én i Kristus Jesus.",
+      "html": "Her er ikke Jøde eller Græker; her er ikke Træl eller fri; her er ikke Mand og Kvinde; thi alle ere I én i <strong>Kristus</strong> <strong>Jesus</strong>."
     },
     "157": {
       "reference": "JAKOB 1:22",
@@ -636,7 +740,8 @@
     },
     "159": {
       "reference": "JOHANNES 3:2",
-      "text": "Denne kom til ham om Natten og sagde til ham: “Rabbi! vi vide. at du er en Lærer kommen fra Gud; thi ingen kan gøre disse Tegn, som du gør, uden Gud er med ham.”"
+      "text": "Denne kom til ham om Natten og sagde til ham: “Rabbi! vi vide. at du er en Lærer kommen fra Gud; thi ingen kan gøre disse Tegn, som du gør, uden Gud er med ham.”",
+      "html": "Denne kom til ham om Natten og sagde til ham: “Rabbi! vi vide. at du er en Lærer kommen fra <strong>Gud</strong>; thi ingen kan gøre disse Tegn, som du gør, uden <strong>Gud</strong> er med ham.”"
     },
     "160": {
       "reference": "APOSTELENES GERNINGER 3:19",
@@ -644,7 +749,8 @@
     },
     "161": {
       "reference": "JEREMIAS 29:11",
-      "text": "Thi jeg ved, hvilke Tanker jeg tænker om eder, lyder det fra HERREN, Tanker om Fred og ikke om Ulykke, at jeg må give eder Fremtid og Håb."
+      "text": "Thi jeg ved, hvilke Tanker jeg tænker om eder, lyder det fra HERREN, Tanker om Fred og ikke om Ulykke, at jeg må give eder Fremtid og Håb.",
+      "html": "Thi jeg ved, hvilke Tanker jeg tænker om eder, lyder det fra <em>HERREN</em>, Tanker om <em>Fred</em> og ikke om Ulykke, at jeg må give eder Fremtid og Håb."
     },
     "162": {
       "reference": "JOHANNES 3:8",
@@ -652,31 +758,38 @@
     },
     "163": {
       "reference": "1 JOHANNES 2:1",
-      "text": "Mine Børn! dette skriver jeg til eder, for at I ikke skulle synde. Og dersom nogen synder, have vi en Talsmand hos Faderen, Jesus Kristus, den retfærdige,"
+      "text": "Mine Børn! dette skriver jeg til eder, for at I ikke skulle synde. Og dersom nogen synder, have vi en Talsmand hos Faderen, Jesus Kristus, den retfærdige,",
+      "html": "Mine Børn! dette skriver jeg til eder, for at I ikke skulle synde. Og dersom nogen synder, have vi en Talsmand hos Faderen, <strong>Jesus</strong> <strong>Kristus</strong>, den retfærdige,"
     },
     "164": {
       "reference": "JOHANNES 11:25",
-      "text": "Jesus sagde til hende: “Jeg er Opstandelsen og Livet; den, som tror på mig, skal leve, om han end dør."
+      "text": "Jesus sagde til hende: “Jeg er Opstandelsen og Livet; den, som tror på mig, skal leve, om han end dør.",
+      "html": "<strong>Jesus</strong> sagde til hende: “Jeg er Opstandelsen og Livet; den, som tror på mig, skal leve, om han end dør."
     },
     "165": {
       "reference": "APOSTELENES GERNINGER 17:30",
-      "text": "Efter at Gud altså har båret over med disse Vankundighedens Tider, byder han nu Menneskene at de alle og alle Vegne skulle omvende sig."
+      "text": "Efter at Gud altså har båret over med disse Vankundighedens Tider, byder han nu Menneskene at de alle og alle Vegne skulle omvende sig.",
+      "html": "Efter at <em>Gud</em> altså har båret over med disse Vankundighedens Tider, byder han nu Menneskene at de alle og alle Vegne skulle omvende sig."
     },
     "166": {
       "reference": "JOHANNES 3:17",
-      "text": "Thi Gud sendte ikke sin Søn til Verden, for at han skal dømme Verden, men for at Verden skal frelses ved ham."
+      "text": "Thi Gud sendte ikke sin Søn til Verden, for at han skal dømme Verden, men for at Verden skal frelses ved ham.",
+      "html": "Thi <strong>Gud</strong> sendte ikke sin Søn til Verden, for at han skal dømme Verden, men for at Verden skal frelses ved ham."
     },
     "167": {
       "reference": "1 MOSEBOG 1:27",
-      "text": "Og Gud skabte Mennesket* i sit Billede; i Guds Billede skabte han det, som Mand og Kvinde skabte han dem; { [*se til 1 Mos. 2, 15. Visd. 2, 23. Sir. 17, 3. Matt. 19, 4. Mark. 10, 6. 1 Kor. 11, 7. Ef. 4, 24. Kol. 3, 10. 1 Tim. 2, 13. Jak. 3, 9.] }"
+      "text": "Og Gud skabte Mennesket* i sit Billede; i Guds Billede skabte han det, som Mand og Kvinde skabte han dem; { [*se til 1 Mos. 2, 15. Visd. 2, 23. Sir. 17, 3. Matt. 19, 4. Mark. 10, 6. 1 Kor. 11, 7. Ef. 4, 24. Kol. 3, 10. 1 Tim. 2, 13. Jak. 3, 9.] }",
+      "html": "Og <strong>Gud</strong> skabte Mennesket* i sit Billede; i Guds Billede skabte han det, som Mand og Kvinde skabte han dem; { [*se til 1 Mos. 2, 15. Visd. 2, 23. Sir. 17, 3. Matt. 19, 4. Mark. 10, 6. 1 Kor. 11, 7. Ef. 4, 24. Kol. 3, 10. 1 Tim. 2, 13. Jak. 3, 9.] }"
     },
     "168": {
       "reference": "JAKOB 4:7",
-      "text": "Underordner eder derfor under Gud; men står Djævelen imod, så skal han fly fra eder;"
+      "text": "Underordner eder derfor under Gud; men står Djævelen imod, så skal han fly fra eder;",
+      "html": "Underordner eder derfor under <strong>Gud</strong>; men står Djævelen imod, så skal han fly fra eder;"
     },
     "169": {
       "reference": "MATTHÆUS 25:31",
-      "text": "Men når Menneskesønnen kommer i sin Herlighed og alle Englene med ham, da skal han sidde på sin Herligheds Trone."
+      "text": "Men når Menneskesønnen kommer i sin Herlighed og alle Englene med ham, da skal han sidde på sin Herligheds Trone.",
+      "html": "Men når Menneskesønnen kommer i sin <strong>Herlighed</strong> og alle Englene med ham, da skal han sidde på sin Herligheds Trone."
     },
     "170": {
       "reference": "ROMERNE 10:17",
@@ -684,27 +797,33 @@
     },
     "171": {
       "reference": "APOSTELENES GERNINGER 10:34",
-      "text": "Men Peter oplod Munden og sagde: “Jeg forstår i Sandhed, at Gud ikke anser Personer;"
+      "text": "Men Peter oplod Munden og sagde: “Jeg forstår i Sandhed, at Gud ikke anser Personer;",
+      "html": "Men Peter oplod Munden og sagde: “Jeg forstår i <strong>Sandhed</strong>, at <strong>Gud</strong> ikke anser Personer;"
     },
     "172": {
       "reference": "APOSTELENES GERNINGER 4:31",
-      "text": "Og da de havde bedt, rystedes Stedet, hvor de vare forsamlede; og de bleve alle fyldte med den Helligånd, og de talte Guds Ord med Frimodighed."
+      "text": "Og da de havde bedt, rystedes Stedet, hvor de vare forsamlede; og de bleve alle fyldte med den Helligånd, og de talte Guds Ord med Frimodighed.",
+      "html": "Og da de havde bedt, rystedes Stedet, hvor de vare forsamlede; og de bleve alle fyldte med den <strong>Hellig</strong><strong>ånd</strong>, og de talte Guds Ord med Frimodighed."
     },
     "173": {
       "reference": "ROMERNE 10:9",
-      "text": "Thi dersom du med din Mund bekender Jesus som Herre og tror i dit Hjerte, at Gud oprejste ham fra de døde, da skal du blive frelst."
+      "text": "Thi dersom du med din Mund bekender Jesus som Herre og tror i dit Hjerte, at Gud oprejste ham fra de døde, da skal du blive frelst.",
+      "html": "Thi dersom du med din Mund bekender <strong>Jesus</strong> som <strong>Herre</strong> og tror i dit Hjerte, at Gud oprejste ham fra de døde, da skal du blive frelst."
     },
     "174": {
       "reference": "JAKOB 1:27",
-      "text": "En ren og ubesmittet Gudsdyrkelse for Gud og Faderen er dette, at besøge faderløse og Enker i deres Trængsel, at holde sig selv uplettet af Verden."
+      "text": "En ren og ubesmittet Gudsdyrkelse for Gud og Faderen er dette, at besøge faderløse og Enker i deres Trængsel, at holde sig selv uplettet af Verden.",
+      "html": "En ren og ubesmittet Gudsdyrkelse for <strong>Gud</strong> og Faderen er dette, at besøge faderløse og Enker i deres Trængsel, at holde sig selv uplettet af Verden."
     },
     "175": {
       "reference": "JOHANNES 5:39",
-      "text": "I ransage Skrifterne, fordi I mene i dem at have evigt Liv; og det er dem, som vidne om mig."
+      "text": "I ransage Skrifterne, fordi I mene i dem at have evigt Liv; og det er dem, som vidne om mig.",
+      "html": "I ransage Skrifterne, fordi I mene i dem at have evigt <strong>Liv</strong>; og det er dem, som vidne om mig."
     },
     "176": {
       "reference": "EFESERNE 1:13",
-      "text": "i hvem også I, da I hørte Sandhedens Ord, Evangeliet om eders Frelse, i hvem I også, da I bleve troende, bleve beseglede med Forjættelsens hellige Ånd,"
+      "text": "i hvem også I, da I hørte Sandhedens Ord, Evangeliet om eders Frelse, i hvem I også, da I bleve troende, bleve beseglede med Forjættelsens hellige Ånd,",
+      "html": "i hvem også I, da I hørte Sandhedens Ord, Evangeliet om eders <strong>Frelse</strong>, i hvem I også, da I bleve troende, bleve beseglede med Forjættelsens hellige Ånd,"
     },
     "177": {
       "reference": "AABENBARINGEN 21:1",
@@ -712,19 +831,23 @@
     },
     "178": {
       "reference": "1 MOSEBOG 1:28",
-      "text": "og Gud velsignede dem, og Gud sagde til dem: “Bliv frugtbare og mangfoldige og opfyld Jorden, gør eder til Herre over den og hersk over Havets Fisk og Himmelens Fugle, Kvæget og alle vildtlevende Dyr, der rører sig på Jorden!”"
+      "text": "og Gud velsignede dem, og Gud sagde til dem: “Bliv frugtbare og mangfoldige og opfyld Jorden, gør eder til Herre over den og hersk over Havets Fisk og Himmelens Fugle, Kvæget og alle vildtlevende Dyr, der rører sig på Jorden!”",
+      "html": "og <strong>Gud</strong> velsignede dem, og <strong>Gud</strong> sagde til dem: “Bliv frugtbare og mangfoldige og opfyld Jorden, gør eder til Herre over den og hersk over Havets Fisk og Himmelens Fugle, Kvæget og alle vildtlevende Dyr, der rører sig på Jorden!”"
     },
     "179": {
       "reference": "2 MOSEBOG 20:8",
-      "text": "Kom Hviledagen* i Hu, så du holder den hellig! { [*dvs. Sabbatsdagen.] }"
+      "text": "Kom Hviledagen* i Hu, så du holder den hellig! { [*dvs. Sabbatsdagen.] }",
+      "html": "Kom Hviledagen* i Hu, så du holder den <strong>hellig</strong>! { [*dvs. Sabbatsdagen.] }"
     },
     "180": {
       "reference": "EFESERNE 5:25",
-      "text": "I Mænd! elsker eders Hustruer, ligesom også Kristus elskede Menigheden og hengav sig selv for den,"
+      "text": "I Mænd! elsker eders Hustruer, ligesom også Kristus elskede Menigheden og hengav sig selv for den,",
+      "html": "I Mænd! elsker eders Hustruer, ligesom også <strong>Kristus</strong> elskede Menigheden og hengav sig selv for den,"
     },
     "181": {
       "reference": "1 PETER 1:3",
-      "text": "Lovet være Gud og vor Herres Jesu Kristi Fader, som efter sin store Barmhjertighed har genfødt os til et levende Håb ved Jesu Kristi Opstandelse fra de døde,"
+      "text": "Lovet være Gud og vor Herres Jesu Kristi Fader, som efter sin store Barmhjertighed har genfødt os til et levende Håb ved Jesu Kristi Opstandelse fra de døde,",
+      "html": "Lovet være <strong>Gud</strong> og vor Herres Jesu Kristi <strong>Fader</strong>, som efter sin store Barmhjertighed har genfødt os til et levende Håb ved Jesu Kristi Opstandelse fra de døde,"
     },
     "182": {
       "reference": "1 KORINTERNE 13:4",
@@ -732,19 +855,23 @@
     },
     "183": {
       "reference": "JOHANNES 6:35",
-      "text": "Jesus sagde til dem: “Jeg er Livets Brød. Den, som kommer til mig, skal ikke hungre; og den, som tror på mig, skal aldrig tørste."
+      "text": "Jesus sagde til dem: “Jeg er Livets Brød. Den, som kommer til mig, skal ikke hungre; og den, som tror på mig, skal aldrig tørste.",
+      "html": "<strong>Jesus</strong> sagde til dem: “Jeg er Livets Brød. Den, som kommer til mig, skal ikke hungre; og den, som tror på mig, skal aldrig tørste."
     },
     "184": {
       "reference": "JUDAS 1:2",
-      "text": "Barmhjertighed og Fred og Kærlighed vorde eder mangfoldig til Del!"
+      "text": "Barmhjertighed og Fred og Kærlighed vorde eder mangfoldig til Del!",
+      "html": "<strong>Barmhjertighed</strong> og <strong>Fred</strong> og Kærlighed vorde eder mangfoldig til Del!"
     },
     "185": {
       "reference": "JOHANNES 21:25",
-      "text": "Men der er også mange andre Ting, som Jesus har gjort, og dersom de skulde skrives enkeltvis. mener jeg, at ikke hele Verden kunde rumme de Bøger, som da bleve skrevne."
+      "text": "Men der er også mange andre Ting, som Jesus har gjort, og dersom de skulde skrives enkeltvis. mener jeg, at ikke hele Verden kunde rumme de Bøger, som da bleve skrevne.",
+      "html": "Men der er også mange andre Ting, som <strong>Jesus</strong> har gjort, og dersom de skulde skrives enkeltvis. mener jeg, at ikke hele Verden kunde rumme de Bøger, som da bleve skrevne."
     },
     "186": {
       "reference": "MATTHÆUS 6:25",
-      "text": "Derfor siger jeg eder: Bekymrer eder ikke for eders Liv, hvad I skulle spise, eller hvad I skulle drikke; ikke heller for eders Legeme, hvad I skulle iføre eder. Er ikke Livet mere end Maden, og Legemet mere end Klæderne?"
+      "text": "Derfor siger jeg eder: Bekymrer eder ikke for eders Liv, hvad I skulle spise, eller hvad I skulle drikke; ikke heller for eders Legeme, hvad I skulle iføre eder. Er ikke Livet mere end Maden, og Legemet mere end Klæderne?",
+      "html": "Derfor siger jeg eder: Bekymrer eder ikke for eders <strong>Liv</strong>, hvad I skulle spise, eller hvad I skulle drikke; ikke heller for eders Legeme, hvad I skulle iføre eder. Er ikke Livet mere end Maden, og Legemet mere end Klæderne?"
     },
     "187": {
       "reference": "ROMERNE 1:6",
@@ -752,7 +879,8 @@
     },
     "188": {
       "reference": "ESAJAS 53:4",
-      "text": "Og dog - vore Sygdomme bar han, tog vore Smerter på sig; vi regnede ham for plaget, slagen, gjort elendig af Gud."
+      "text": "Og dog - vore Sygdomme bar han, tog vore Smerter på sig; vi regnede ham for plaget, slagen, gjort elendig af Gud.",
+      "html": "Og dog - vore Sygdomme bar han, tog vore Smerter på sig; vi regnede ham for plaget, slagen, gjort elendig af <strong>Gud</strong>."
     },
     "189": {
       "reference": "EFESERNE 1:22",
@@ -764,15 +892,18 @@
     },
     "191": {
       "reference": "HEBRÆERNE 12:2",
-      "text": "idet vi se hen til Troens Begynder og Fuldender, Jesus, som for den foran ham liggende Glædes Skyld udholdt et Kors, idet han ringeagtede Skændselen, og som har taget Sæde på højre Side af Guds Trone."
+      "text": "idet vi se hen til Troens Begynder og Fuldender, Jesus, som for den foran ham liggende Glædes Skyld udholdt et Kors, idet han ringeagtede Skændselen, og som har taget Sæde på højre Side af Guds Trone.",
+      "html": "idet vi se hen til Troens Begynder og Fuldender, <strong>Jesus</strong>, som for den foran ham liggende Glædes Skyld udholdt et Kors, idet han ringeagtede Skændselen, og som har taget Sæde på højre Side af Guds Trone."
     },
     "192": {
       "reference": "APOSTELENES GERNINGER 2:22",
-      "text": "I israelitiske Mænd! hører disse Ord: Jesus af Nazareth, en Mand, som fra Gud var godtgjort for eder ved kraftige Gerninger og Undere og Tegn, hvilke Gud gjorde ved ham midt iblandt eder, som I jo selv vide,"
+      "text": "I israelitiske Mænd! hører disse Ord: Jesus af Nazareth, en Mand, som fra Gud var godtgjort for eder ved kraftige Gerninger og Undere og Tegn, hvilke Gud gjorde ved ham midt iblandt eder, som I jo selv vide,",
+      "html": "I israelitiske Mænd! hører disse Ord: <strong>Jesus</strong> af Nazareth, en Mand, som fra <strong>Gud</strong> var godtgjort for eder ved kraftige Gerninger og Undere og Tegn, hvilke Gud gjorde ved ham midt iblandt eder, som I jo selv vide,"
     },
     "193": {
       "reference": "ROMERNE 8:18",
-      "text": "Thi jeg holder for, at den nærværende Tids Lidelser ikke ere at regne imod den Herlighed, som skal åbenbares på os."
+      "text": "Thi jeg holder for, at den nærværende Tids Lidelser ikke ere at regne imod den Herlighed, som skal åbenbares på os.",
+      "html": "Thi jeg holder for, at den nærværende Tids Lidelser ikke ere at regne imod den <em>Herlighed</em>, som skal åbenbares på os."
     },
     "194": {
       "reference": "APOSTELENES GERNINGER 17:26",
@@ -780,15 +911,18 @@
     },
     "195": {
       "reference": "JOHANNES 20:21",
-      "text": "Jesus sagde da atter til dem: “Fred være med eder! Ligesom Faderen har udsendt mig, således sender også jeg eder.”"
+      "text": "Jesus sagde da atter til dem: “Fred være med eder! Ligesom Faderen har udsendt mig, således sender også jeg eder.”",
+      "html": "<strong>Jesus</strong> sagde da atter til dem: “<strong>Fred</strong> være med eder! Ligesom Faderen har udsendt mig, således sender også jeg eder.”"
     },
     "196": {
       "reference": "MATTHÆUS 5:3",
-      "text": "“Salige ere de fattige i Ånden, thi Himmeriges Rige er deres."
+      "text": "“Salige ere de fattige i Ånden, thi Himmeriges Rige er deres.",
+      "html": "“Salige ere de fattige i Ånden, thi Himmeriges <strong>Rige</strong> er deres."
     },
     "197": {
       "reference": "KOLOSSENSERN 1:13",
-      "text": "han, som friede os ud af Mørkets Magt og satte os over i sin elskede Søns Rige,"
+      "text": "han, som friede os ud af Mørkets Magt og satte os over i sin elskede Søns Rige,",
+      "html": "han, som friede os ud af Mørkets Magt og satte os over i sin elskede Søns <strong>Rige</strong>,"
     },
     "198": {
       "reference": "LUKAS 7:36",
@@ -796,11 +930,13 @@
     },
     "199": {
       "reference": "ESAJAS 6:1",
-      "text": "I Kong Uzzijas Dødsår så jeg Herren sidde på en såre høj Trone, og hans Slæb fyldte Helligdommen."
+      "text": "I Kong Uzzijas Dødsår så jeg Herren sidde på en såre høj Trone, og hans Slæb fyldte Helligdommen.",
+      "html": "I Kong Uzzijas Dødsår så jeg <strong>Herren</strong> sidde på en såre høj Trone, og hans Slæb fyldte Helligdommen."
     },
     "200": {
       "reference": "MARKUS 1:15",
-      "text": "og sagde: “Tiden er fuldkommet, og Guds Rige er kommet nær; omvender eder og tror på Evangeliet!”"
+      "text": "og sagde: “Tiden er fuldkommet, og Guds Rige er kommet nær; omvender eder og tror på Evangeliet!”",
+      "html": "og sagde: “Tiden er fuldkommet, og Guds <strong>Rige</strong> er kommet nær; omvender eder og tror på Evangeliet!”"
     },
     "201": {
       "reference": "EFESERNE 5:21",
@@ -808,11 +944,13 @@
     },
     "202": {
       "reference": "1 KORINTERNE 6:19",
-      "text": "Eller vide I ikke, at eders Legeme er et Tempel for den Helligånd, som er i eder, hvilken I have fra Gud, og at I ikke ere eders egne?"
+      "text": "Eller vide I ikke, at eders Legeme er et Tempel for den Helligånd, som er i eder, hvilken I have fra Gud, og at I ikke ere eders egne?",
+      "html": "Eller vide I ikke, at eders Legeme er et Tempel for den <strong>Hellig</strong><strong>ånd</strong>, som er i eder, hvilken I have fra Gud, og at I ikke ere eders egne?"
     },
     "203": {
       "reference": "LUKAS 19:10",
-      "text": "thi Menneskesønnen er kommen for at søge og frelse det fortabte.”"
+      "text": "thi Menneskesønnen er kommen for at søge og frelse det fortabte.”",
+      "html": "thi Menneskesønnen er kommen for at søge og <strong>frelse</strong> det fortabte.”"
     },
     "204": {
       "reference": "MATTHÆUS 28:20",
@@ -820,7 +958,8 @@
     },
     "205": {
       "reference": "HEBRÆERNE 4:14",
-      "text": "Efterdi vi altså have en stor Ypperstepræst, som er gået igennem Himlene, Jesus, Guds Søn, da lader os holde fast ved Bekendelsen!"
+      "text": "Efterdi vi altså have en stor Ypperstepræst, som er gået igennem Himlene, Jesus, Guds Søn, da lader os holde fast ved Bekendelsen!",
+      "html": "Efterdi vi altså have en stor Ypperstepræst, som er gået igennem Himlene, <strong>Jesus</strong>, Guds Søn, da lader os holde fast ved Bekendelsen!"
     },
     "206": {
       "reference": "1 JOHANNES 3:2",
@@ -840,15 +979,18 @@
     },
     "210": {
       "reference": "LUKAS 23:34",
-      "text": "Men Jesus sagde: “Fader! forlad dem; thi de vide ikke, hvad de gøre.” Men de delte hans Klæder imellem sig ved Lodkastning."
+      "text": "Men Jesus sagde: “Fader! forlad dem; thi de vide ikke, hvad de gøre.” Men de delte hans Klæder imellem sig ved Lodkastning.",
+      "html": "Men <strong>Jesus</strong> sagde: “<strong>Fader</strong>! forlad dem; thi de vide ikke, hvad de gøre.” Men de delte hans Klæder imellem sig ved Lodkastning."
     },
     "211": {
       "reference": "MATTHÆUS 6:24",
-      "text": "Ingen kan tjene to Herrer; thi han må enten hade den ene og elske den anden eller holde sig til den ene og ringeagte den anden. I kunne ikke tjene Gud og Mammon*. { [*Rigdom.] }"
+      "text": "Ingen kan tjene to Herrer; thi han må enten hade den ene og elske den anden eller holde sig til den ene og ringeagte den anden. I kunne ikke tjene Gud og Mammon*. { [*Rigdom.] }",
+      "html": "Ingen kan tjene to Herrer; thi han må enten hade den ene og elske den anden eller holde sig til den ene og ringeagte den anden. I kunne ikke tjene <strong>Gud</strong> og Mammon*. { [*Rigdom.] }"
     },
     "212": {
       "reference": "FILIPPERNE 4:19",
-      "text": "Men min Gud skal efter sin Rigdom fuldelig give eder alt, hvad I have nødig, i Herlighed i Kristus Jesus."
+      "text": "Men min Gud skal efter sin Rigdom fuldelig give eder alt, hvad I have nødig, i Herlighed i Kristus Jesus.",
+      "html": "Men min <strong>Gud</strong> skal efter sin Rigdom fuldelig give eder alt, hvad I have nødig, i <strong>Herlighed</strong> i Kristus Jesus."
     },
     "213": {
       "reference": "MATTHÆUS 18:20",
@@ -856,7 +998,8 @@
     },
     "214": {
       "reference": "JAKOB 4:6",
-      "text": "Derfor siger Skriften: “Gud står de hoffærdige imod, men de ydmyge giver han Nåde.”"
+      "text": "Derfor siger Skriften: “Gud står de hoffærdige imod, men de ydmyge giver han Nåde.”",
+      "html": "Derfor siger Skriften: “<strong>Gud</strong> står de hoffærdige imod, men de ydmyge giver han <strong>Nåde</strong>.”"
     },
     "215": {
       "reference": "SALME 19:1",
@@ -876,7 +1019,8 @@
     },
     "219": {
       "reference": "MARKUS 12:30",
-      "text": "og du skal elske Herren, din Gud af hele dit Hjerte og af hele din Sjæl og af hele dit Sind og af hele din Styrke."
+      "text": "og du skal elske Herren, din Gud af hele dit Hjerte og af hele din Sjæl og af hele dit Sind og af hele din Styrke.",
+      "html": "og du skal elske <em>Herren</em>, din <em>Gud</em> af hele dit Hjerte og af hele din Sjæl og af hele dit Sind og af hele din Styrke."
     },
     "220": {
       "reference": "PRÆDIKEREN 3:1",
@@ -884,11 +1028,13 @@
     },
     "221": {
       "reference": "APOSTELENES GERNINGER 2:17",
-      "text": "“Og det skal ske i de sidste Dage, siger Gud, da vil jeg udgyde af min Ånd over alt Kød; og eders Sønner og eders Døtre skulle profetere, og de unge iblandt eder skulle se Syner, og de gamle iblandt eder skulle have Drømme."
+      "text": "“Og det skal ske i de sidste Dage, siger Gud, da vil jeg udgyde af min Ånd over alt Kød; og eders Sønner og eders Døtre skulle profetere, og de unge iblandt eder skulle se Syner, og de gamle iblandt eder skulle have Drømme.",
+      "html": "“Og det skal ske i de sidste Dage, siger <em>Gud</em>, da vil jeg udgyde af min Ånd over alt Kød; og eders Sønner og eders Døtre skulle profetere, og de unge iblandt eder skulle se Syner, og de gamle iblandt eder skulle have Drømme."
     },
     "222": {
       "reference": "FILIPPERNE 4:4",
-      "text": "Glæder eder i Herren altid; atter siger jeg: glæder eder!"
+      "text": "Glæder eder i Herren altid; atter siger jeg: glæder eder!",
+      "html": "Glæder eder i <em>Herren</em> altid; atter siger jeg: glæder eder!"
     },
     "223": {
       "reference": "LUKAS 6:38",
@@ -896,19 +1042,23 @@
     },
     "224": {
       "reference": "ROMERNE 3:21",
-      "text": "Men nu er uden Lov Guds Retfærdighed åbenbaret, om hvilken der vidnes af Loven og Profeterne."
+      "text": "Men nu er uden Lov Guds Retfærdighed åbenbaret, om hvilken der vidnes af Loven og Profeterne.",
+      "html": "Men nu er uden <strong>Lov</strong> Guds <strong>Retfærdighed</strong> åbenbaret, om hvilken der vidnes af Loven og Profeterne."
     },
     "225": {
       "reference": "JOHANNES 13:35",
-      "text": "Derpå skulle alle kende, at I ere mine Disciple, om I have indbyrdes Kærlighed.”"
+      "text": "Derpå skulle alle kende, at I ere mine Disciple, om I have indbyrdes Kærlighed.”",
+      "html": "Derpå skulle alle kende, at I ere mine Disciple, om I have indbyrdes <em>Kærlighed</em>.”"
     },
     "226": {
       "reference": "ROMERNE 15:4",
-      "text": "Thi alt, hvad der er skrevet tilforn, det er skrevet til vor Belæring, for at vi skulle have Håbet ved Udholdenheden og Skrifternes Trøst."
+      "text": "Thi alt, hvad der er skrevet tilforn, det er skrevet til vor Belæring, for at vi skulle have Håbet ved Udholdenheden og Skrifternes Trøst.",
+      "html": "Thi alt, hvad der er skrevet tilforn, det er skrevet til vor Belæring, for at vi skulle have Håbet ved Udholdenheden og Skrifternes <strong>Trøst</strong>."
     },
     "227": {
       "reference": "1 JOHANNES 4:8",
-      "text": "Den, som ikke elsker, kender ikke Gud, thi Gud er Kærlighed."
+      "text": "Den, som ikke elsker, kender ikke Gud, thi Gud er Kærlighed.",
+      "html": "Den, som ikke elsker, kender ikke <strong>Gud</strong>, thi <strong>Gud</strong> er Kærlighed."
     },
     "228": {
       "reference": "1 JOHANNES 2:2",
@@ -920,11 +1070,13 @@
     },
     "230": {
       "reference": "1 KORINTERNE 13:1",
-      "text": "Taler jeg med Menneskers og Engles Tunger, men ikke har Kærlighed, da er jeg bleven et lydende Malm eller en klingende Bjælde."
+      "text": "Taler jeg med Menneskers og Engles Tunger, men ikke har Kærlighed, da er jeg bleven et lydende Malm eller en klingende Bjælde.",
+      "html": "Taler jeg med Menneskers og Engles Tunger, men ikke har <strong>Kærlighed</strong>, da er jeg bleven et lydende Malm eller en klingende Bjælde."
     },
     "231": {
       "reference": "JAKOB 1:13",
-      "text": "Ingen sige, når han fristes: “Jeg fristes af Gud;” thi Gud kan ikke fristes af det onde, og selv frister han ingen;"
+      "text": "Ingen sige, når han fristes: “Jeg fristes af Gud;” thi Gud kan ikke fristes af det onde, og selv frister han ingen;",
+      "html": "Ingen sige, når han fristes: “Jeg fristes af <strong>Gud</strong>;” thi <strong>Gud</strong> kan ikke fristes af det onde, og selv frister han ingen;"
     },
     "232": {
       "reference": "EFESERNE 2:19",
@@ -932,7 +1084,8 @@
     },
     "233": {
       "reference": "JOHANNES 10:28",
-      "text": "og jeg giver dem et evigt Liv, og de skulle i al Evighed ikke fortabes, og ingen skal rive dem ud af min Hånd."
+      "text": "og jeg giver dem et evigt Liv, og de skulle i al Evighed ikke fortabes, og ingen skal rive dem ud af min Hånd.",
+      "html": "og jeg giver dem et evigt <strong>Liv</strong>, og de skulle i al Evighed ikke fortabes, og ingen skal rive dem ud af min H<strong>ånd</strong>."
     },
     "234": {
       "reference": "JAKOB 1:19",
@@ -940,7 +1093,8 @@
     },
     "235": {
       "reference": "2 PETER 1:3",
-      "text": "Såsom hans guddommelige Magt har skænket os alt, hvad der hører til Liv og Gudfrygtighed ved Erkendelsen af ham, som kaldte os ved sin Herlighed og Kraft,"
+      "text": "Såsom hans guddommelige Magt har skænket os alt, hvad der hører til Liv og Gudfrygtighed ved Erkendelsen af ham, som kaldte os ved sin Herlighed og Kraft,",
+      "html": "Såsom hans guddommelige Magt har skænket os alt, hvad der hører til <strong>Liv</strong> og Gudfrygtighed ved Erkendelsen af ham, som kaldte os ved sin <strong>Herlighed</strong> og Kraft,"
     },
     "236": {
       "reference": "LUKAS 5:1",
@@ -956,23 +1110,28 @@
     },
     "239": {
       "reference": "JAKOB 1:12",
-      "text": "Salig den Mand, som holder Prøvelse ud; thi når han har stået Prøve, skal han få Livets Krans, som Herren har forjættet dem, der elske ham."
+      "text": "Salig den Mand, som holder Prøvelse ud; thi når han har stået Prøve, skal han få Livets Krans, som Herren har forjættet dem, der elske ham.",
+      "html": "<strong>Salig</strong> den Mand, som holder Prøvelse ud; thi når han har stået Prøve, skal han få Livets Krans, som <strong>Herren</strong> har forjættet dem, der elske ham."
     },
     "240": {
       "reference": "2 TIMOTEUS 1:7",
-      "text": "Thi Gud har ikke givet os Fejgheds Ånd, men Krafts og Kærligheds og Sindigheds Ånd."
+      "text": "Thi Gud har ikke givet os Fejgheds Ånd, men Krafts og Kærligheds og Sindigheds Ånd.",
+      "html": "Thi <strong>Gud</strong> har ikke givet os Fejgheds Ånd, men Krafts og Kærligheds og Sindigheds Ånd."
     },
     "241": {
       "reference": "APOSTELENES GERNINGER 4:32",
-      "text": "Men de troendes Mængde havde ét Hjerte og én Sjæl; og end ikke én kaldte noget af det, han ejede, sit eget; men de havde alle Ting fælles."
+      "text": "Men de troendes Mængde havde ét Hjerte og én Sjæl; og end ikke én kaldte noget af det, han ejede, sit eget; men de havde alle Ting fælles.",
+      "html": "Men de troendes Mængde havde ét <strong>Hjerte</strong> og én Sjæl; og end ikke én kaldte noget af det, han ejede, sit eget; men de havde alle Ting fælles."
     },
     "242": {
       "reference": "HEBRÆERNE 7:25",
-      "text": "hvorfor han også kan fuldkomment frelse dem, som komme til Gud ved ham, efterdi han lever altid til at gå i Forbøn for dem."
+      "text": "hvorfor han også kan fuldkomment frelse dem, som komme til Gud ved ham, efterdi han lever altid til at gå i Forbøn for dem.",
+      "html": "hvorfor han også kan fuldkomment <em>frelse</em> dem, som komme til <em>Gud</em> ved ham, efterdi han lever altid til at gå i Forbøn for dem."
     },
     "243": {
       "reference": "ROMERNE 12:3",
-      "text": "Thi ved den Nåde, som er given mig, siger jeg til enhver iblandt eder, at han ikke skal tænke højere om sig selv, end han bør tænke, men tænke med Betænksomhed, efter som Gud tildelte enhver Troens Mål."
+      "text": "Thi ved den Nåde, som er given mig, siger jeg til enhver iblandt eder, at han ikke skal tænke højere om sig selv, end han bør tænke, men tænke med Betænksomhed, efter som Gud tildelte enhver Troens Mål.",
+      "html": "Thi ved den <strong>Nåde</strong>, som er given mig, siger jeg til enhver iblandt eder, at han ikke skal tænke højere om sig selv, end han bør tænke, men tænke med Betænksomhed, efter som <strong>Gud</strong> tildelte enhver Troens Mål."
     },
     "244": {
       "reference": "JOHANNES 15:7",
@@ -980,15 +1139,18 @@
     },
     "245": {
       "reference": "MARKUS 10:45",
-      "text": "thi også Menneskesønnen er ikke kommen for at lade sig tjene, men for at tjene og give sit Liv til en Genløsning for mange.”"
+      "text": "thi også Menneskesønnen er ikke kommen for at lade sig tjene, men for at tjene og give sit Liv til en Genløsning for mange.”",
+      "html": "thi også Menneskesønnen er ikke kommen for at lade sig tjene, men for at tjene og give sit <strong>Liv</strong> til en Genløsning for mange.”"
     },
     "246": {
       "reference": "3 MOSEBOG 19:18",
-      "text": "Du må ikke hævne dig eller gemme på Vrede mod dit Folks Børn, du skal elske din Næste som dig selv. Jeg er HERREN!"
+      "text": "Du må ikke hævne dig eller gemme på Vrede mod dit Folks Børn, du skal elske din Næste som dig selv. Jeg er HERREN!",
+      "html": "Du må ikke hævne dig eller gemme på Vrede mod dit Folks Børn, du skal elske din Næste som dig selv. Jeg er <strong>HERREN</strong>!"
     },
     "247": {
       "reference": "1 JOHANNES 1:5",
-      "text": "Og dette er det Budskab, som vi have hørt af ham og forkynde eder, at Gud er Lys, og der er slet intet Mørke i ham."
+      "text": "Og dette er det Budskab, som vi have hørt af ham og forkynde eder, at Gud er Lys, og der er slet intet Mørke i ham.",
+      "html": "Og dette er det Budskab, som vi have hørt af ham og forkynde eder, at <strong>Gud</strong> er <strong>Lys</strong>, og der er slet intet Mørke i ham."
     },
     "248": {
       "reference": "APOSTELENES GERNINGER 17:28",
@@ -996,7 +1158,8 @@
     },
     "249": {
       "reference": "1 PETER 4:10",
-      "text": "Eftersom enhver har fået en Nådegave, skulle I tjene hverandre dermed som gode Husholdere over Guds mangfoldige Nåde."
+      "text": "Eftersom enhver har fået en Nådegave, skulle I tjene hverandre dermed som gode Husholdere over Guds mangfoldige Nåde.",
+      "html": "Eftersom enhver har fået en Nådegave, skulle I tjene hverandre dermed som gode Husholdere over Guds mangfoldige <em>Nåde</em>."
     },
     "250": {
       "reference": "FILIPPERNE 2:3",
@@ -1004,11 +1167,13 @@
     },
     "251": {
       "reference": "EFESERNE 6:1",
-      "text": "I Børn! adlyder eders Forældre i Herren, thi dette er ret."
+      "text": "I Børn! adlyder eders Forældre i Herren, thi dette er ret.",
+      "html": "I Børn! adlyder eders Forældre i <em>Herren</em>, thi dette er ret."
     },
     "252": {
       "reference": "ESAJAS 55:8",
-      "text": "Thi mine Tanker er ej eders, og eders Veje ej mine, lyder det fra HERREN;"
+      "text": "Thi mine Tanker er ej eders, og eders Veje ej mine, lyder det fra HERREN;",
+      "html": "Thi mine Tanker er ej eders, og eders Veje ej mine, lyder det fra <em>HERREN</em>;"
     },
     "253": {
       "reference": "1 PETER 5:7",
@@ -1020,11 +1185,13 @@
     },
     "255": {
       "reference": "JOHANNES 6:63",
-      "text": "Det er Ånden, som levendegør, Kødet gavner intet; de Ord, som jeg har talt til eder, ere Ånd og ere Liv."
+      "text": "Det er Ånden, som levendegør, Kødet gavner intet; de Ord, som jeg har talt til eder, ere Ånd og ere Liv.",
+      "html": "Det er Ånden, som levendegør, Kødet gavner intet; de Ord, som jeg har talt til eder, ere Ånd og ere <em>Liv</em>."
     },
     "256": {
       "reference": "ESAJAS 51:1",
-      "text": "Hør mig, I, som jager efter Retfærd, som søger HERREN! Se til Klippen, I huggedes af, til Gruben, af hvilken I brødes,"
+      "text": "Hør mig, I, som jager efter Retfærd, som søger HERREN! Se til Klippen, I huggedes af, til Gruben, af hvilken I brødes,",
+      "html": "Hør mig, I, som jager efter Retfærd, som søger <strong>HERREN</strong>! Se til Klippen, I huggedes af, til Gruben, af hvilken I brødes,"
     },
     "257": {
       "reference": "MATTHÆUS 25:40",
@@ -1032,11 +1199,13 @@
     },
     "258": {
       "reference": "1 MOSEBOG 1:29",
-      "text": "Gud sagde fremdeles: “Jeg giver eder alle Urter på hele Jorden, som bærer Frø, og alle Træer, som bærer Frugt med Kærne; de skal være eder til Føde;"
+      "text": "Gud sagde fremdeles: “Jeg giver eder alle Urter på hele Jorden, som bærer Frø, og alle Træer, som bærer Frugt med Kærne; de skal være eder til Føde;",
+      "html": "<strong>Gud</strong> sagde fremdeles: “Jeg giver eder alle Urter på hele Jorden, som bærer Frø, og alle Træer, som bærer Frugt med Kærne; de skal være eder til Føde;"
     },
     "259": {
       "reference": "JOHANNES 4:14",
-      "text": "Men den, som drikker af det Vand, som jeg giver ham, skal til evig Tid ikke tørste; men det Vand, som jeg giver ham, skal blive i ham en Kilde af Vand, som fremvælder til et evigt Liv.”"
+      "text": "Men den, som drikker af det Vand, som jeg giver ham, skal til evig Tid ikke tørste; men det Vand, som jeg giver ham, skal blive i ham en Kilde af Vand, som fremvælder til et evigt Liv.”",
+      "html": "Men den, som drikker af det Vand, som jeg giver ham, skal til <strong>evig</strong> Tid ikke tørste; men det Vand, som jeg giver ham, skal blive i ham en Kilde af Vand, som fremvælder til et evigt <strong>Liv</strong>.”"
     },
     "260": {
       "reference": "MATTHÆUS 7:24",
@@ -1044,19 +1213,23 @@
     },
     "261": {
       "reference": "2 KORINTERNE 12:9",
-      "text": "og han har sagt mig: “Min Nåde er dig nok; thi Kraften fuldkommes i Magtesløshed.” Allerhelst vil jeg derfor rose mig af min Magtesløshed, for at Kristi Kraft kan tage Bolig i mig."
+      "text": "og han har sagt mig: “Min Nåde er dig nok; thi Kraften fuldkommes i Magtesløshed.” Allerhelst vil jeg derfor rose mig af min Magtesløshed, for at Kristi Kraft kan tage Bolig i mig.",
+      "html": "og han har sagt mig: “Min <strong>Nåde</strong> er dig nok; thi Kraften fuldkommes i Magtesløshed.” Allerhelst vil jeg derfor rose mig af min Magtesløshed, for at Kristi <strong>Kraft</strong> kan tage Bolig i mig."
     },
     "262": {
       "reference": "ROMERNE 3:24",
-      "text": "og de blive retfærdiggjorte uforskyldt af hans Nåde ved den Forløsning, som er i Kristus Jesus,"
+      "text": "og de blive retfærdiggjorte uforskyldt af hans Nåde ved den Forløsning, som er i Kristus Jesus,",
+      "html": "og de blive retfærdiggjorte uforskyldt af hans <strong>Nåde</strong> ved den Forløsning, som er i <strong>Kristus</strong> Jesus,"
     },
     "263": {
       "reference": "MATTHÆUS 5:9",
-      "text": "Salige ere de, som stifte Fred, thi de skulle kaldes Guds Børn."
+      "text": "Salige ere de, som stifte Fred, thi de skulle kaldes Guds Børn.",
+      "html": "Salige ere de, som stifte <strong>Fred</strong>, thi de skulle kaldes Guds Børn."
     },
     "264": {
       "reference": "JOSUA 1:9",
-      "text": "Har jeg ikke budt dig: Vær frimodig og stærk; vær ikke bange og bliv ikke forfærdet, thi HERREN din Gud er med dig i alt, hvad du tager dig for!”"
+      "text": "Har jeg ikke budt dig: Vær frimodig og stærk; vær ikke bange og bliv ikke forfærdet, thi HERREN din Gud er med dig i alt, hvad du tager dig for!”",
+      "html": "Har jeg ikke budt dig: Vær frimodig og stærk; vær ikke bange og bliv ikke forfærdet, thi <strong>HERREN</strong> din <strong>Gud</strong> er med dig i alt, hvad du tager dig for!”"
     },
     "265": {
       "reference": "1 KORINTERNE 10:31",
@@ -1064,7 +1237,8 @@
     },
     "266": {
       "reference": "KOLOSSENSERN 3:23",
-      "text": "Hvad I end foretage eder, så gører det af Hjertet, som for Herren og ikke for Mennesker,"
+      "text": "Hvad I end foretage eder, så gører det af Hjertet, som for Herren og ikke for Mennesker,",
+      "html": "Hvad I end foretage eder, så gører det af Hjertet, som for <strong>Herren</strong> og ikke for Mennesker,"
     },
     "267": {
       "reference": "JOSUA 1:8",
@@ -1080,7 +1254,8 @@
     },
     "270": {
       "reference": "JOHANNES 20:31",
-      "text": "Men dette er skrevet, for at I skulle tro, at Jesus er Kristus, Guds Søn, og for at I, når I tro, skulle have Livet i hans Navn."
+      "text": "Men dette er skrevet, for at I skulle tro, at Jesus er Kristus, Guds Søn, og for at I, når I tro, skulle have Livet i hans Navn.",
+      "html": "Men dette er skrevet, for at I skulle <strong>tro</strong>, at <strong>Jesus</strong> er Kristus, Guds Søn, og for at I, når I tro, skulle have Livet i hans Navn."
     },
     "271": {
       "reference": "EFESERNE 6:18",
@@ -1088,27 +1263,33 @@
     },
     "272": {
       "reference": "MATTHÆUS 3:16",
-      "text": "Men da Jesus var bleven døbt, steg han straks op af Vandet, og se, Himlene åbnedes for ham, og han så Guds Ånd dale ned som en Due og komme over ham."
+      "text": "Men da Jesus var bleven døbt, steg han straks op af Vandet, og se, Himlene åbnedes for ham, og han så Guds Ånd dale ned som en Due og komme over ham.",
+      "html": "Men da <strong>Jesus</strong> var bleven døbt, steg han straks op af Vandet, og se, Himlene åbnedes for ham, og han så Guds Ånd dale ned som en Due og komme over ham."
     },
     "273": {
       "reference": "KOLOSSENSERN 1:28",
-      "text": "hvem vi forkynde, idet vi påminde hvert Menneske og lære hvert Menneske med al Visdom, for at vi kunne fremstille hvert Menneske som fuldkomment i Kristus;"
+      "text": "hvem vi forkynde, idet vi påminde hvert Menneske og lære hvert Menneske med al Visdom, for at vi kunne fremstille hvert Menneske som fuldkomment i Kristus;",
+      "html": "hvem vi forkynde, idet vi påminde hvert Menneske og lære hvert Menneske med al <strong>Visdom</strong>, for at vi kunne fremstille hvert Menneske som fuldkomment i <strong>Kristus</strong>;"
     },
     "274": {
       "reference": "JOHANNES 14:21",
-      "text": "Den, som har mine Befalinger og holder dem, han er den, som elsker mig; men den, som elsker mig, skal elskes af min Fader; og jeg skal elske ham og åbenbare mig for ham.”"
+      "text": "Den, som har mine Befalinger og holder dem, han er den, som elsker mig; men den, som elsker mig, skal elskes af min Fader; og jeg skal elske ham og åbenbare mig for ham.”",
+      "html": "Den, som har mine Befalinger og holder dem, han er den, som elsker mig; men den, som elsker mig, skal elskes af min <strong>Fader</strong>; og jeg skal elske ham og åbenbare mig for ham.”"
     },
     "275": {
       "reference": "LUKAS 12:32",
-      "text": "Frygt ikke, du lille Hjord! thi det var eders Fader velbehageligt at give eder Riget."
+      "text": "Frygt ikke, du lille Hjord! thi det var eders Fader velbehageligt at give eder Riget.",
+      "html": "Frygt ikke, du lille Hjord! thi det var eders <strong>Fader</strong> velbehageligt at give eder Riget."
     },
     "276": {
       "reference": "JAKOB 2:1",
-      "text": "Mine Brødre! Eders Tro på vor Herre Jesus Kristus, den herliggjorte, være ikke forbunden med Persons Anseelse!"
+      "text": "Mine Brødre! Eders Tro på vor Herre Jesus Kristus, den herliggjorte, være ikke forbunden med Persons Anseelse!",
+      "html": "Mine Brødre! Eders <strong>Tro</strong> på vor <strong>Herre</strong> Jesus Kristus, den herliggjorte, være ikke forbunden med Persons Anseelse!"
     },
     "277": {
       "reference": "1 JOHANNES 5:11",
-      "text": "Og dette er Vidnesbyrdet, at Gud har givet os evigt Liv; og dette Liv er i hans Søn."
+      "text": "Og dette er Vidnesbyrdet, at Gud har givet os evigt Liv; og dette Liv er i hans Søn.",
+      "html": "Og dette er Vidnesbyrdet, at <strong>Gud</strong> har givet os evigt <strong>Liv</strong>; og dette Liv er i hans Søn."
     },
     "278": {
       "reference": "AABENBARINGEN 14:6",
@@ -1116,27 +1297,33 @@
     },
     "279": {
       "reference": "1 PETER 2:21",
-      "text": "Thi dertil bleve I kaldede, efterdi også Kristus har lidt for eder, efterladende eder et Forbillede, for at I skulle følge i hans Fodspor,"
+      "text": "Thi dertil bleve I kaldede, efterdi også Kristus har lidt for eder, efterladende eder et Forbillede, for at I skulle følge i hans Fodspor,",
+      "html": "Thi dertil bleve I kaldede, efterdi også <strong>Kristus</strong> har lidt for eder, efterladende eder et Forbillede, for at I skulle følge i hans Fodspor,"
     },
     "280": {
       "reference": "ROMERNE 1:17",
-      "text": "Thi deri åbenbares Guds Retfærdighed* af Tro for Tro, som der er skrevet: “Men den retfærdige skal leve af Tro.” { [*Retfærdigheden som en Gave fra Gud. Hab. 2, 4. Joh. 3, 36. Gal. 3, 11. hebr. 10, 38.] }"
+      "text": "Thi deri åbenbares Guds Retfærdighed* af Tro for Tro, som der er skrevet: “Men den retfærdige skal leve af Tro.” { [*Retfærdigheden som en Gave fra Gud. Hab. 2, 4. Joh. 3, 36. Gal. 3, 11. hebr. 10, 38.] }",
+      "html": "Thi deri åbenbares Guds <em>Retfærdighed</em>* af <em>Tro</em> for Tro, som der er skrevet: “Men den retfærdige skal leve af Tro.” { [*Retfærdigheden som en Gave fra Gud. Hab. 2, 4. Joh. 3, 36. Gal. 3, 11. hebr. 10, 38.] }"
     },
     "281": {
       "reference": "KOLOSSENSERN 1:9",
-      "text": "Derfor have også vi fra den Dag, vi hørte det, ikke ophørt at bede for eder og begære, at I måtte fyldes med Erkendelsen af hans Villie i al Visdom og åndelige Indsigt"
+      "text": "Derfor have også vi fra den Dag, vi hørte det, ikke ophørt at bede for eder og begære, at I måtte fyldes med Erkendelsen af hans Villie i al Visdom og åndelige Indsigt",
+      "html": "Derfor have også vi fra den Dag, vi hørte det, ikke ophørt at bede for eder og begære, at I måtte fyldes med Erkendelsen af hans Villie i al <strong>Visdom</strong> og åndelige Indsigt"
     },
     "282": {
       "reference": "EFESERNE 4:32",
-      "text": "Men vorder velvillige imod hverandre, barmhjertige, tilgivende hverandre, ligesom jo Gud har tilgivet eder i Kristus."
+      "text": "Men vorder velvillige imod hverandre, barmhjertige, tilgivende hverandre, ligesom jo Gud har tilgivet eder i Kristus.",
+      "html": "Men vorder velvillige imod hverandre, barmhjertige, tilgivende hverandre, ligesom jo <strong>Gud</strong> har tilgivet eder i <strong>Kristus</strong>."
     },
     "283": {
       "reference": "ESAJAS 41:10",
-      "text": "Frygt ikke, thi jeg er med dig, vær ej rådvild, thi jeg er din Gud! Med min Retfærds højre styrker, ja hjælper, ja støtter jeg dig."
+      "text": "Frygt ikke, thi jeg er med dig, vær ej rådvild, thi jeg er din Gud! Med min Retfærds højre styrker, ja hjælper, ja støtter jeg dig.",
+      "html": "Frygt ikke, thi jeg er med dig, vær ej rådvild, thi jeg er din <strong>Gud</strong>! Med min Retfærds højre styrker, ja hjælper, ja støtter jeg dig."
     },
     "284": {
       "reference": "SALME 37:4",
-      "text": "da skal du have din Fryd i HERREN, og han skal give dig, hvad dit Hjerte attrår."
+      "text": "da skal du have din Fryd i HERREN, og han skal give dig, hvad dit Hjerte attrår.",
+      "html": "da skal du have din Fryd i <strong>HERREN</strong>, og han skal give dig, hvad dit <strong>Hjerte</strong> attrår."
     },
     "285": {
       "reference": "1 JOHANNES 5:14",
@@ -1152,19 +1339,23 @@
     },
     "288": {
       "reference": "LUKAS 10:27",
-      "text": "Men han svarede og sagde til ham: “Du skal elske Herren din Gud af hele dit Hjerte og med hele din Sjæl og med hele din Styrke og med hele dit Sind, og din Næste som dig selv.”"
+      "text": "Men han svarede og sagde til ham: “Du skal elske Herren din Gud af hele dit Hjerte og med hele din Sjæl og med hele din Styrke og med hele dit Sind, og din Næste som dig selv.”",
+      "html": "Men han svarede og sagde til ham: “Du skal elske <strong>Herren</strong> din <strong>Gud</strong> af hele dit Hjerte og med hele din Sjæl og med hele din Styrke og med hele dit Sind, og din Næste som dig selv.”"
     },
     "289": {
       "reference": "2 TIMOTEUS 1:13",
-      "text": "Hav et Forbillede i de sunde Ord, som du har hørt af mig, i Tro og Kærlighed i Kristus Jesus."
+      "text": "Hav et Forbillede i de sunde Ord, som du har hørt af mig, i Tro og Kærlighed i Kristus Jesus.",
+      "html": "Hav et Forbillede i de sunde Ord, som du har hørt af mig, i <strong>Tro</strong> og <strong>Kærlighed</strong> i Kristus Jesus."
     },
     "290": {
       "reference": "KOLOSSENSERN 3:17",
-      "text": "Og alt, hvad I gøre i Ord eller i Handling, det gører alt i den Herres Jesu Navn, takkende Gud Fader ved ham."
+      "text": "Og alt, hvad I gøre i Ord eller i Handling, det gører alt i den Herres Jesu Navn, takkende Gud Fader ved ham.",
+      "html": "Og alt, hvad I gøre i Ord eller i Handling, det gører alt i den Herres Jesu Navn, takkende <strong>Gud</strong> <strong>Fader</strong> ved ham."
     },
     "291": {
       "reference": "EFESERNE 4:29",
-      "text": "Lad ingen rådden Tale udgå af eders Mund, men sådan Tale, som er god til fornøden Opbyggelse, for at den kan skaffe dem Nåde, som høre derpå;"
+      "text": "Lad ingen rådden Tale udgå af eders Mund, men sådan Tale, som er god til fornøden Opbyggelse, for at den kan skaffe dem Nåde, som høre derpå;",
+      "html": "Lad ingen rådden Tale udgå af eders Mund, men sådan Tale, som er god til fornøden Opbyggelse, for at den kan skaffe dem <strong>Nåde</strong>, som høre derpå;"
     },
     "292": {
       "reference": "APOSTELENES GERNINGER 2:44",
@@ -1172,15 +1363,18 @@
     },
     "293": {
       "reference": "1 JOHANNES 4:16",
-      "text": "Og vi have erkendt og troet den Kærlighed, som Gud har til os. Gud er Kærlighed, og den, som bliver i Kærligheden, bliver i Gud, og Gud i ham."
+      "text": "Og vi have erkendt og troet den Kærlighed, som Gud har til os. Gud er Kærlighed, og den, som bliver i Kærligheden, bliver i Gud, og Gud i ham.",
+      "html": "Og vi have erkendt og troet den <strong>Kærlighed</strong>, som <strong>Gud</strong> har til os. Gud er Kærlighed, og den, som bliver i Kærligheden, bliver i Gud, og Gud i ham."
     },
     "294": {
       "reference": "2 PETER 3:18",
-      "text": "men vokser i vor Herres og Frelsers Jesu Kristi Nåde og Kundskab! Ham tilhører Herligheden både nu og indtil Evighedens Dag!"
+      "text": "men vokser i vor Herres og Frelsers Jesu Kristi Nåde og Kundskab! Ham tilhører Herligheden både nu og indtil Evighedens Dag!",
+      "html": "men vokser i vor Herres og Frelsers Jesu Kristi <strong>Nåde</strong> og Kundskab! Ham tilhører Herligheden både nu og indtil Evighedens Dag!"
     },
     "295": {
       "reference": "2 KORINTERNE 1:3",
-      "text": "Lovet være Gud og vor Herres Jesu Kristi Fader, Barmhjertighedens Fader og al Trøsts Gud,"
+      "text": "Lovet være Gud og vor Herres Jesu Kristi Fader, Barmhjertighedens Fader og al Trøsts Gud,",
+      "html": "Lovet være <em>Gud</em> og vor Herres Jesu Kristi <em>Fader</em>, Barmhjertighedens Fader og al Trøsts Gud,"
     },
     "296": {
       "reference": "APOSTELENES GERNINGER 20:35",
@@ -1196,7 +1390,8 @@
     },
     "299": {
       "reference": "2 PETER 1:19",
-      "text": "Og des mere stadfæstet have vi det profetiske Ord, hvilket I gøre vel i at agte på som på et Lys, der skinner på et mørkt Sted, indtil Dagen bryder frem, og Morgenstjernen oprinder i eders Hjerter,"
+      "text": "Og des mere stadfæstet have vi det profetiske Ord, hvilket I gøre vel i at agte på som på et Lys, der skinner på et mørkt Sted, indtil Dagen bryder frem, og Morgenstjernen oprinder i eders Hjerter,",
+      "html": "Og des mere stadfæstet have vi det profetiske Ord, hvilket I gøre vel i at agte på som på et <strong>Lys</strong>, der skinner på et mørkt Sted, indtil Dagen bryder frem, og Morgenstjernen oprinder i eders Hjerter,"
     },
     "300": {
       "reference": "EFESERNE 5:15",
@@ -1204,7 +1399,8 @@
     },
     "301": {
       "reference": "2 KORINTERNE 3:4",
-      "text": "Men en sådan Tillid have vi til Gud ved Kristus,"
+      "text": "Men en sådan Tillid have vi til Gud ved Kristus,",
+      "html": "Men en sådan Tillid have vi til <strong>Gud</strong> ved <strong>Kristus</strong>,"
     },
     "302": {
       "reference": "JOHANNES 8:36",
@@ -1212,7 +1408,8 @@
     },
     "303": {
       "reference": "ESAJAS 26:3",
-      "text": "hvis Sind er fast, som vogter på Fred, thi det stoler på dig."
+      "text": "hvis Sind er fast, som vogter på Fred, thi det stoler på dig.",
+      "html": "hvis Sind er fast, som vogter på <strong>Fred</strong>, thi det stoler på dig."
     },
     "304": {
       "reference": "ROMERNE 13:8",
@@ -1228,19 +1425,23 @@
     },
     "307": {
       "reference": "LUKAS 6:20",
-      "text": "Og han opløftede sine Øjne på sine Disciple og sagde: “Salige ere I fattige, thi eders er Guds Rige."
+      "text": "Og han opløftede sine Øjne på sine Disciple og sagde: “Salige ere I fattige, thi eders er Guds Rige.",
+      "html": "Og han opløftede sine Øjne på sine Disciple og sagde: “Salige ere I fattige, thi eders er Guds <strong>Rige</strong>."
     },
     "308": {
       "reference": "GALATERNE 6:2",
-      "text": "Bærer hverandres Byrder og opfylder således Kristi Lov!"
+      "text": "Bærer hverandres Byrder og opfylder således Kristi Lov!",
+      "html": "Bærer hverandres Byrder og opfylder således Kristi <strong>Lov</strong>!"
     },
     "309": {
       "reference": "ORDSPROGENE 4:23",
-      "text": "Vogt dit Hjerte mer end alt andet, thi derfra udspringer Livet."
+      "text": "Vogt dit Hjerte mer end alt andet, thi derfra udspringer Livet.",
+      "html": "Vogt dit <strong>Hjerte</strong> mer end alt andet, thi derfra udspringer Livet."
     },
     "310": {
       "reference": "HEBRÆERNE 4:16",
-      "text": "Derfor lader os træde frem med Frimodighed for Nådens Trone, for at vi kunne få Barmhjertighed og finde Nåde til betimelig Hjælp."
+      "text": "Derfor lader os træde frem med Frimodighed for Nådens Trone, for at vi kunne få Barmhjertighed og finde Nåde til betimelig Hjælp.",
+      "html": "Derfor lader os træde frem med Frimodighed for Nådens Trone, for at vi kunne få <em>Barmhjertighed</em> og finde <em>Nåde</em> til betimelig Hjælp."
     },
     "311": {
       "reference": "TITUS 1:9",
@@ -1252,19 +1453,23 @@
     },
     "313": {
       "reference": "EFESERNE 5:19",
-      "text": "så I tale hverandre til med Salmer og Lovsange og åndelige Viser og synge og spille i eders Hjerte for Herren"
+      "text": "så I tale hverandre til med Salmer og Lovsange og åndelige Viser og synge og spille i eders Hjerte for Herren",
+      "html": "så I tale hverandre til med Salmer og Lovsange og åndelige Viser og synge og spille i eders <strong>Hjerte</strong> for <strong>Herren</strong>"
     },
     "314": {
       "reference": "ROMERNE 11:33",
-      "text": "O Dyb af Guds Rigdom og Visdom og Kundskab! hvor uransagelige ere hans Domme, og hans Veje usporlige!"
+      "text": "O Dyb af Guds Rigdom og Visdom og Kundskab! hvor uransagelige ere hans Domme, og hans Veje usporlige!",
+      "html": "O Dyb af Guds Rigdom og <em>Visdom</em> og Kundskab! hvor uransagelige ere hans Domme, og hans Veje usporlige!"
     },
     "315": {
       "reference": "1 KORINTERNE 2:9",
-      "text": "men, som der er skrevet: “Hvad intet Øje har set, og intet Øre har hørt, og ikke er opkommet i noget Menneskes Hjerte, hvad Gud har beredt dem, som elske ham.”"
+      "text": "men, som der er skrevet: “Hvad intet Øje har set, og intet Øre har hørt, og ikke er opkommet i noget Menneskes Hjerte, hvad Gud har beredt dem, som elske ham.”",
+      "html": "men, som der er skrevet: “Hvad intet Øje har set, og intet Øre har hørt, og ikke er opkommet i noget Menneskes <strong>Hjerte</strong>, hvad <strong>Gud</strong> har beredt dem, som elske ham.”"
     },
     "316": {
       "reference": "APOSTELENES GERNINGER 20:24",
-      "text": "Men jeg agter ikke mit Liv noget værd for mig selv, for at jeg kan fuldende mit Løb og den Tjeneste, som jeg har fået af den Herre Jesus, at vidne om Guds Nådes Evangelium."
+      "text": "Men jeg agter ikke mit Liv noget værd for mig selv, for at jeg kan fuldende mit Løb og den Tjeneste, som jeg har fået af den Herre Jesus, at vidne om Guds Nådes Evangelium.",
+      "html": "Men jeg agter ikke mit <strong>Liv</strong> noget værd for mig selv, for at jeg kan fuldende mit Løb og den Tjeneste, som jeg har fået af den <strong>Herre</strong> Jesus, at vidne om Guds Nådes Evangelium."
     },
     "317": {
       "reference": "JOHANNES 14:3",
@@ -1272,7 +1477,8 @@
     },
     "318": {
       "reference": "MATTHÆUS 10:32",
-      "text": "Altså, enhver som vedkender sig mig for Menneskene, ham vil også jeg vedkende mig for min Fader, som er i Himlene."
+      "text": "Altså, enhver som vedkender sig mig for Menneskene, ham vil også jeg vedkende mig for min Fader, som er i Himlene.",
+      "html": "Altså, enhver som vedkender sig mig for Menneskene, ham vil også jeg vedkende mig for min <strong>Fader</strong>, som er i Himlene."
     },
     "319": {
       "reference": "JOB 19:25",
@@ -1284,11 +1490,13 @@
     },
     "321": {
       "reference": "1 TESSALONIKERNE 5:23",
-      "text": "Men han selv, Fredens Gud, helliggøre eder ganske og aldeles, og gid eders Ånd og Sjæl og Legeme må bevares helt og holdent, uden Dadel i vor Herres Jesu Kristi Tilkommelse!"
+      "text": "Men han selv, Fredens Gud, helliggøre eder ganske og aldeles, og gid eders Ånd og Sjæl og Legeme må bevares helt og holdent, uden Dadel i vor Herres Jesu Kristi Tilkommelse!",
+      "html": "Men han selv, Fredens <strong>Gud</strong>, helliggøre eder ganske og aldeles, og gid eders Ånd og Sjæl og Legeme må bevares helt og holdent, uden Dadel i vor Herres Jesu Kristi Tilkommelse!"
     },
     "322": {
       "reference": "ROMERNE 5:5",
-      "text": "men Håbet beskæmmer ikke; thi Guds Kærlighed er udøst i vore Hjerter ved den Helligånd, som blev given os."
+      "text": "men Håbet beskæmmer ikke; thi Guds Kærlighed er udøst i vore Hjerter ved den Helligånd, som blev given os.",
+      "html": "men Håbet beskæmmer ikke; thi Guds <strong>Kærlighed</strong> er udøst i vore Hjerter ved den <strong>Hellig</strong>ånd, som blev given os."
     },
     "323": {
       "reference": "APOSTELENES GERNINGER 2:46",
@@ -1308,11 +1516,13 @@
     },
     "327": {
       "reference": "FILIPPERNE 2:13",
-      "text": "thi Gud er den, som virker i eder både at ville og at virke, efter sit Velbehag."
+      "text": "thi Gud er den, som virker i eder både at ville og at virke, efter sit Velbehag.",
+      "html": "thi <strong>Gud</strong> er den, som virker i eder både at ville og at virke, efter sit Velbehag."
     },
     "328": {
       "reference": "1 PETER 1:13",
-      "text": "Derfor, binder op om eders Sinds Lænder, værer ædrue, og sætter fuldt ud eders Håb til den Nåde, som bliver eder til Del i Jesu Kristi Åbenbarelse."
+      "text": "Derfor, binder op om eders Sinds Lænder, værer ædrue, og sætter fuldt ud eders Håb til den Nåde, som bliver eder til Del i Jesu Kristi Åbenbarelse.",
+      "html": "Derfor, binder op om eders Sinds Lænder, værer ædrue, og sætter fuldt ud eders <strong>Håb</strong> til den <strong>Nåde</strong>, som bliver eder til Del i Jesu Kristi Åbenbarelse."
     },
     "329": {
       "reference": "HEBRÆERNE 13:1",
@@ -1320,7 +1530,8 @@
     },
     "330": {
       "reference": "KOLOSSENSERN 2:6",
-      "text": "Derfor, ligesom I have modtaget Kristus Jesus, Herren, så vandrer i ham,"
+      "text": "Derfor, ligesom I have modtaget Kristus Jesus, Herren, så vandrer i ham,",
+      "html": "Derfor, ligesom I have modtaget <strong>Kristus</strong> <strong>Jesus</strong>, Herren, så vandrer i ham,"
     },
     "331": {
       "reference": "ROMERNE 12:15",
@@ -1328,11 +1539,13 @@
     },
     "332": {
       "reference": "MATTHÆUS 6:14",
-      "text": "Thi forlade I Menneskene deres Overtrædelser, vil eders himmelske Fader også forlade eder;"
+      "text": "Thi forlade I Menneskene deres Overtrædelser, vil eders himmelske Fader også forlade eder;",
+      "html": "Thi forlade I Menneskene deres Overtrædelser, vil eders himmelske <em>Fader</em> også forlade eder;"
     },
     "333": {
       "reference": "LUKAS 4:14",
-      "text": "Og Jesus vendte i Åndens Kraft tilbage til Galilæa, og Rygtet om ham kom ud i hele det omliggende Land."
+      "text": "Og Jesus vendte i Åndens Kraft tilbage til Galilæa, og Rygtet om ham kom ud i hele det omliggende Land.",
+      "html": "Og <em>Jesus</em> vendte i Åndens <em>Kraft</em> tilbage til Galilæa, og Rygtet om ham kom ud i hele det omliggende Land."
     },
     "334": {
       "reference": "SALME 46:1",
@@ -1348,15 +1561,18 @@
     },
     "337": {
       "reference": "HEBRÆERNE 6:1",
-      "text": "Lader os derfor forbigå Begyndelsesordet om Kristus og skride frem til Fuldkommenhed uden atter at lægge Grundvold med Omvendelse fra døde Gerninger og med Tro på Gud,"
+      "text": "Lader os derfor forbigå Begyndelsesordet om Kristus og skride frem til Fuldkommenhed uden atter at lægge Grundvold med Omvendelse fra døde Gerninger og med Tro på Gud,",
+      "html": "Lader os derfor forbigå Begyndelsesordet om <strong>Kristus</strong> og skride frem til Fuldkommenhed uden atter at lægge Grundvold med Omvendelse fra døde Gerninger og med <strong>Tro</strong> på Gud,"
     },
     "338": {
       "reference": "1 JOHANNES 4:4",
-      "text": "Mine Børn! I ere af Gud og have overvundet dem, fordi den, som er i eder, er større end den, som er i Verden."
+      "text": "Mine Børn! I ere af Gud og have overvundet dem, fordi den, som er i eder, er større end den, som er i Verden.",
+      "html": "Mine Børn! I ere af <strong>Gud</strong> og have overvundet dem, fordi den, som er i eder, er større end den, som er i Verden."
     },
     "339": {
       "reference": "SALME 139:1",
-      "text": "Til Sangmesteren. Af David. En Salme. HERRE, du ransager mig og kender mig!"
+      "text": "Til Sangmesteren. Af David. En Salme. HERRE, du ransager mig og kender mig!",
+      "html": "Til Sangmesteren. Af David. En Salme. <strong>HERRE</strong>, du ransager mig og kender mig!"
     },
     "340": {
       "reference": "1 JOHANNES 2:3",
@@ -1372,7 +1588,8 @@
     },
     "343": {
       "reference": "AABENBARINGEN 4:11",
-      "text": "Værdig er du, vor Herre og Gud, til at få Prisen og Æren og Magten; thi du har skabt alle Ting, og på Grund af din Villie vare de, og bleve de skabte."
+      "text": "Værdig er du, vor Herre og Gud, til at få Prisen og Æren og Magten; thi du har skabt alle Ting, og på Grund af din Villie vare de, og bleve de skabte.",
+      "html": "Værdig er du, vor <strong>Herre</strong> og <strong>Gud</strong>, til at få Prisen og Æren og Magten; thi du har skabt alle Ting, og på Grund af din Villie vare de, og bleve de skabte."
     },
     "344": {
       "reference": "AABENBARINGEN 22:12",
@@ -1384,15 +1601,18 @@
     },
     "346": {
       "reference": "LUKAS 1:32",
-      "text": "Han skal være stor og kaldes den Højestes Søn; og Gud Herren skal give ham Davids, hans Faders Trone."
+      "text": "Han skal være stor og kaldes den Højestes Søn; og Gud Herren skal give ham Davids, hans Faders Trone.",
+      "html": "Han skal være stor og kaldes den Højestes Søn; og <strong>Gud</strong> <strong>Herren</strong> skal give ham Davids, hans Faders Trone."
     },
     "347": {
       "reference": "MATTHÆUS 25:34",
-      "text": "Da skal Kongen sige til dem ved sin højre Side: Kommer hid. I min Faders velsignede! arver det Rige, som har været eder beredt fra Verdens Grundlæggelse."
+      "text": "Da skal Kongen sige til dem ved sin højre Side: Kommer hid. I min Faders velsignede! arver det Rige, som har været eder beredt fra Verdens Grundlæggelse.",
+      "html": "Da skal Kongen sige til dem ved sin højre Side: Kommer hid. I min Faders velsignede! arver det <strong>Rige</strong>, som har været eder beredt fra Verdens Grundlæggelse."
     },
     "348": {
       "reference": "SALME 23:1",
-      "text": "En Salme af David. HERREN er min Hyrde, mig skal intet fattes,"
+      "text": "En Salme af David. HERREN er min Hyrde, mig skal intet fattes,",
+      "html": "En Salme af David. <strong>HERREN</strong> er min <strong>Hyrde</strong>, mig skal intet fattes,"
     },
     "349": {
       "reference": "1 KORINTERNE 1:10",
@@ -1400,11 +1620,13 @@
     },
     "350": {
       "reference": "ESAJAS 9:6",
-      "text": "Thi et Barn er født os, en Søn er os givet, på hans Skulder skal Herredømmet hvile; og hans Navn skal være: Underfuld-Rådgiver, Vældig-Gud, Evigheds-Fader, Fredsfyrste."
+      "text": "Thi et Barn er født os, en Søn er os givet, på hans Skulder skal Herredømmet hvile; og hans Navn skal være: Underfuld-Rådgiver, Vældig-Gud, Evigheds-Fader, Fredsfyrste.",
+      "html": "Thi et Barn er født os, en Søn er os givet, på hans Skulder skal Herredømmet hvile; og hans Navn skal være: Underfuld-Rådgiver, Vældig-<strong>Gud</strong>, Evigheds-<strong>Fader</strong>, Fredsfyrste."
     },
     "351": {
       "reference": "ESAJAS 7:14",
-      "text": "Derfor vil Herren selv give eder et Tegn: Se, Jomfruen* bliver frugtsommelig og føder en Søn, og hun kalder ham Immanuel*. { [*Ordet, der her efter den græske Oversettelse er gengivet ved Jomfru, betyder egentlig en ung Kvinde, uden at det i sig selv er afgjort, om hun er gift eller ugift.] / [**dvs. Gud med os. Es. 8, 8. 10. Matt. 1, 23. Luk. 1, 31.] }"
+      "text": "Derfor vil Herren selv give eder et Tegn: Se, Jomfruen* bliver frugtsommelig og føder en Søn, og hun kalder ham Immanuel*. { [*Ordet, der her efter den græske Oversettelse er gengivet ved Jomfru, betyder egentlig en ung Kvinde, uden at det i sig selv er afgjort, om hun er gift eller ugift.] / [**dvs. Gud med os. Es. 8, 8. 10. Matt. 1, 23. Luk. 1, 31.] }",
+      "html": "Derfor vil <em>Herren</em> selv give eder et Tegn: Se, Jomfruen* bliver frugtsommelig og føder en Søn, og hun kalder ham Immanuel*. { [*Ordet, der her efter den græske Oversettelse er gengivet ved Jomfru, betyder egentlig en ung Kvinde, uden at det i sig selv er afgjort, om hun er gift eller ugift.] / [**dvs. <em>Gud</em> med os. Es. 8, 8. 10. Matt. 1, 23. Luk. 1, 31.] }"
     },
     "352": {
       "reference": "MIKAS 5:2",
@@ -1416,23 +1638,28 @@
     },
     "354": {
       "reference": "JOHANNES 1:9",
-      "text": "Det sande Lys, der oplyser hvert Menneske, var ved at komme til Verden."
+      "text": "Det sande Lys, der oplyser hvert Menneske, var ved at komme til Verden.",
+      "html": "Det sande <strong>Lys</strong>, der oplyser hvert Menneske, var ved at komme til Verden."
     },
     "355": {
       "reference": "MATTHÆUS 1:18",
-      "text": "Men med Jesu Kristi Fødsel gik det således til. Da Maria, hans Moder, var trolovet med Josef, fandtes hun, førend de kom sammen, at være frugtsommelig af den Helligånd."
+      "text": "Men med Jesu Kristi Fødsel gik det således til. Da Maria, hans Moder, var trolovet med Josef, fandtes hun, førend de kom sammen, at være frugtsommelig af den Helligånd.",
+      "html": "Men med Jesu Kristi Fødsel gik det således til. Da Maria, hans Moder, var trolovet med Josef, fandtes hun, førend de kom sammen, at være frugtsommelig af den <strong>Hellig</strong><strong>ånd</strong>."
     },
     "356": {
       "reference": "LUKAS 1:35",
-      "text": "Og Engelen svarede og sagde til hende: “Den Helligånd skal komme over dig, og den Højestes Kraft skal overskygge dig; derfor skal også det hellige, som fødes, kaldes Guds Søn."
+      "text": "Og Engelen svarede og sagde til hende: “Den Helligånd skal komme over dig, og den Højestes Kraft skal overskygge dig; derfor skal også det hellige, som fødes, kaldes Guds Søn.",
+      "html": "Og Engelen svarede og sagde til hende: “Den <strong>Hellig</strong><strong>ånd</strong> skal komme over dig, og den Højestes Kraft skal overskygge dig; derfor skal også det hellige, som fødes, kaldes Guds Søn."
     },
     "357": {
       "reference": "MATTHÆUS 1:21",
-      "text": "Og hun skal føde en Søn, og du skal kalde hans Navn Jesus; thi han skal frelse sit Folk fra deres Synder.”"
+      "text": "Og hun skal føde en Søn, og du skal kalde hans Navn Jesus; thi han skal frelse sit Folk fra deres Synder.”",
+      "html": "Og hun skal føde en Søn, og du skal kalde hans Navn <strong>Jesus</strong>; thi han skal <strong>frelse</strong> sit Folk fra deres Synder.”"
     },
     "358": {
       "reference": "GALATERNE 4:4",
-      "text": "Men da Tidens Fylde kom, udsendte Gud sin Søn, født af en Kvinde, født under Loven,"
+      "text": "Men da Tidens Fylde kom, udsendte Gud sin Søn, født af en Kvinde, født under Loven,",
+      "html": "Men da Tidens Fylde kom, udsendte <strong>Gud</strong> sin Søn, født af en Kvinde, født under Loven,"
     },
     "359": {
       "reference": "KOLOSSENSERN 2:9",
@@ -1440,7 +1667,8 @@
     },
     "360": {
       "reference": "LUKAS 1:46",
-      "text": "Og Maria sagde: “Min Sjæl ophøjer Herren;"
+      "text": "Og Maria sagde: “Min Sjæl ophøjer Herren;",
+      "html": "Og Maria sagde: “Min Sjæl ophøjer <strong>Herren</strong>;"
     },
     "361": {
       "reference": "HEBRÆERNE 1:2",
@@ -1448,7 +1676,8 @@
     },
     "362": {
       "reference": "LUKAS 12:15",
-      "text": "Og han sagde til dem: “Ser til og vogter eder for al Havesyge; thi ingens Liv beror på, hvad han ejer, selv om han har Overflod.”"
+      "text": "Og han sagde til dem: “Ser til og vogter eder for al Havesyge; thi ingens Liv beror på, hvad han ejer, selv om han har Overflod.”",
+      "html": "Og han sagde til dem: “Ser til og vogter eder for al Havesyge; thi ingens <strong>Liv</strong> beror på, hvad han ejer, selv om han har Overflod.”"
     },
     "363": {
       "reference": "MARKUS 13:32",
@@ -1456,7 +1685,8 @@
     },
     "364": {
       "reference": "AABENBARINGEN 1:8",
-      "text": "Jeg er Alfa og Omega*, siger Gud Herren, han, som er, og som var, og som kommer, den Almægtige. { [*d. e. Begyndelsen og enden; thi således kaldte Grækerne det første og det sidste Bogstav. Vi vilde sige A og Ø. Es. 41, 4. K. 44, 6. K. 48, 12. Åb. 1, 18. K. 2, 8. K. 21, 6. K. 4, 8. K. 11, 17.] }"
+      "text": "Jeg er Alfa og Omega*, siger Gud Herren, han, som er, og som var, og som kommer, den Almægtige. { [*d. e. Begyndelsen og enden; thi således kaldte Grækerne det første og det sidste Bogstav. Vi vilde sige A og Ø. Es. 41, 4. K. 44, 6. K. 48, 12. Åb. 1, 18. K. 2, 8. K. 21, 6. K. 4, 8. K. 11, 17.] }",
+      "html": "Jeg er Alfa og Omega*, siger <strong>Gud</strong> <strong>Herren</strong>, han, som er, og som var, og som kommer, den Almægtige. { [*d. e. Begyndelsen og enden; thi således kaldte Grækerne det første og det sidste Bogstav. Vi vilde sige A og Ø. Es. 41, 4. K. 44, 6. K. 48, 12. Åb. 1, 18. K. 2, 8. K. 21, 6. K. 4, 8. K. 11, 17.] }"
     },
     "365": {
       "reference": "1 MOSEBOG 2:1",
@@ -1464,7 +1694,8 @@
     },
     "366": {
       "reference": "JOHANNES 11:35",
-      "text": "Jesus græd."
+      "text": "Jesus græd.",
+      "html": "<em>Jesus</em> græd."
     }
   }
 }

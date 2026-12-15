@@ -12,7 +12,8 @@
     },
     "3": {
       "reference": "Jesaja 40:29",
-      "text": "Hij geeft de moede kracht en de machteloze vermeerdert Hij sterkte."
+      "text": "Hij geeft de moede kracht en de machteloze vermeerdert Hij sterkte.",
+      "html": "Hij geeft de moede <strong>kracht</strong> en de machteloze vermeerdert Hij sterkte."
     },
     "4": {
       "reference": "Jakobus 1:5",
@@ -24,7 +25,8 @@
     },
     "6": {
       "reference": "1-Johannes 2:15-16",
-      "text": "Hebt de wereld niet lief en hetgeen in de wereld is. Indien iemand de wereld liefheeft, de liefde des Vaders is niet in hem. Want al wat in de wereld is: de begeerte des vlezes, de begeerte der ogen en een hovaardig leven, is niet uit de Vader, maar uit de wereld."
+      "text": "Hebt de wereld niet lief en hetgeen in de wereld is. Indien iemand de wereld liefheeft, de liefde des Vaders is niet in hem. Want al wat in de wereld is: de begeerte des vlezes, de begeerte der ogen en een hovaardig leven, is niet uit de Vader, maar uit de wereld.",
+      "html": "Hebt de wereld niet lief en hetgeen in de wereld is. Indien iemand de wereld liefheeft, de <strong>liefde</strong> des Vaders is niet in hem. Want al wat in de wereld is: de begeerte des vlezes, de begeerte der ogen en een hovaardig leven, is niet uit de <strong>Vader</strong>, maar uit de wereld."
     },
     "7": {
       "reference": "Psalmen 34:8",
@@ -32,11 +34,13 @@
     },
     "8": {
       "reference": "2-Korinthiers 1:4",
-      "text": "die ons troost in al onze druk, zodat wij hen, die in allerlei druk zijn, troosten kunnen met de troost, waarmede wijzelf door God vertroost worden."
+      "text": "die ons troost in al onze druk, zodat wij hen, die in allerlei druk zijn, troosten kunnen met de troost, waarmede wijzelf door God vertroost worden.",
+      "html": "die ons troost in al onze druk, zodat wij hen, die in allerlei druk zijn, troosten kunnen met de troost, waarmede wijzelf door <em>God</em> vertroost worden."
     },
     "9": {
       "reference": "Efeziers 3:16",
-      "text": "opdat Hij u geve, naar de rijkdom zijner heerlijkheid, met kracht gesterkt te worden door zijn Geest in de inwendige mens,"
+      "text": "opdat Hij u geve, naar de rijkdom zijner heerlijkheid, met kracht gesterkt te worden door zijn Geest in de inwendige mens,",
+      "html": "opdat Hij u geve, naar de rijkdom zijner <strong>heerlijkheid</strong>, met <strong>kracht</strong> gesterkt te worden door zijn <strong>Geest</strong> in de inwendige mens,"
     },
     "10": {
       "reference": "Psalmen 121:2",
@@ -44,15 +48,18 @@
     },
     "11": {
       "reference": "Matteus 6:33",
-      "text": "Maar zoekt eerst Zijn Koninkrijk en Zijn gerechtigheid en dit alles zal u bovendien geschonken worden."
+      "text": "Maar zoekt eerst Zijn Koninkrijk en Zijn gerechtigheid en dit alles zal u bovendien geschonken worden.",
+      "html": "Maar zoekt eerst Zijn <em>Koninkrijk</em> en Zijn <em>gerechtigheid</em> en dit alles zal u bovendien geschonken worden."
     },
     "12": {
       "reference": "Marcus 16:15",
-      "text": "En Hij zeide tot hen: Gaat heen in de gehele wereld, verkondigt het evangelie aan de ganse schepping."
+      "text": "En Hij zeide tot hen: Gaat heen in de gehele wereld, verkondigt het evangelie aan de ganse schepping.",
+      "html": "En Hij zeide tot hen: Gaat heen in de gehele <em>wereld</em>, verkondigt het <em>evangelie</em> aan de ganse schepping."
     },
     "13": {
       "reference": "2-Timoteus 3:16",
-      "text": "Elk van God ingegeven schriftwoord is ook nuttig om te onderrichten, te weerleggen, te verbeteren en op te voeden in de gerechtigheid,"
+      "text": "Elk van God ingegeven schriftwoord is ook nuttig om te onderrichten, te weerleggen, te verbeteren en op te voeden in de gerechtigheid,",
+      "html": "Elk van <em>God</em> ingegeven schriftwoord is ook nuttig om te onderrichten, te weerleggen, te verbeteren en op te voeden in de <em>gerechtigheid</em>,"
     },
     "14": {
       "reference": "Johannes 1:3",
@@ -60,35 +67,43 @@
     },
     "15": {
       "reference": "Johannes 16:7",
-      "text": "Doch Ik zeg u de waarheid: Het is beter voor u, dat Ik heenga. Want indien Ik niet heenga, kan de Trooster niet tot u komen, maar indien Ik heenga, zal Ik Hem tot u zenden."
+      "text": "Doch Ik zeg u de waarheid: Het is beter voor u, dat Ik heenga. Want indien Ik niet heenga, kan de Trooster niet tot u komen, maar indien Ik heenga, zal Ik Hem tot u zenden.",
+      "html": "Doch Ik zeg u de <em>waarheid</em>: Het is beter voor u, dat Ik heenga. Want indien Ik niet heenga, kan de <em>Trooster</em> niet tot u komen, maar indien Ik heenga, zal Ik Hem tot u zenden."
     },
     "16": {
       "reference": "Matteus 6:9",
-      "text": "Bidt gij dan aldus:Onze Vader die in de hemelen zijt,uw naam worde geheiligd;"
+      "text": "Bidt gij dan aldus:Onze Vader die in de hemelen zijt,uw naam worde geheiligd;",
+      "html": "Bidt gij dan aldus:Onze <em>Vader</em> die in de <em>hemelen</em> zijt,uw naam worde geheiligd;"
     },
     "17": {
       "reference": "Galaten 6:7",
-      "text": "Dwaalt niet, God laat niet met Zich spotten. Want wat een mens zaait, zal hij ook oogsten."
+      "text": "Dwaalt niet, God laat niet met Zich spotten. Want wat een mens zaait, zal hij ook oogsten.",
+      "html": "Dwaalt niet, <strong>God</strong> laat niet met Zich spotten. Want wat een mens <strong>zaait</strong>, zal hij ook oogsten."
     },
     "18": {
       "reference": "Romeinen 12:2",
-      "text": "En wordt niet gelijkvormig aan deze wereld, maar wordt hervormd door de vernieuwing van uw denken, opdat gij moogt erkennen wat de wil van God is, het goede, welgevallige en volkomene."
+      "text": "En wordt niet gelijkvormig aan deze wereld, maar wordt hervormd door de vernieuwing van uw denken, opdat gij moogt erkennen wat de wil van God is, het goede, welgevallige en volkomene.",
+      "html": "En wordt niet gelijkvormig aan deze wereld, maar wordt hervormd door de vernieuwing van uw denken, opdat gij moogt erkennen wat de wil van <em>God</em> is, het goede, welgevallige en volkomene."
     },
     "19": {
       "reference": "Johannes 4:10",
-      "text": "Jezus antwoordde en zeide tot haar: Indien gij wist van de gave Gods en wie het is, die tot u zegt: Geef Mij te drinken, gij zoudt het Hem gevraagd hebben en Hij zou u levend water hebben gegeven."
+      "text": "Jezus antwoordde en zeide tot haar: Indien gij wist van de gave Gods en wie het is, die tot u zegt: Geef Mij te drinken, gij zoudt het Hem gevraagd hebben en Hij zou u levend water hebben gegeven.",
+      "html": "Jezus antwoordde en zeide tot haar: Indien gij wist van de gave Gods en wie het is, die tot u zegt: Geef Mij te drinken, gij zoudt het Hem gevraagd hebben en Hij zou u <em>levend water</em> hebben gegeven."
     },
     "20": {
       "reference": "Johannes 7:37",
-      "text": "En op de laatste, de grote dag van het feest, stond Jezus en riep, zeggende: Indien iemand dorst heeft, hij kome tot Mij en drinke!"
+      "text": "En op de laatste, de grote dag van het feest, stond Jezus en riep, zeggende: Indien iemand dorst heeft, hij kome tot Mij en drinke!",
+      "html": "En op de laatste, de grote dag van het feest, stond Jezus en riep, zeggende: Indien iemand <em>dorst</em> heeft, hij kome tot Mij en drinke!"
     },
     "21": {
       "reference": "Jakobus 1:17",
-      "text": "Iedere gave, die goed, en elk geschenk, dat volmaakt is, daalt van boven neder, van de Vader der lichten, bij wie geen verandering is of zweem van ommekeer."
+      "text": "Iedere gave, die goed, en elk geschenk, dat volmaakt is, daalt van boven neder, van de Vader der lichten, bij wie geen verandering is of zweem van ommekeer.",
+      "html": "Iedere gave, die goed, en elk geschenk, dat volmaakt is, daalt van boven neder, van de <strong>Vader</strong> der lichten, bij wie geen verandering is of zweem van ommekeer."
     },
     "22": {
       "reference": "Hebreeen 11:1",
-      "text": "Het geloof nu is de zekerheid der dingen, die men hoopt, en het bewijs der dingen, die men niet ziet."
+      "text": "Het geloof nu is de zekerheid der dingen, die men hoopt, en het bewijs der dingen, die men niet ziet.",
+      "html": "Het <em>geloof</em> nu is de zekerheid der dingen, die men hoopt, en het bewijs der dingen, die men niet ziet."
     },
     "23": {
       "reference": "Hebreeen 4:15",
@@ -96,11 +111,13 @@
     },
     "24": {
       "reference": "Romeinen 8:1",
-      "text": "Zo is er dan nu geen veroordeling voor hen, die in Christus Jezus zijn."
+      "text": "Zo is er dan nu geen veroordeling voor hen, die in Christus Jezus zijn.",
+      "html": "Zo is er dan nu geen veroordeling voor hen, die in <em>Christus</em> <em>Jezus</em> zijn."
     },
     "25": {
       "reference": "Romeinen 5:1",
-      "text": "Wij dan, gerechtvaardigd uit het geloof, hebben vrede met God door onze Here Jezus Christus,"
+      "text": "Wij dan, gerechtvaardigd uit het geloof, hebben vrede met God door onze Here Jezus Christus,",
+      "html": "Wij dan, gerechtvaardigd uit het <em>geloof</em>, hebben <em>vrede</em> met God door onze Here Jezus Christus,"
     },
     "26": {
       "reference": "Johannes 17:20",
@@ -112,35 +129,43 @@
     },
     "28": {
       "reference": "Jesaja 40:31",
-      "text": "maar wie de Here verwachten, putten nieuwe kracht; zij varen op met vleugelen als arenden; zij lopen, maar worden niet moede; zij wandelen, maar worden niet mat."
+      "text": "maar wie de Here verwachten, putten nieuwe kracht; zij varen op met vleugelen als arenden; zij lopen, maar worden niet moede; zij wandelen, maar worden niet mat.",
+      "html": "maar wie de <em>Here</em> verwachten, putten nieuwe <em>kracht</em>; zij varen op met vleugelen als arenden; zij lopen, maar worden niet moede; zij wandelen, maar worden niet mat."
     },
     "29": {
       "reference": "Jesaja 53:5",
-      "text": "Maar om onze overtredingen werd hij doorboord, om onze ongerechtigheden verbrijzeld; de straf die ons de vrede aanbrengt, was op hem, en door zijn striemen is ons genezing geworden."
+      "text": "Maar om onze overtredingen werd hij doorboord, om onze ongerechtigheden verbrijzeld; de straf die ons de vrede aanbrengt, was op hem, en door zijn striemen is ons genezing geworden.",
+      "html": "Maar om onze overtredingen werd hij doorboord, om onze ongerechtigheden verbrijzeld; de straf die ons de <strong>vrede</strong> aanbrengt, was op hem, en door zijn striemen is ons genezing geworden."
     },
     "30": {
       "reference": "Johannes 16:33",
-      "text": "Dit heb Ik tot u gesproken, opdat gij in Mij vrede hebt. In de wereld lijdt gij verdrukking, maar houdt goede moed, Ik heb de wereld overwonnen."
+      "text": "Dit heb Ik tot u gesproken, opdat gij in Mij vrede hebt. In de wereld lijdt gij verdrukking, maar houdt goede moed, Ik heb de wereld overwonnen.",
+      "html": "Dit heb Ik tot u gesproken, opdat gij in Mij <strong>vrede</strong> hebt. In de wereld lijdt gij verdrukking, maar houdt goede moed, Ik heb de wereld overwonnen."
     },
     "31": {
       "reference": "Johannes 4:24",
-      "text": "God is geest en wie Hem aanbidden, moeten aanbidden in geest en in waarheid."
+      "text": "God is geest en wie Hem aanbidden, moeten aanbidden in geest en in waarheid.",
+      "html": "<strong>God</strong> is <strong>geest</strong> en wie Hem aanbidden, moeten aanbidden in geest en in waarheid."
     },
     "32": {
       "reference": "Handelingen 16:31",
-      "text": "En zij zeiden: Stel uw vertrouwen op de Here Jezus en gij zult behouden worden, gij en uw huis."
+      "text": "En zij zeiden: Stel uw vertrouwen op de Here Jezus en gij zult behouden worden, gij en uw huis.",
+      "html": "En zij zeiden: Stel uw vertrouwen op de <em>Here</em> <em>Jezus</em> en gij zult behouden worden, gij en uw huis."
     },
     "33": {
       "reference": "Handelingen 1:8",
-      "text": "maar gij zult kracht ontvangen, wanneer de heilige Geest over u komt, en gij zult mijn getuigen zijn te Jeruzalem en in geheel Judea en Samaria en tot het uiterste der aarde."
+      "text": "maar gij zult kracht ontvangen, wanneer de heilige Geest over u komt, en gij zult mijn getuigen zijn te Jeruzalem en in geheel Judea en Samaria en tot het uiterste der aarde.",
+      "html": "maar gij zult <em>kracht</em> ontvangen, wanneer de heilige <em>Geest</em> over u komt, en gij zult mijn getuigen zijn te Jeruzalem en in geheel Judea en Samaria en tot het uiterste der aarde."
     },
     "34": {
       "reference": "Matteus 7:21",
-      "text": "Niet een ieder, die tot Mij zegt: Here, Here, zal het Koninkrijk der hemelen binnengaan, maar wie doet de wil mijns Vaders, die in de hemelen is."
+      "text": "Niet een ieder, die tot Mij zegt: Here, Here, zal het Koninkrijk der hemelen binnengaan, maar wie doet de wil mijns Vaders, die in de hemelen is.",
+      "html": "Niet een ieder, die tot Mij zegt: <em>Here</em>, <em>Here</em>, zal het Koninkrijk der hemelen binnengaan, maar wie doet de wil mijns Vaders, die in de hemelen is."
     },
     "35": {
       "reference": "1-Johannes 4:7",
-      "text": "Geliefden, laten wij elkander liefhebben, want de liefde is uit God; en een ieder, die liefheeft, is uit God geboren en kent God."
+      "text": "Geliefden, laten wij elkander liefhebben, want de liefde is uit God; en een ieder, die liefheeft, is uit God geboren en kent God.",
+      "html": "Geliefden, laten wij elkander liefhebben, want de <strong>liefde</strong> is uit <strong>God</strong>; en een ieder, die liefheeft, is uit God geboren en kent God."
     },
     "36": {
       "reference": "Matteus 11:28",
@@ -148,7 +173,8 @@
     },
     "37": {
       "reference": "Hebreeen 10:24",
-      "text": "En laten wij op elkander acht geven om elkaar aan te vuren tot liefde en goede werken."
+      "text": "En laten wij op elkander acht geven om elkaar aan te vuren tot liefde en goede werken.",
+      "html": "En laten wij op elkander acht geven om elkaar aan te vuren tot <strong>liefde</strong> en goede werken."
     },
     "38": {
       "reference": "Matteus 7:8",
@@ -156,15 +182,18 @@
     },
     "39": {
       "reference": "Johannes 1:4",
-      "text": "In het Woord was leven en het leven was het licht der mensen;"
+      "text": "In het Woord was leven en het leven was het licht der mensen;",
+      "html": "In het Woord was <em>leven</em> en het <em>leven</em> was het licht der mensen;"
     },
     "40": {
       "reference": "Matteus 28:18",
-      "text": "En Jezus trad naderbij en sprak tot hen, zeggende: Mij is gegeven alle macht in de hemel en op [de] aarde."
+      "text": "En Jezus trad naderbij en sprak tot hen, zeggende: Mij is gegeven alle macht in de hemel en op [de] aarde.",
+      "html": "En <strong>Jezus</strong> trad naderbij en sprak tot hen, zeggende: Mij is gegeven alle macht in de hemel en op [de] aarde."
     },
     "41": {
       "reference": "Johannes 10:30",
-      "text": "Ik en de Vader zijn één."
+      "text": "Ik en de Vader zijn één.",
+      "html": "Ik en de <strong>Vader</strong> zijn één."
     },
     "42": {
       "reference": "Handelingen 2:42",
@@ -172,39 +201,48 @@
     },
     "43": {
       "reference": "Efeziers 2:8",
-      "text": "Want door genade zijt gij behouden, door het geloof, en dat niet uit uzelf: het is een gave van God;"
+      "text": "Want door genade zijt gij behouden, door het geloof, en dat niet uit uzelf: het is een gave van God;",
+      "html": "Want door <strong>genade</strong> zijt gij behouden, door het <strong>geloof</strong>, en dat niet uit uzelf: het is een gave van God;"
     },
     "44": {
       "reference": "Johannes 5:24",
-      "text": "Voorwaar, voorwaar, Ik zeg u, wie mijn woord hoort en Hem gelooft, die Mij gezonden heeft, heeft eeuwig leven en komt niet in het oordeel, want hij is overgegaan uit de dood in het leven."
+      "text": "Voorwaar, voorwaar, Ik zeg u, wie mijn woord hoort en Hem gelooft, die Mij gezonden heeft, heeft eeuwig leven en komt niet in het oordeel, want hij is overgegaan uit de dood in het leven.",
+      "html": "Voorwaar, voorwaar, Ik zeg u, wie mijn woord hoort en Hem gelooft, die Mij gezonden heeft, heeft <strong>eeuwig</strong> <strong>leven</strong> en komt niet in het oordeel, want hij is overgegaan uit de dood in het leven."
     },
     "45": {
       "reference": "Hebreeen 11:6",
-      "text": "maar zonder geloof is het onmogelijk (Hem) welgevallig te zijn. Want wie tot God komt, moet geloven, dat Hij bestaat en een beloner is voor wie Hem ernstig zoeken."
+      "text": "maar zonder geloof is het onmogelijk (Hem) welgevallig te zijn. Want wie tot God komt, moet geloven, dat Hij bestaat en een beloner is voor wie Hem ernstig zoeken.",
+      "html": "maar zonder <strong>geloof</strong> is het onmogelijk (Hem) welgevallig te zijn. Want wie tot <strong>God</strong> komt, moet geloven, dat Hij bestaat en een beloner is voor wie Hem ernstig zoeken."
     },
     "46": {
       "reference": "Johannes 5:19",
-      "text": "Jezus dan antwoordde en zeide tot hen: Voorwaar, voorwaar, Ik zeg u, de Zoon kan niets doen van Zichzelf, of Hij moet het de Vader zien doen; want wat deze doet, dat doet ook de Zoon evenzo."
+      "text": "Jezus dan antwoordde en zeide tot hen: Voorwaar, voorwaar, Ik zeg u, de Zoon kan niets doen van Zichzelf, of Hij moet het de Vader zien doen; want wat deze doet, dat doet ook de Zoon evenzo.",
+      "html": "<strong>Jezus</strong> dan antwoordde en zeide tot hen: Voorwaar, voorwaar, Ik zeg u, de Zoon kan niets doen van Zichzelf, of Hij moet het de <strong>Vader</strong> zien doen; want wat deze doet, dat doet ook de Zoon evenzo."
     },
     "47": {
       "reference": "Handelingen 20:28",
-      "text": "Ziet dan toe op uzelf en op de gehele kudde, waarover de heilige Geest u tot opzieners gesteld heeft, om de gemeente Gods te weiden, die Hij Zich door het bloed van zijn Eigene verworven heeft."
+      "text": "Ziet dan toe op uzelf en op de gehele kudde, waarover de heilige Geest u tot opzieners gesteld heeft, om de gemeente Gods te weiden, die Hij Zich door het bloed van zijn Eigene verworven heeft.",
+      "html": "Ziet dan toe op uzelf en op de gehele kudde, waarover de heilige <strong>Geest</strong> u tot opzieners gesteld heeft, om de gemeente Gods te weiden, die Hij Zich door het bloed van zijn Eigene verworven heeft."
     },
     "48": {
       "reference": "Efeziers 1:7",
-      "text": "En in Hem hebben wij de verlossing door zijn bloed, de vergeving van de overtredingen, naar de rijkdom zijner genade,"
+      "text": "En in Hem hebben wij de verlossing door zijn bloed, de vergeving van de overtredingen, naar de rijkdom zijner genade,",
+      "html": "En in Hem hebben wij de verlossing door zijn bloed, de vergeving van de overtredingen, naar de rijkdom zijner <em>genade</em>,"
     },
     "49": {
       "reference": "Romeinen 1:16",
-      "text": "Want ik schaam mij het evangelie niet; want het is een kracht Gods tot behoud voor een ieder die gelooft, eerst voor de Jood, maar ook voor de Griek."
+      "text": "Want ik schaam mij het evangelie niet; want het is een kracht Gods tot behoud voor een ieder die gelooft, eerst voor de Jood, maar ook voor de Griek.",
+      "html": "Want ik schaam mij het evangelie niet; want het is een <strong>kracht</strong> Gods tot behoud voor een ieder die gelooft, eerst voor de Jood, maar ook voor de Griek."
     },
     "50": {
       "reference": "Johannes 14:6",
-      "text": "Jezus zeide tot hem: Ik ben de weg en de waarheid en het leven; niemand komt tot de Vader dan door Mij."
+      "text": "Jezus zeide tot hem: Ik ben de weg en de waarheid en het leven; niemand komt tot de Vader dan door Mij.",
+      "html": "<em>Jezus</em> zeide tot hem: Ik ben de weg en de <em>waarheid</em> en het leven; niemand komt tot de Vader dan door Mij."
     },
     "51": {
       "reference": "Johannes 13:1",
-      "text": "En vóór het Paasfeest, toen Jezus wist, dat zijn ure gekomen was om uit deze wereld over te gaan tot de Vader, heeft Hij de zijnen, die Hij in de wereld liefhad, liefgehad tot het einde."
+      "text": "En vóór het Paasfeest, toen Jezus wist, dat zijn ure gekomen was om uit deze wereld over te gaan tot de Vader, heeft Hij de zijnen, die Hij in de wereld liefhad, liefgehad tot het einde.",
+      "html": "En vóór het Paasfeest, toen <strong>Jezus</strong> wist, dat zijn ure gekomen was om uit deze wereld over te gaan tot de <strong>Vader</strong>, heeft Hij de zijnen, die Hij in de wereld liefhad, liefgehad tot het einde."
     },
     "52": {
       "reference": "Johannes 15:5",
@@ -212,63 +250,78 @@
     },
     "53": {
       "reference": "Hebreeen 4:12",
-      "text": "Want het woord Gods is levend en krachtig en scherper dan enig tweesnijdend zwaard en het dringt door, zó diep, dat het vaneenscheidt ziel en geest, gewrichten en merg, en het schift overleggingen en gedachten des harten;"
+      "text": "Want het woord Gods is levend en krachtig en scherper dan enig tweesnijdend zwaard en het dringt door, zó diep, dat het vaneenscheidt ziel en geest, gewrichten en merg, en het schift overleggingen en gedachten des harten;",
+      "html": "Want het woord Gods is levend en krachtig en scherper dan enig tweesnijdend zwaard en het dringt door, zó diep, dat het vaneenscheidt ziel en <strong>geest</strong>, gewrichten en merg, en het schift overleggingen en gedachten des harten;"
     },
     "54": {
       "reference": "Johannes 8:32",
-      "text": "en gij zult de waarheid verstaan, en de waarheid zal u vrijmaken."
+      "text": "en gij zult de waarheid verstaan, en de waarheid zal u vrijmaken.",
+      "html": "en gij zult de <strong>waarheid</strong> verstaan, en de <strong>waarheid</strong> zal u vrijmaken."
     },
     "55": {
       "reference": "Micha 6:8",
-      "text": "Hij heeft u bekendgemaakt, o mens, wat goed is en wat de Here van u vraagt: niet anders dan recht te doen en getrouwheid lief te hebben, en ootmoedig te wandelen met uw God."
+      "text": "Hij heeft u bekendgemaakt, o mens, wat goed is en wat de Here van u vraagt: niet anders dan recht te doen en getrouwheid lief te hebben, en ootmoedig te wandelen met uw God.",
+      "html": "Hij heeft u bekendgemaakt, o mens, wat goed is en wat de <strong>Here</strong> van u vraagt: niet anders dan recht te doen en getrouwheid lief te hebben, en ootmoedig te wandelen met uw <strong>God</strong>."
     },
     "56": {
       "reference": "Johannes 4:23",
-      "text": "maar de ure komt en is nu, dat de waarachtige aanbidders de Vader aanbidden zullen in geest en in waarheid; want de Vader zoekt zulke aanbidders;"
+      "text": "maar de ure komt en is nu, dat de waarachtige aanbidders de Vader aanbidden zullen in geest en in waarheid; want de Vader zoekt zulke aanbidders;",
+      "html": "maar de ure komt en is nu, dat de waarachtige aanbidders de <strong>Vader</strong> aanbidden zullen in <strong>geest</strong> en in waarheid; want de Vader zoekt zulke aanbidders;"
     },
     "57": {
       "reference": "Filippenzen 1:6",
-      "text": "Hiervan toch ben ik ten volle overtuigd, dat Hij, die in u een goed werk is begonnen, dit ten einde toe zal voortzetten, tot de dag van Christus Jezus."
+      "text": "Hiervan toch ben ik ten volle overtuigd, dat Hij, die in u een goed werk is begonnen, dit ten einde toe zal voortzetten, tot de dag van Christus Jezus.",
+      "html": "Hiervan toch ben ik ten volle overtuigd, dat Hij, die in u een goed werk is begonnen, dit ten einde toe zal voortzetten, tot de dag van <strong>Christus</strong> <strong>Jezus</strong>."
     },
     "58": {
       "reference": "Romeinen 8:28",
-      "text": "Wij weten nu, dat [God] alle dingen doet medewerken ten goede voor hen, die God liefhebben, die volgens zijn voornemen geroepenen zijn."
+      "text": "Wij weten nu, dat [God] alle dingen doet medewerken ten goede voor hen, die God liefhebben, die volgens zijn voornemen geroepenen zijn.",
+      "html": "Wij weten nu, dat [<strong>God</strong>] alle dingen doet medewerken ten goede voor hen, die <strong>God</strong> liefhebben, die volgens zijn voornemen geroepenen zijn."
     },
     "59": {
       "reference": "Johannes 1:7",
-      "text": "deze kwam als getuige om van het licht te getuigen, opdat allen door hem geloven zouden."
+      "text": "deze kwam als getuige om van het licht te getuigen, opdat allen door hem geloven zouden.",
+      "html": "deze kwam als getuige om van het <strong>licht</strong> te getuigen, opdat allen door hem geloven zouden."
     },
     "60": {
       "reference": "Genesis 1:3",
-      "text": "En God zeide: Er zij licht; en er was licht."
+      "text": "En God zeide: Er zij licht; en er was licht.",
+      "html": "En <strong>God</strong> zeide: Er zij <strong>licht</strong>; en er was licht."
     },
     "61": {
       "reference": "2-Korinthiers 5:17",
-      "text": "Zo is dan wie in Christus is een nieuwe schepping; het oude is voorbijgegaan, zie, het nieuwe is gekomen."
+      "text": "Zo is dan wie in Christus is een nieuwe schepping; het oude is voorbijgegaan, zie, het nieuwe is gekomen.",
+      "html": "Zo is dan wie in <strong>Christus</strong> is een nieuwe schepping; het oude is voorbijgegaan, zie, het nieuwe is gekomen."
     },
     "62": {
       "reference": "Hebreeen 12:1",
-      "text": "Daarom dan, laten ook wij, nu wij zulk een grote wolk van getuigen rondom ons hebben, afleggen alle last en de zonde, die ons zo licht in de weg staat, en met volharding de wedloop lopen, die vóór ons ligt."
+      "text": "Daarom dan, laten ook wij, nu wij zulk een grote wolk van getuigen rondom ons hebben, afleggen alle last en de zonde, die ons zo licht in de weg staat, en met volharding de wedloop lopen, die vóór ons ligt.",
+      "html": "Daarom dan, laten ook wij, nu wij zulk een grote wolk van getuigen rondom ons hebben, afleggen alle last en de zonde, die ons zo <strong>licht</strong> in de weg staat, en met volharding de wedloop lopen, die vóór ons ligt."
     },
     "63": {
       "reference": "Johannes 10:11",
-      "text": "Ik ben de goede herder. De goede herder zet zijn leven in voor zijn schapen;"
+      "text": "Ik ben de goede herder. De goede herder zet zijn leven in voor zijn schapen;",
+      "html": "Ik ben de goede <strong>herder</strong>. De goede <strong>herder</strong> zet zijn leven in voor zijn schapen;"
     },
     "64": {
       "reference": "Titus 2:11",
-      "text": "Want de genade Gods is verschenen, heilbrengend voor alle mensen,"
+      "text": "Want de genade Gods is verschenen, heilbrengend voor alle mensen,",
+      "html": "Want de <strong>genade</strong> Gods is verschenen, heilbrengend voor alle mensen,"
     },
     "65": {
       "reference": "Johannes 1:14",
-      "text": "Het Woord is vlees geworden en het heeft onder ons gewoond en wij hebben zijn heerlijkheid aanschouwd, een heerlijkheid als van de eniggeborene des Vaders, vol van genade en waarheid."
+      "text": "Het Woord is vlees geworden en het heeft onder ons gewoond en wij hebben zijn heerlijkheid aanschouwd, een heerlijkheid als van de eniggeborene des Vaders, vol van genade en waarheid.",
+      "html": "Het Woord is vlees geworden en het heeft onder ons gewoond en wij hebben zijn <strong>heerlijkheid</strong> aanschouwd, een <strong>heerlijkheid</strong> als van de eniggeborene des Vaders, vol van genade en waarheid."
     },
     "66": {
       "reference": "Matteus 5:14",
-      "text": "Gij zijt het licht der wereld. Een stad, die op een berg ligt, kan niet verborgen blijven."
+      "text": "Gij zijt het licht der wereld. Een stad, die op een berg ligt, kan niet verborgen blijven.",
+      "html": "Gij zijt het <strong>licht</strong> der wereld. Een stad, die op een berg ligt, kan niet verborgen blijven."
     },
     "67": {
       "reference": "Johannes 10:10",
-      "text": "De dief komt niet dan om te stelen en te slachten en te verdelgen; Ik ben gekomen, opdat zij leven hebben en overvloed."
+      "text": "De dief komt niet dan om te stelen en te slachten en te verdelgen; Ik ben gekomen, opdat zij leven hebben en overvloed.",
+      "html": "De dief komt niet dan om te stelen en te slachten en te verdelgen; Ik ben gekomen, opdat zij <strong>leven</strong> hebben en overvloed."
     },
     "68": {
       "reference": "Romeinen 8:29",
@@ -276,15 +329,18 @@
     },
     "69": {
       "reference": "Romeinen 6:23",
-      "text": "Want het loon, dat de zonde geeft, is de dood, maar de genade, die God schenkt, is het eeuwige leven in Christus Jezus, onze Here."
+      "text": "Want het loon, dat de zonde geeft, is de dood, maar de genade, die God schenkt, is het eeuwige leven in Christus Jezus, onze Here.",
+      "html": "Want het loon, dat de zonde geeft, is de dood, maar de <strong>genade</strong>, die <strong>God</strong> schenkt, is het eeuwige leven in Christus Jezus, onze Here."
     },
     "70": {
       "reference": "1-Johannes 1:9",
-      "text": "Indien wij onze zonden belijden, Hij is getrouw en rechtvaardig, om ons de zonden te vergeven en ons te reinigen van alle ongerechtigheid."
+      "text": "Indien wij onze zonden belijden, Hij is getrouw en rechtvaardig, om ons de zonden te vergeven en ons te reinigen van alle ongerechtigheid.",
+      "html": "Indien wij onze zonden belijden, Hij is getrouw en rechtvaardig, om ons de zonden te <strong>vergeven</strong> en ons te reinigen van alle ongerechtigheid."
     },
     "71": {
       "reference": "Romeinen 12:1",
-      "text": "Ik vermaan u dan, broeders, met beroep op de barmhartigheden Gods, dat gij uw lichamen stelt tot een levend, heilig en Gode welgevallig offer: dit is uw redelijke eredienst."
+      "text": "Ik vermaan u dan, broeders, met beroep op de barmhartigheden Gods, dat gij uw lichamen stelt tot een levend, heilig en Gode welgevallig offer: dit is uw redelijke eredienst.",
+      "html": "Ik vermaan u dan, broeders, met beroep op de barmhartigheden Gods, dat gij uw lichamen stelt tot een levend, <em>heilig</em> en Gode welgevallig offer: dit is uw redelijke eredienst."
     },
     "72": {
       "reference": "Kolossenzen 1:16",
@@ -292,31 +348,38 @@
     },
     "73": {
       "reference": "Johannes 8:12",
-      "text": "Wederom dan sprak Jezus tot hen en zeide: Ik ben het licht der wereld; wie Mij volgt, zal nimmer in de duisternis wandelen, maar hij zal het licht des levens hebben."
+      "text": "Wederom dan sprak Jezus tot hen en zeide: Ik ben het licht der wereld; wie Mij volgt, zal nimmer in de duisternis wandelen, maar hij zal het licht des levens hebben.",
+      "html": "Wederom dan sprak <em>Jezus</em> tot hen en zeide: Ik ben het <em>licht</em> der wereld; wie Mij volgt, zal nimmer in de duisternis wandelen, maar hij zal het licht des levens hebben."
     },
     "74": {
       "reference": "Romeinen 8:14",
-      "text": "Want allen, die door de Geest Gods geleid worden, zijn zonen Gods."
+      "text": "Want allen, die door de Geest Gods geleid worden, zijn zonen Gods.",
+      "html": "Want allen, die door de <strong>Geest</strong> Gods geleid worden, zijn zonen Gods."
     },
     "75": {
       "reference": "Romeinen 8:31",
-      "text": "Wat zullen wij dan van deze dingen zeggen? Als God vóór ons is, wie zal tegen ons zijn?"
+      "text": "Wat zullen wij dan van deze dingen zeggen? Als God vóór ons is, wie zal tegen ons zijn?",
+      "html": "Wat zullen wij dan van deze dingen zeggen? Als <strong>God</strong> vóór ons is, wie zal tegen ons zijn?"
     },
     "76": {
       "reference": "Johannes 15:1",
-      "text": "Ik ben de ware wijnstok en mijn Vader is de landman."
+      "text": "Ik ben de ware wijnstok en mijn Vader is de landman.",
+      "html": "Ik ben de ware wijnstok en mijn <strong>Vader</strong> is de landman."
     },
     "77": {
       "reference": "Jakobus 5:16",
-      "text": "Belijdt daarom elkander uw zonden en bidt voor elkander, opdat gij genezing ontvangt. Het gebed van een rechtvaardige vermag veel, doordat er kracht aan verleend wordt."
+      "text": "Belijdt daarom elkander uw zonden en bidt voor elkander, opdat gij genezing ontvangt. Het gebed van een rechtvaardige vermag veel, doordat er kracht aan verleend wordt.",
+      "html": "Belijdt daarom elkander uw zonden en bidt voor elkander, opdat gij genezing ontvangt. Het gebed van een rechtvaardige vermag veel, doordat er <strong>kracht</strong> aan verleend wordt."
     },
     "78": {
       "reference": "1-Korinthiers 15:3",
-      "text": "Want vóór alle dingen heb ik u overgegeven, hetgeen ik zelf ontvangen heb: Christus is gestorven voor onze zonden, naar de Schriften,"
+      "text": "Want vóór alle dingen heb ik u overgegeven, hetgeen ik zelf ontvangen heb: Christus is gestorven voor onze zonden, naar de Schriften,",
+      "html": "Want vóór alle dingen heb ik u overgegeven, hetgeen ik zelf ontvangen heb: <strong>Christus</strong> is gestorven voor onze zonden, naar de Schriften,"
     },
     "79": {
       "reference": "1-Petrus 2:9",
-      "text": "Gij echter zijt een uitverkoren geslacht, een koninklijk priesterschap, een heilige natie, een volk (Gode) ten eigendom, om de grote daden te verkondigen van Hem, die u uit de duisternis geroepen heeft tot zijn wonderbaar licht:"
+      "text": "Gij echter zijt een uitverkoren geslacht, een koninklijk priesterschap, een heilige natie, een volk (Gode) ten eigendom, om de grote daden te verkondigen van Hem, die u uit de duisternis geroepen heeft tot zijn wonderbaar licht:",
+      "html": "Gij echter zijt een uitverkoren geslacht, een koninklijk priesterschap, een heilige natie, een volk (Gode) ten eigendom, om de grote daden te verkondigen van Hem, die u uit de duisternis geroepen heeft tot zijn wonderbaar <strong>licht</strong>:"
     },
     "80": {
       "reference": "Matteus 28:19",
@@ -324,19 +387,23 @@
     },
     "81": {
       "reference": "Psalmen 119:105",
-      "text": "Uw woord is een lamp voor mijn voeten een licht op mijn pad."
+      "text": "Uw woord is een lamp voor mijn voeten een licht op mijn pad.",
+      "html": "Uw woord is een lamp voor mijn voeten een <strong>licht</strong> op mijn pad."
     },
     "82": {
       "reference": "Johannes 14:26",
-      "text": "maar de Trooster, de heilige Geest, die de Vader zenden zal in mijn naam, die zal u alles leren en u te binnen brengen al wat Ik u gezegd heb."
+      "text": "maar de Trooster, de heilige Geest, die de Vader zenden zal in mijn naam, die zal u alles leren en u te binnen brengen al wat Ik u gezegd heb.",
+      "html": "maar de Trooster, de heilige <strong>Geest</strong>, die de <strong>Vader</strong> zenden zal in mijn naam, die zal u alles leren en u te binnen brengen al wat Ik u gezegd heb."
     },
     "83": {
       "reference": "Efeziers 6:10",
-      "text": "Voorts, weest krachtig in de Here en in de sterkte zijner macht."
+      "text": "Voorts, weest krachtig in de Here en in de sterkte zijner macht.",
+      "html": "Voorts, weest krachtig in de <strong>Here</strong> en in de sterkte zijner macht."
     },
     "84": {
       "reference": "Johannes 17:17",
-      "text": "Heilig hen in uw waarheid; uw woord is de waarheid."
+      "text": "Heilig hen in uw waarheid; uw woord is de waarheid.",
+      "html": "<strong>Heilig</strong> hen in uw <strong>waarheid</strong>; uw woord is de waarheid."
     },
     "85": {
       "reference": "Openbaring 3:20",
@@ -344,31 +411,38 @@
     },
     "86": {
       "reference": "Kolossenzen 3:1",
-      "text": "Indien gij dan met Christus opgewekt zijt, zoekt de dingen, die boven zijn, waar Christus is, gezeten aan de rechterhand Gods."
+      "text": "Indien gij dan met Christus opgewekt zijt, zoekt de dingen, die boven zijn, waar Christus is, gezeten aan de rechterhand Gods.",
+      "html": "Indien gij dan met <strong>Christus</strong> opgewekt zijt, zoekt de dingen, die boven zijn, waar <strong>Christus</strong> is, gezeten aan de rechterhand Gods."
     },
     "87": {
       "reference": "Johannes 1:5",
-      "text": "en het licht schijnt in de duisternis en de duisternis heeft het niet gegrepen."
+      "text": "en het licht schijnt in de duisternis en de duisternis heeft het niet gegrepen.",
+      "html": "en het <strong>licht</strong> schijnt in de duisternis en de duisternis heeft het niet gegrepen."
     },
     "88": {
       "reference": "1-Petrus 2:24",
-      "text": "die zelf onze zonden in zijn lichaam op het hout gebracht heeft, opdat wij, aan de zonden afgestorven, voor de gerechtigheid zouden leven; en door zijn striemen zijt gij genezen."
+      "text": "die zelf onze zonden in zijn lichaam op het hout gebracht heeft, opdat wij, aan de zonden afgestorven, voor de gerechtigheid zouden leven; en door zijn striemen zijt gij genezen.",
+      "html": "die zelf onze zonden in zijn lichaam op het hout gebracht heeft, opdat wij, aan de zonden afgestorven, voor de <strong>gerechtigheid</strong> zouden <strong>leven</strong>; en door zijn striemen zijt gij genezen."
     },
     "89": {
       "reference": "Genesis 2:7",
-      "text": "toen formeerde de Here God de mens van stof uit de aardbodem en blies de levensadem in zijn neus; alzo werd de mens tot een levend wezen."
+      "text": "toen formeerde de Here God de mens van stof uit de aardbodem en blies de levensadem in zijn neus; alzo werd de mens tot een levend wezen.",
+      "html": "toen formeerde de <strong>Here</strong> <strong>God</strong> de mens van stof uit de aardbodem en blies de levensadem in zijn neus; alzo werd de mens tot een levend wezen."
     },
     "90": {
       "reference": "Genesis 1:1",
-      "text": "In den beginne schiep God de hemel en de aarde."
+      "text": "In den beginne schiep God de hemel en de aarde.",
+      "html": "In den beginne schiep <em>God</em> de hemel en de aarde."
     },
     "91": {
       "reference": "Kolossenzen 3:16",
-      "text": "Het woord van Christus wone rijkelijk in u, zodat gij in alle wijsheid elkander leert en terechtwijst en met psalmen, lofzangen en geestelijke liederen zingende, Gode dank brengt in uw harten."
+      "text": "Het woord van Christus wone rijkelijk in u, zodat gij in alle wijsheid elkander leert en terechtwijst en met psalmen, lofzangen en geestelijke liederen zingende, Gode dank brengt in uw harten.",
+      "html": "Het woord van <strong>Christus</strong> wone rijkelijk in u, zodat gij in alle <strong>wijsheid</strong> elkander leert en terechtwijst en met psalmen, lofzangen en geestelijke liederen zingende, Gode dank brengt in uw harten."
     },
     "92": {
       "reference": "Filippenzen 4:6",
-      "text": "Weest in geen ding bezorgd, maar laten bij alles uw wensen door gebed en smeking met dankzegging bekend worden bij God."
+      "text": "Weest in geen ding bezorgd, maar laten bij alles uw wensen door gebed en smeking met dankzegging bekend worden bij God.",
+      "html": "Weest in geen ding bezorgd, maar laten bij alles uw wensen door gebed en smeking met dankzegging bekend worden bij <strong>God</strong>."
     },
     "93": {
       "reference": "Johannes 14:15",
@@ -384,19 +458,23 @@
     },
     "96": {
       "reference": "1-Petrus 3:15",
-      "text": "Maar heiligt de Christus in uw harten als Here, altijd bereid tot verantwoording aan al wie u rekenschap vraagt van de hoop, die in u is, doch met zachtmoedigheid en vreze,"
+      "text": "Maar heiligt de Christus in uw harten als Here, altijd bereid tot verantwoording aan al wie u rekenschap vraagt van de hoop, die in u is, doch met zachtmoedigheid en vreze,",
+      "html": "Maar heiligt de <strong>Christus</strong> in uw harten als <strong>Here</strong>, altijd bereid tot verantwoording aan al wie u rekenschap vraagt van de hoop, die in u is, doch met zachtmoedigheid en vreze,"
     },
     "97": {
       "reference": "Titus 3:5",
-      "text": "heeft Hij, niet om werken der gerechtigheid, die wij zouden gedaan hebben, doch naar zijn ontferming ons gered door het bad der wedergeboorte en der vernieuwing door de heilige Geest,"
+      "text": "heeft Hij, niet om werken der gerechtigheid, die wij zouden gedaan hebben, doch naar zijn ontferming ons gered door het bad der wedergeboorte en der vernieuwing door de heilige Geest,",
+      "html": "heeft Hij, niet om werken der <strong>gerechtigheid</strong>, die wij zouden gedaan hebben, doch naar zijn ontferming ons gered door het bad der wedergeboorte en der vernieuwing door de heilige <strong>Geest</strong>,"
     },
     "98": {
       "reference": "Handelingen 2:4",
-      "text": "en zij werden allen vervuld met de heilige Geest en begonnen met andere tongen te spreken, zoals de Geest het hun gaf uit te spreken."
+      "text": "en zij werden allen vervuld met de heilige Geest en begonnen met andere tongen te spreken, zoals de Geest het hun gaf uit te spreken.",
+      "html": "en zij werden allen vervuld met de heilige <strong>Geest</strong> en begonnen met andere tongen te spreken, zoals de <strong>Geest</strong> het hun gaf uit te spreken."
     },
     "99": {
       "reference": "Lucas 11:1",
-      "text": "En het geschiedde, terwijl Hij ergens in gebed was, dat een van zijn discipelen, toen Hij ophield, tot Hem zeide: Here, leer ons bidden, zoals ook Johannes zijn discipelen geleerd heeft."
+      "text": "En het geschiedde, terwijl Hij ergens in gebed was, dat een van zijn discipelen, toen Hij ophield, tot Hem zeide: Here, leer ons bidden, zoals ook Johannes zijn discipelen geleerd heeft.",
+      "html": "En het geschiedde, terwijl Hij ergens in gebed was, dat een van zijn discipelen, toen Hij ophield, tot Hem zeide: <strong>Here</strong>, leer ons bidden, zoals ook Johannes zijn discipelen geleerd heeft."
     },
     "100": {
       "reference": "Efeziers 4:11",
@@ -408,7 +486,8 @@
     },
     "102": {
       "reference": "1-Petrus 3:18",
-      "text": "Want ook Christus is eenmaal om de zonden gestorven als rechtvaardige voor onrechtvaardigen, opdat Hij u tot God zou brengen: Hij, die gedood is naar het vlees, maar levend gemaakt naar de geest,"
+      "text": "Want ook Christus is eenmaal om de zonden gestorven als rechtvaardige voor onrechtvaardigen, opdat Hij u tot God zou brengen: Hij, die gedood is naar het vlees, maar levend gemaakt naar de geest,",
+      "html": "Want ook <strong>Christus</strong> is eenmaal om de zonden gestorven als rechtvaardige voor onrechtvaardigen, opdat Hij u tot <strong>God</strong> zou brengen: Hij, die gedood is naar het vlees, maar levend gemaakt naar de geest,"
     },
     "103": {
       "reference": "Handelingen 4:12",
@@ -416,19 +495,23 @@
     },
     "104": {
       "reference": "2-Petrus 1:21",
-      "text": "want nooit is profetie voortgekomen uit de wil van een mens, maar, door de heilige Geest gedreven, hebben mensen van Godswege gesproken."
+      "text": "want nooit is profetie voortgekomen uit de wil van een mens, maar, door de heilige Geest gedreven, hebben mensen van Godswege gesproken.",
+      "html": "want nooit is profetie voortgekomen uit de wil van een mens, maar, door de heilige <strong>Geest</strong> gedreven, hebben mensen van Godswege gesproken."
     },
     "105": {
       "reference": "Johannes 14:1",
-      "text": "Uw hart worde niet ontroerd; gij gelooft in God, gelooft ook in Mij."
+      "text": "Uw hart worde niet ontroerd; gij gelooft in God, gelooft ook in Mij.",
+      "html": "Uw <strong>hart</strong> worde niet ontroerd; gij gelooft in <strong>God</strong>, gelooft ook in Mij."
     },
     "106": {
       "reference": "Titus 2:13",
-      "text": "verwachtende de zalige hoop en de verschijning der heerlijkheid van onze grote God en Heiland, Christus Jezus,"
+      "text": "verwachtende de zalige hoop en de verschijning der heerlijkheid van onze grote God en Heiland, Christus Jezus,",
+      "html": "verwachtende de zalige <em>hoop</em> en de verschijning der <em>heerlijkheid</em> van onze grote God en Heiland, Christus Jezus,"
     },
     "107": {
       "reference": "Galaten 5:22-23",
-      "text": "Maar de vrucht van de Geest is liefde, blijdschap, vrede, lankmoedigheid, vriendelijkheid, goedheid, trouw, zachtmoedigheid, zelfbeheersing. Tegen zodanige mensen is de wet niet."
+      "text": "Maar de vrucht van de Geest is liefde, blijdschap, vrede, lankmoedigheid, vriendelijkheid, goedheid, trouw, zachtmoedigheid, zelfbeheersing. Tegen zodanige mensen is de wet niet.",
+      "html": "Maar de vrucht van de <em>Geest</em> is <em>liefde</em>, blijdschap, vrede, lankmoedigheid, vriendelijkheid, goedheid, trouw, zachtmoedigheid, zelfbeheersing. Tegen zodanige mensen is de wet niet."
     },
     "108": {
       "reference": "Romeinen 10:13",
@@ -436,31 +519,38 @@
     },
     "109": {
       "reference": "Romeinen 6:4",
-      "text": "Wij zijn dan met Hem begraven door de doop in de dood, opdat, gelijk Christus uit de doden opgewekt is door de majesteit des Vaders, zo ook wij in nieuwheid des levens zouden wandelen."
+      "text": "Wij zijn dan met Hem begraven door de doop in de dood, opdat, gelijk Christus uit de doden opgewekt is door de majesteit des Vaders, zo ook wij in nieuwheid des levens zouden wandelen.",
+      "html": "Wij zijn dan met Hem begraven door de doop in de dood, opdat, gelijk <strong>Christus</strong> uit de doden opgewekt is door de majesteit des Vaders, zo ook wij in nieuwheid des levens zouden wandelen."
     },
     "110": {
       "reference": "Johannes 16:13",
-      "text": "doch wanneer Hij komt, de Geest der waarheid, zal Hij u de weg wijzen tot de volle waarheid; want Hij zal niet uit Zichzelf spreken, maar al wat Hij hoort, zal Hij spreken en de toekomst zal Hij u verkondigen."
+      "text": "doch wanneer Hij komt, de Geest der waarheid, zal Hij u de weg wijzen tot de volle waarheid; want Hij zal niet uit Zichzelf spreken, maar al wat Hij hoort, zal Hij spreken en de toekomst zal Hij u verkondigen.",
+      "html": "doch wanneer Hij komt, de <strong>Geest</strong> der <strong>waarheid</strong>, zal Hij u de weg wijzen tot de volle waarheid; want Hij zal niet uit Zichzelf spreken, maar al wat Hij hoort, zal Hij spreken en de toekomst zal Hij u verkondigen."
     },
     "111": {
       "reference": "Romeinen 13:1",
-      "text": "Ieder mens moet zich onderwerpen aan de overheden, die boven hem staan. Want er is geen overheid dan door God en die er zijn, zijn door God gesteld."
+      "text": "Ieder mens moet zich onderwerpen aan de overheden, die boven hem staan. Want er is geen overheid dan door God en die er zijn, zijn door God gesteld.",
+      "html": "Ieder mens moet zich onderwerpen aan de overheden, die boven hem staan. Want er is geen overheid dan door <strong>God</strong> en die er zijn, zijn door <strong>God</strong> gesteld."
     },
     "112": {
       "reference": "Galaten 5:1",
-      "text": "Opdat wij waarlijk vrij zouden zijn, heeft Christus ons vrijgemaakt. Houdt dus stand en laat u niet weder een slavenjuk opleggen."
+      "text": "Opdat wij waarlijk vrij zouden zijn, heeft Christus ons vrijgemaakt. Houdt dus stand en laat u niet weder een slavenjuk opleggen.",
+      "html": "Opdat wij waarlijk vrij zouden zijn, heeft <strong>Christus</strong> ons vrijgemaakt. Houdt dus stand en laat u niet weder een slavenjuk opleggen."
     },
     "113": {
       "reference": "Kolossenzen 3:12",
-      "text": "Doet dan aan, als door God uitverkoren heiligen en geliefden, innerlijke ontferming, goedheid, nederigheid, zachtmoedigheid en geduld."
+      "text": "Doet dan aan, als door God uitverkoren heiligen en geliefden, innerlijke ontferming, goedheid, nederigheid, zachtmoedigheid en geduld.",
+      "html": "Doet dan aan, als door <strong>God</strong> uitverkoren heiligen en geliefden, innerlijke ontferming, goedheid, nederigheid, zachtmoedigheid en geduld."
     },
     "114": {
       "reference": "Handelingen 2:38",
-      "text": "En Petrus antwoordde hun: Bekeert u en een ieder van u late zich dopen op de naam van Jezus Christus, tot vergeving van uw zonden, en gij zult de gave des heiligen Geestes ontvangen."
+      "text": "En Petrus antwoordde hun: Bekeert u en een ieder van u late zich dopen op de naam van Jezus Christus, tot vergeving van uw zonden, en gij zult de gave des heiligen Geestes ontvangen.",
+      "html": "En Petrus antwoordde hun: Bekeert u en een ieder van u late zich dopen op de naam van <strong>Jezus</strong> <strong>Christus</strong>, tot vergeving van uw zonden, en gij zult de gave des heiligen Geestes ontvangen."
     },
     "115": {
       "reference": "Johannes 8:31",
-      "text": "Jezus dan zeide tot de Joden, die in Hem geloofden: Als gij in mijn woord blijft, zijt gij waarlijk discipelen van Mij"
+      "text": "Jezus dan zeide tot de Joden, die in Hem geloofden: Als gij in mijn woord blijft, zijt gij waarlijk discipelen van Mij",
+      "html": "<strong>Jezus</strong> dan zeide tot de Joden, die in Hem geloofden: Als gij in mijn woord blijft, zijt gij waarlijk discipelen van Mij"
     },
     "116": {
       "reference": "Galaten 5:14",
@@ -468,7 +558,8 @@
     },
     "117": {
       "reference": "Romeinen 5:8",
-      "text": "God echter bewijst zijn liefde jegens ons, doordat Christus, toen wij nog zondaren waren, voor ons gestorven is."
+      "text": "God echter bewijst zijn liefde jegens ons, doordat Christus, toen wij nog zondaren waren, voor ons gestorven is.",
+      "html": "<em>God</em> echter bewijst zijn <em>liefde</em> jegens ons, doordat Christus, toen wij nog zondaren waren, voor ons gestorven is."
     },
     "118": {
       "reference": "Matteus 7:7",
@@ -476,35 +567,43 @@
     },
     "119": {
       "reference": "2-Timoteus 2:15",
-      "text": "Maak er ernst mede u wèl beproefd ten dienste van God te stellen, als een arbeider, die zich niet behoeft te schamen, doch rechte voren trekt bij het brengen van het woord der waarheid."
+      "text": "Maak er ernst mede u wèl beproefd ten dienste van God te stellen, als een arbeider, die zich niet behoeft te schamen, doch rechte voren trekt bij het brengen van het woord der waarheid.",
+      "html": "Maak er ernst mede u wèl beproefd ten dienste van <strong>God</strong> te stellen, als een arbeider, die zich niet behoeft te schamen, doch rechte voren trekt bij het brengen van het woord der <strong>waarheid</strong>."
     },
     "120": {
       "reference": "Galaten 3:26",
-      "text": "Want gij zijt allen zonen van God, door het geloof, in Christus Jezus."
+      "text": "Want gij zijt allen zonen van God, door het geloof, in Christus Jezus.",
+      "html": "Want gij zijt allen zonen van <strong>God</strong>, door het <strong>geloof</strong>, in Christus Jezus."
     },
     "121": {
       "reference": "Genesis 1:11",
-      "text": "En God zeide: Dat de aarde jong groen voortbrenge, zaadgevend gewas, vruchtbomen, die naar hun aard vruchten dragen, welke zaad bevatten, op de aarde; en het was alzo."
+      "text": "En God zeide: Dat de aarde jong groen voortbrenge, zaadgevend gewas, vruchtbomen, die naar hun aard vruchten dragen, welke zaad bevatten, op de aarde; en het was alzo.",
+      "html": "En <strong>God</strong> zeide: Dat de aarde jong groen voortbrenge, zaadgevend gewas, vruchtbomen, die naar hun aard vruchten dragen, welke zaad bevatten, op de aarde; en het was alzo."
     },
     "122": {
       "reference": "1-Timoteus 2:5",
-      "text": "Want er is één God en ook één middelaar tussen God en mensen, de mens Christus Jezus,"
+      "text": "Want er is één God en ook één middelaar tussen God en mensen, de mens Christus Jezus,",
+      "html": "Want er is één <strong>God</strong> en ook één middelaar tussen <strong>God</strong> en mensen, de mens Christus Jezus,"
     },
     "123": {
       "reference": "Matteus 5:7",
-      "text": "Zalig de barmhartigen,want hun zal barmhartigheid geschieden."
+      "text": "Zalig de barmhartigen,want hun zal barmhartigheid geschieden.",
+      "html": "Zalig de barmhartigen,want hun zal <em>barmhartigheid</em> geschieden."
     },
     "124": {
       "reference": "Matteus 5:16",
-      "text": "Laat zo uw licht schijnen voor de mensen, opdat zij uw goede werken zien en uw Vader, die in de hemelen is, verheerlijken."
+      "text": "Laat zo uw licht schijnen voor de mensen, opdat zij uw goede werken zien en uw Vader, die in de hemelen is, verheerlijken.",
+      "html": "Laat zo uw <em>licht</em> schijnen voor de mensen, opdat zij uw goede werken zien en uw <em>Vader</em>, die in de hemelen is, verheerlijken."
     },
     "125": {
       "reference": "Johannes 20:19",
-      "text": "Toen het dan avond was op die eerste dag der week en ter plaatse, waar de discipelen zich bevonden, de deuren gesloten waren uit vrees voor de Joden, kwam Jezus en stond in hun midden en zeide tot hen: Vrede zij u!"
+      "text": "Toen het dan avond was op die eerste dag der week en ter plaatse, waar de discipelen zich bevonden, de deuren gesloten waren uit vrees voor de Joden, kwam Jezus en stond in hun midden en zeide tot hen: Vrede zij u!",
+      "html": "Toen het dan avond was op die eerste dag der week en ter plaatse, waar de discipelen zich bevonden, de deuren gesloten waren uit vrees voor de Joden, kwam <em>Jezus</em> en stond in hun midden en zeide tot hen: <em>Vrede</em> zij u!"
     },
     "126": {
       "reference": "Johannes 14:23",
-      "text": "Jezus antwoordde en zeide tot hem: Indien iemand Mij liefheeft, zal hij mijn woord bewaren en mijn Vader zal hem liefhebben en Wij zullen tot hem komen en bij hem wonen."
+      "text": "Jezus antwoordde en zeide tot hem: Indien iemand Mij liefheeft, zal hij mijn woord bewaren en mijn Vader zal hem liefhebben en Wij zullen tot hem komen en bij hem wonen.",
+      "html": "<em>Jezus</em> antwoordde en zeide tot hem: Indien iemand Mij liefheeft, zal hij mijn woord bewaren en mijn <em>Vader</em> zal hem liefhebben en Wij zullen tot hem komen en bij hem wonen."
     },
     "127": {
       "reference": "Johannes 10:27",
@@ -512,19 +611,23 @@
     },
     "128": {
       "reference": "2-Petrus 3:9",
-      "text": "De Here talmt niet met de belofte, al zijn er, die aan talmen denken, maar Hij is lankmoedig jegens u, daar Hij niet wil, dat sommigen verloren gaan, doch dat allen tot bekering komen."
+      "text": "De Here talmt niet met de belofte, al zijn er, die aan talmen denken, maar Hij is lankmoedig jegens u, daar Hij niet wil, dat sommigen verloren gaan, doch dat allen tot bekering komen.",
+      "html": "De <strong>Here</strong> talmt niet met de belofte, al zijn er, die aan talmen denken, maar Hij is lankmoedig jegens u, daar Hij niet wil, dat sommigen verloren gaan, doch dat allen tot bekering komen."
     },
     "129": {
       "reference": "Johannes 1:29",
-      "text": "De volgende dag zag hij Jezus tot zich komen en zeide: Zie, het lam Gods, dat de zonde der wereld wegneemt."
+      "text": "De volgende dag zag hij Jezus tot zich komen en zeide: Zie, het lam Gods, dat de zonde der wereld wegneemt.",
+      "html": "De volgende dag zag hij <strong>Jezus</strong> tot zich komen en zeide: Zie, het lam Gods, dat de zonde der wereld wegneemt."
     },
     "130": {
       "reference": "1-Johannes 1:7",
-      "text": "maar indien wij in het licht wandelen, gelijk Hij in het licht is, hebben wij gemeenschap met elkander; en het bloed van Jezus, zijn Zoon, reinigt ons van alle zonde."
+      "text": "maar indien wij in het licht wandelen, gelijk Hij in het licht is, hebben wij gemeenschap met elkander; en het bloed van Jezus, zijn Zoon, reinigt ons van alle zonde.",
+      "html": "maar indien wij in het <em>licht</em> wandelen, gelijk Hij in het <em>licht</em> is, hebben wij gemeenschap met elkander; en het bloed van Jezus, zijn Zoon, reinigt ons van alle zonde."
     },
     "131": {
       "reference": "Johannes 17:3",
-      "text": "Dit nu is het eeuwige leven, dat zij U kennen, de enige waarachtige God, en Jezus Christus, die Gij gezonden hebt."
+      "text": "Dit nu is het eeuwige leven, dat zij U kennen, de enige waarachtige God, en Jezus Christus, die Gij gezonden hebt.",
+      "html": "Dit nu is het eeuwige <strong>leven</strong>, dat zij U kennen, de enige waarachtige <strong>God</strong>, en Jezus Christus, die Gij gezonden hebt."
     },
     "132": {
       "reference": "Lucas 18:1",
@@ -532,15 +635,18 @@
     },
     "133": {
       "reference": "Hebreeen 13:8",
-      "text": "Jezus Christus is gisteren en heden dezelfde en tot in eeuwigheid."
+      "text": "Jezus Christus is gisteren en heden dezelfde en tot in eeuwigheid.",
+      "html": "<strong>Jezus</strong> <strong>Christus</strong> is gisteren en heden dezelfde en tot in eeuwigheid."
     },
     "134": {
       "reference": "Matteus 22:37",
-      "text": "Hij zeide tot hem: Gij zult de Here, uw God, liefhebben met geheel uw hart en met geheel uw ziel en met geheel uw verstand."
+      "text": "Hij zeide tot hem: Gij zult de Here, uw God, liefhebben met geheel uw hart en met geheel uw ziel en met geheel uw verstand.",
+      "html": "Hij zeide tot hem: Gij zult de <em>Here</em>, uw <em>God</em>, liefhebben met geheel uw hart en met geheel uw ziel en met geheel uw verstand."
     },
     "135": {
       "reference": "2-Korinthiers 5:21",
-      "text": "Hem, die geen zonde gekend heeft, heeft Hij voor ons tot zonde gemaakt, opdat wij zouden worden gerechtigheid Gods in Hem."
+      "text": "Hem, die geen zonde gekend heeft, heeft Hij voor ons tot zonde gemaakt, opdat wij zouden worden gerechtigheid Gods in Hem.",
+      "html": "Hem, die geen zonde gekend heeft, heeft Hij voor ons tot zonde gemaakt, opdat wij zouden worden <strong>gerechtigheid</strong> Gods in Hem."
     },
     "136": {
       "reference": "Lucas 9:23",
@@ -548,19 +654,23 @@
     },
     "137": {
       "reference": "Johannes 14:27",
-      "text": "Vrede laat Ik u, mijn vrede geef Ik u; niet gelijk de wereld die geeft, geef Ik hem u. Uw hart worde niet ontroerd of versaagd."
+      "text": "Vrede laat Ik u, mijn vrede geef Ik u; niet gelijk de wereld die geeft, geef Ik hem u. Uw hart worde niet ontroerd of versaagd.",
+      "html": "<strong>Vrede</strong> laat Ik u, mijn <strong>vrede</strong> geef Ik u; niet gelijk de wereld die geeft, geef Ik hem u. Uw hart worde niet ontroerd of versaagd."
     },
     "138": {
       "reference": "Romeinen 8:26",
-      "text": "En evenzo komt de Geest onze zwakheid te hulp; want wij weten niet wat wij bidden zullen naar behoren, maar de Geest zelf pleit voor ons met onuitsprekelijke verzuchtingen."
+      "text": "En evenzo komt de Geest onze zwakheid te hulp; want wij weten niet wat wij bidden zullen naar behoren, maar de Geest zelf pleit voor ons met onuitsprekelijke verzuchtingen.",
+      "html": "En evenzo komt de <strong>Geest</strong> onze zwakheid te hulp; want wij weten niet wat wij bidden zullen naar behoren, maar de <strong>Geest</strong> zelf pleit voor ons met onuitsprekelijke verzuchtingen."
     },
     "139": {
       "reference": "Johannes 15:26",
-      "text": "Wanneer de Trooster komt, die Ik u zenden zal van de Vader, de Geest der Waarheid, die van de Vader uitgaat, zal deze van Mij getuigen;"
+      "text": "Wanneer de Trooster komt, die Ik u zenden zal van de Vader, de Geest der Waarheid, die van de Vader uitgaat, zal deze van Mij getuigen;",
+      "html": "Wanneer de Trooster komt, die Ik u zenden zal van de <strong>Vader</strong>, de <strong>Geest</strong> der Waarheid, die van de Vader uitgaat, zal deze van Mij getuigen;"
     },
     "140": {
       "reference": "Johannes 8:58",
-      "text": "Jezus zeide tot hen: Voorwaar, voorwaar, Ik zeg u: Eer Abraham was, ben Ik."
+      "text": "Jezus zeide tot hen: Voorwaar, voorwaar, Ik zeg u: Eer Abraham was, ben Ik.",
+      "html": "<strong>Jezus</strong> zeide tot hen: Voorwaar, voorwaar, Ik zeg u: Eer Abraham was, ben Ik."
     },
     "141": {
       "reference": "Hebreeen 13:5",
@@ -568,11 +678,13 @@
     },
     "142": {
       "reference": "Kolossenzen 1:15",
-      "text": "Hij is het beeld van de onzichtbare God, de eerstgeborene der ganse schepping,"
+      "text": "Hij is het beeld van de onzichtbare God, de eerstgeborene der ganse schepping,",
+      "html": "Hij is het beeld van de onzichtbare <em>God</em>, de eerstgeborene der ganse schepping,"
     },
     "143": {
       "reference": "Efeziers 2:10",
-      "text": "Want zijn maaksel zijn wij, in Christus Jezus geschapen om goede werken te doen, die God tevoren bereid heeft, opdat wij daarin zouden wandelen."
+      "text": "Want zijn maaksel zijn wij, in Christus Jezus geschapen om goede werken te doen, die God tevoren bereid heeft, opdat wij daarin zouden wandelen.",
+      "html": "Want zijn maaksel zijn wij, in <strong>Christus</strong> <strong>Jezus</strong> geschapen om goede werken te doen, die God tevoren bereid heeft, opdat wij daarin zouden wandelen."
     },
     "144": {
       "reference": "Efeziers 2:1",
@@ -580,27 +692,33 @@
     },
     "145": {
       "reference": "Johannes 1:1",
-      "text": "In den beginne was het Woord en het Woord was bij God en het Woord was God."
+      "text": "In den beginne was het Woord en het Woord was bij God en het Woord was God.",
+      "html": "In den beginne was het Woord en het Woord was bij <strong>God</strong> en het Woord was <strong>God</strong>."
     },
     "146": {
       "reference": "Spreuken 3:5",
-      "text": "Vertrouw op de Here met uw ganse harten steun op uw eigen inzicht niet."
+      "text": "Vertrouw op de Here met uw ganse harten steun op uw eigen inzicht niet.",
+      "html": "Vertrouw op de <em>Here</em> met uw ganse harten steun op uw eigen inzicht niet."
     },
     "147": {
       "reference": "Johannes 6:37",
-      "text": "Alles wat Mij de Vader geeft, zal tot Mij komen, en wie tot Mij komt, zal Ik geenszins uitwerpen."
+      "text": "Alles wat Mij de Vader geeft, zal tot Mij komen, en wie tot Mij komt, zal Ik geenszins uitwerpen.",
+      "html": "Alles wat Mij de <strong>Vader</strong> geeft, zal tot Mij komen, en wie tot Mij komt, zal Ik geenszins uitwerpen."
     },
     "148": {
       "reference": "Exodus 3:14",
-      "text": "Toen zeide God tot Mozes: Ik ben, die Ik ben. En Hij zeide: Aldus zult gij tot de Israëlieten zeggen: Ik ben heeft mij tot u gezonden."
+      "text": "Toen zeide God tot Mozes: Ik ben, die Ik ben. En Hij zeide: Aldus zult gij tot de Israëlieten zeggen: Ik ben heeft mij tot u gezonden.",
+      "html": "Toen zeide <strong>God</strong> tot Mozes: Ik ben, die Ik ben. En Hij zeide: Aldus zult gij tot de Israëlieten zeggen: Ik ben heeft mij tot u gezonden."
     },
     "149": {
       "reference": "2-Korinthiers 1:2",
-      "text": "genade zij u en vrede van God, onze Vader, en van de Here Jezus Christus."
+      "text": "genade zij u en vrede van God, onze Vader, en van de Here Jezus Christus.",
+      "html": "<strong>genade</strong> zij u en <strong>vrede</strong> van God, onze Vader, en van de Here Jezus Christus."
     },
     "150": {
       "reference": "Joel 2:28",
-      "text": "Daarna zal het geschieden, dat Ik mijn Geest zal uitstorten op al wat leeft, en uw zonen en uw dochters zullen profeteren; uw ouden zullen dromen dromen; uw jongelingen zullen gezichten zien."
+      "text": "Daarna zal het geschieden, dat Ik mijn Geest zal uitstorten op al wat leeft, en uw zonen en uw dochters zullen profeteren; uw ouden zullen dromen dromen; uw jongelingen zullen gezichten zien.",
+      "html": "Daarna zal het geschieden, dat Ik mijn <strong>Geest</strong> zal uitstorten op al wat leeft, en uw zonen en uw dochters zullen profeteren; uw ouden zullen dromen dromen; uw jongelingen zullen gezichten zien."
     },
     "151": {
       "reference": "Johannes 5:28",
@@ -608,7 +726,8 @@
     },
     "152": {
       "reference": "Filippenzen 4:13",
-      "text": "Ik vermag alle dingen in Hem, die mij kracht geeft."
+      "text": "Ik vermag alle dingen in Hem, die mij kracht geeft.",
+      "html": "Ik vermag alle dingen in Hem, die mij <strong>kracht</strong> geeft."
     },
     "153": {
       "reference": "Matteus 7:1",
@@ -616,15 +735,18 @@
     },
     "154": {
       "reference": "Johannes 14:16",
-      "text": "En Ik zal de Vader bidden en Hij zal u een andere Trooster geven om tot in eeuwigheid bij u te zijn,"
+      "text": "En Ik zal de Vader bidden en Hij zal u een andere Trooster geven om tot in eeuwigheid bij u te zijn,",
+      "html": "En Ik zal de <strong>Vader</strong> bidden en Hij zal u een andere Trooster geven om tot in eeuwigheid bij u te zijn,"
     },
     "155": {
       "reference": "Efeziers 1:3",
-      "text": "Gezegend zij de God en Vader van onze Here Jezus Christus, die ons met allerlei geestelijke zegen in de hemelse gewesten gezegend heeft in Christus."
+      "text": "Gezegend zij de God en Vader van onze Here Jezus Christus, die ons met allerlei geestelijke zegen in de hemelse gewesten gezegend heeft in Christus.",
+      "html": "Gezegend zij de <em>God</em> en <em>Vader</em> van onze Here Jezus Christus, die ons met allerlei geestelijke zegen in de hemelse gewesten gezegend heeft in Christus."
     },
     "156": {
       "reference": "Galaten 3:28",
-      "text": "Hierbij is geen sprake van Jood of Griek, van slaaf of vrije, van mannelijk en vrouwelijk: gij allen zijt immers één in Christus Jezus."
+      "text": "Hierbij is geen sprake van Jood of Griek, van slaaf of vrije, van mannelijk en vrouwelijk: gij allen zijt immers één in Christus Jezus.",
+      "html": "Hierbij is geen sprake van Jood of Griek, van slaaf of vrije, van mannelijk en vrouwelijk: gij allen zijt immers één in <strong>Christus</strong> <strong>Jezus</strong>."
     },
     "157": {
       "reference": "Jakobus 1:22",
@@ -632,11 +754,13 @@
     },
     "158": {
       "reference": "Johannes 6:44",
-      "text": "Niemand kan tot Mij komen, tenzij de Vader, die Mij gezonden heeft, hem trekke, en Ik zal hem opwekken ten jongsten dage."
+      "text": "Niemand kan tot Mij komen, tenzij de Vader, die Mij gezonden heeft, hem trekke, en Ik zal hem opwekken ten jongsten dage.",
+      "html": "Niemand kan tot Mij komen, tenzij de <strong>Vader</strong>, die Mij gezonden heeft, hem trekke, en Ik zal hem opwekken ten jongsten dage."
     },
     "159": {
       "reference": "Johannes 3:2",
-      "text": "deze kwam des nachts tot Hem en zeide tot Hem: Rabbi, wij weten, dat Gij van God gekomen zijt als leraar; want niemand kan die tekenen doen, welke Gij doet, tenzij God met Hem is."
+      "text": "deze kwam des nachts tot Hem en zeide tot Hem: Rabbi, wij weten, dat Gij van God gekomen zijt als leraar; want niemand kan die tekenen doen, welke Gij doet, tenzij God met Hem is.",
+      "html": "deze kwam des nachts tot Hem en zeide tot Hem: Rabbi, wij weten, dat Gij van <strong>God</strong> gekomen zijt als leraar; want niemand kan die tekenen doen, welke Gij doet, tenzij <strong>God</strong> met Hem is."
     },
     "160": {
       "reference": "Handelingen 3:19",
@@ -644,67 +768,83 @@
     },
     "161": {
       "reference": "Jeremia 29:11",
-      "text": "Want Ik weet, welke gedachten Ik over u koester, luidt het woord des Heren, gedachten van vrede en niet van onheil, om u een hoopvolle toekomst te geven."
+      "text": "Want Ik weet, welke gedachten Ik over u koester, luidt het woord des Heren, gedachten van vrede en niet van onheil, om u een hoopvolle toekomst te geven.",
+      "html": "Want Ik weet, welke gedachten Ik over u koester, luidt het woord des Heren, gedachten van <em>vrede</em> en niet van onheil, om u een hoopvolle toekomst te geven."
     },
     "162": {
       "reference": "Johannes 3:8",
-      "text": "De wind blaast, waarheen hij wil, en gij hoort zijn geluid, maar gij weet niet, vanwaar hij komt of waar hij heengaat; zó is een ieder, die uit de Geest geboren is."
+      "text": "De wind blaast, waarheen hij wil, en gij hoort zijn geluid, maar gij weet niet, vanwaar hij komt of waar hij heengaat; zó is een ieder, die uit de Geest geboren is.",
+      "html": "De wind blaast, waarheen hij wil, en gij hoort zijn geluid, maar gij weet niet, vanwaar hij komt of waar hij heengaat; zó is een ieder, die uit de <em>Geest</em> geboren is."
     },
     "163": {
       "reference": "1-Johannes 2:1",
-      "text": "Mijn kinderkens, dit schrijf ik u, opdat gij niet tot zonde komt. En als iemand gezondigd heeft, wij hebben een voorspraak bij de Vader, Jezus Christus, de rechtvaardige;"
+      "text": "Mijn kinderkens, dit schrijf ik u, opdat gij niet tot zonde komt. En als iemand gezondigd heeft, wij hebben een voorspraak bij de Vader, Jezus Christus, de rechtvaardige;",
+      "html": "Mijn kinderkens, dit schrijf ik u, opdat gij niet tot zonde komt. En als iemand gezondigd heeft, wij hebben een voorspraak bij de <strong>Vader</strong>, <strong>Jezus</strong> Christus, de rechtvaardige;"
     },
     "164": {
       "reference": "Johannes 11:25",
-      "text": "Jezus zeide tot haar: Ik ben de opstanding en het leven; wie in Mij gelooft, zal leven, ook al is hij gestorven,"
+      "text": "Jezus zeide tot haar: Ik ben de opstanding en het leven; wie in Mij gelooft, zal leven, ook al is hij gestorven,",
+      "html": "<strong>Jezus</strong> zeide tot haar: Ik ben de opstanding en het <strong>leven</strong>; wie in Mij gelooft, zal leven, ook al is hij gestorven,"
     },
     "165": {
       "reference": "Handelingen 17:30",
-      "text": "God dan verkondigt, met voorbijzien van de tijden der onwetendheid, heden aan de mensen, dat zij allen overal tot bekering moeten komen;"
+      "text": "God dan verkondigt, met voorbijzien van de tijden der onwetendheid, heden aan de mensen, dat zij allen overal tot bekering moeten komen;",
+      "html": "<em>God</em> dan verkondigt, met voorbijzien van de tijden der onwetendheid, heden aan de mensen, dat zij allen overal tot bekering moeten komen;"
     },
     "166": {
       "reference": "Johannes 3:17",
-      "text": "Want God heeft zijn Zoon niet in de wereld gezonden, opdat Hij de wereld veroordele, maar opdat de wereld door Hem behouden worde."
+      "text": "Want God heeft zijn Zoon niet in de wereld gezonden, opdat Hij de wereld veroordele, maar opdat de wereld door Hem behouden worde.",
+      "html": "Want <strong>God</strong> heeft zijn Zoon niet in de wereld gezonden, opdat Hij de wereld veroordele, maar opdat de wereld door Hem behouden worde."
     },
     "167": {
       "reference": "Genesis 1:27",
-      "text": "En God schiep de mens naar zijn beeld; naar Gods beeld schiep Hij hem; man en vrouw schiep Hij hen."
+      "text": "En God schiep de mens naar zijn beeld; naar Gods beeld schiep Hij hem; man en vrouw schiep Hij hen.",
+      "html": "En <strong>God</strong> schiep de mens naar zijn beeld; naar Gods beeld schiep Hij hem; man en vrouw schiep Hij hen."
     },
     "168": {
       "reference": "Jakobus 4:7",
-      "text": "Onderwerpt u dus aan God, maar biedt weerstand aan de duivel, en hij zal van u vlieden."
+      "text": "Onderwerpt u dus aan God, maar biedt weerstand aan de duivel, en hij zal van u vlieden.",
+      "html": "Onderwerpt u dus aan <strong>God</strong>, maar biedt weerstand aan de duivel, en hij zal van u vlieden."
     },
     "169": {
       "reference": "Matteus 25:31",
-      "text": "Wanneer dan de Zoon des mensen komt in zijn heerlijkheid en al de engelen met Hem, dan zal Hij plaats nemen op de troon zijner heerlijkheid."
+      "text": "Wanneer dan de Zoon des mensen komt in zijn heerlijkheid en al de engelen met Hem, dan zal Hij plaats nemen op de troon zijner heerlijkheid.",
+      "html": "Wanneer dan de Zoon des mensen komt in zijn <strong>heerlijkheid</strong> en al de engelen met Hem, dan zal Hij plaats nemen op de troon zijner <strong>heerlijkheid</strong>."
     },
     "170": {
       "reference": "Romeinen 10:17",
-      "text": "Zo is dan het geloof uit het horen, en het horen door het woord van Christus."
+      "text": "Zo is dan het geloof uit het horen, en het horen door het woord van Christus.",
+      "html": "Zo is dan het <strong>geloof</strong> uit het horen, en het horen door het woord van <strong>Christus</strong>."
     },
     "171": {
       "reference": "Handelingen 10:34",
-      "text": "En Petrus opende zijn mond en zeide: Inderdaad bemerk ik, dat er bij God geen aanneming des persoons is,"
+      "text": "En Petrus opende zijn mond en zeide: Inderdaad bemerk ik, dat er bij God geen aanneming des persoons is,",
+      "html": "En Petrus opende zijn mond en zeide: Inderdaad bemerk ik, dat er bij <strong>God</strong> geen aanneming des persoons is,"
     },
     "172": {
       "reference": "Handelingen 4:31",
-      "text": "En terwijl zij baden, werd de plaats, waar zij vergaderd waren, bewogen; en zij werden allen vervuld met de heilige Geest en spraken het woord Gods met vrijmoedigheid."
+      "text": "En terwijl zij baden, werd de plaats, waar zij vergaderd waren, bewogen; en zij werden allen vervuld met de heilige Geest en spraken het woord Gods met vrijmoedigheid.",
+      "html": "En terwijl zij baden, werd de plaats, waar zij vergaderd waren, bewogen; en zij werden allen vervuld met de heilige <strong>Geest</strong> en spraken het woord Gods met vrijmoedigheid."
     },
     "173": {
       "reference": "Romeinen 10:9",
-      "text": "Want indien gij met uw mond belijdt, dat Jezus Heer is, en met uw hart gelooft, dat God Hem uit de doden heeft opgewekt, zult gij behouden worden;"
+      "text": "Want indien gij met uw mond belijdt, dat Jezus Heer is, en met uw hart gelooft, dat God Hem uit de doden heeft opgewekt, zult gij behouden worden;",
+      "html": "Want indien gij met uw mond belijdt, dat <strong>Jezus</strong> <strong>Heer</strong> is, en met uw hart gelooft, dat God Hem uit de doden heeft opgewekt, zult gij behouden worden;"
     },
     "174": {
       "reference": "Jakobus 1:27",
-      "text": "Zuivere en onbevlekte godsdienst voor God, de Vader, is: omzien naar wezen en weduwen in hun druk en zichzelf onbesmet van de wereld bewaren."
+      "text": "Zuivere en onbevlekte godsdienst voor God, de Vader, is: omzien naar wezen en weduwen in hun druk en zichzelf onbesmet van de wereld bewaren.",
+      "html": "Zuivere en onbevlekte godsdienst voor <strong>God</strong>, de <strong>Vader</strong>, is: omzien naar wezen en weduwen in hun druk en zichzelf onbesmet van de wereld bewaren."
     },
     "175": {
       "reference": "Johannes 5:39",
-      "text": "Gij onderzoekt de Schriften, want gij meent daarin eeuwig leven te hebben, en deze zijn het, welke van Mij getuigen,"
+      "text": "Gij onderzoekt de Schriften, want gij meent daarin eeuwig leven te hebben, en deze zijn het, welke van Mij getuigen,",
+      "html": "Gij onderzoekt de Schriften, want gij meent daarin <strong>eeuwig</strong> <strong>leven</strong> te hebben, en deze zijn het, welke van Mij getuigen,"
     },
     "176": {
       "reference": "Efeziers 1:13",
-      "text": "In Hem zijt ook gij, nadat gij het woord der waarheid, het evangelie uwer behoudenis, hebt gehoord; in Hem zijt gij, toen gij gelovig werdt, ook verzegeld met de heilige Geest der belofte,"
+      "text": "In Hem zijt ook gij, nadat gij het woord der waarheid, het evangelie uwer behoudenis, hebt gehoord; in Hem zijt gij, toen gij gelovig werdt, ook verzegeld met de heilige Geest der belofte,",
+      "html": "In Hem zijt ook gij, nadat gij het woord der <strong>waarheid</strong>, het evangelie uwer behoudenis, hebt gehoord; in Hem zijt gij, toen gij gelovig werdt, ook verzegeld met de heilige <strong>Geest</strong> der belofte,"
     },
     "177": {
       "reference": "Openbaring 21:1",
@@ -712,7 +852,8 @@
     },
     "178": {
       "reference": "Genesis 1:28",
-      "text": "En God zegende hen en God zeide tot hen: Weest vruchtbaar en wordt talrijk; vervult de aarde en onderwerpt haar, heerst over de vissen der zee en over het gevogelte des hemels en over al het gedierte, dat op de aarde kruipt."
+      "text": "En God zegende hen en God zeide tot hen: Weest vruchtbaar en wordt talrijk; vervult de aarde en onderwerpt haar, heerst over de vissen der zee en over het gevogelte des hemels en over al het gedierte, dat op de aarde kruipt.",
+      "html": "En <strong>God</strong> zegende hen en <strong>God</strong> zeide tot hen: Weest vruchtbaar en wordt talrijk; vervult de aarde en onderwerpt haar, heerst over de vissen der zee en over het gevogelte des hemels en over al het gedierte, dat op de aarde kruipt."
     },
     "179": {
       "reference": "Exodus 20:8",
@@ -720,39 +861,48 @@
     },
     "180": {
       "reference": "Efeziers 5:25",
-      "text": "Mannen, hebt uw vrouw lief, evenals Christus zijn gemeente heeft liefgehad en Zich voor haar overgegeven heeft,"
+      "text": "Mannen, hebt uw vrouw lief, evenals Christus zijn gemeente heeft liefgehad en Zich voor haar overgegeven heeft,",
+      "html": "Mannen, hebt uw vrouw lief, evenals <strong>Christus</strong> zijn gemeente heeft liefgehad en Zich voor haar overgegeven heeft,"
     },
     "181": {
       "reference": "1-Petrus 1:3",
-      "text": "Geloofd zij de God en Vader van onze Here Jezus Christus, die ons naar zijn grote barmhartigheid door de opstanding van Jezus Christus uit de doden heeft doen wedergeboren worden tot een levende hoop,"
+      "text": "Geloofd zij de God en Vader van onze Here Jezus Christus, die ons naar zijn grote barmhartigheid door de opstanding van Jezus Christus uit de doden heeft doen wedergeboren worden tot een levende hoop,",
+      "html": "Geloofd zij de <strong>God</strong> en <strong>Vader</strong> van onze Here Jezus Christus, die ons naar zijn grote barmhartigheid door de opstanding van Jezus Christus uit de doden heeft doen wedergeboren worden tot een levende hoop,"
     },
     "182": {
       "reference": "1-Korinthiers 13:4",
-      "text": "De liefde is lankmoedig,de liefde is goedertieren,zij is niet afgunstig,de liefde praalt niet,zij is niet opgeblazen,"
+      "text": "De liefde is lankmoedig,de liefde is goedertieren,zij is niet afgunstig,de liefde praalt niet,zij is niet opgeblazen,",
+      "html": "De <em>liefde</em> is lankmoedig,de <em>liefde</em> is goedertieren,zij is niet afgunstig,de liefde praalt niet,zij is niet opgeblazen,"
     },
     "183": {
       "reference": "Johannes 6:35",
-      "text": "Jezus zeide tot hen: Ik ben het brood des levens; wie tot Mij komt, zal nimmermeer hongeren en wie in Mij gelooft, zal nimmermeer dorsten."
+      "text": "Jezus zeide tot hen: Ik ben het brood des levens; wie tot Mij komt, zal nimmermeer hongeren en wie in Mij gelooft, zal nimmermeer dorsten.",
+      "html": "<strong>Jezus</strong> zeide tot hen: Ik ben het brood des levens; wie tot Mij komt, zal nimmermeer hongeren en wie in Mij gelooft, zal nimmermeer dorsten."
     },
     "184": {
       "reference": "Judas 1:2",
-      "text": "barmhartigheid, vrede en liefde worde u vermenigvuldigd."
+      "text": "barmhartigheid, vrede en liefde worde u vermenigvuldigd.",
+      "html": "<strong>barmhartigheid</strong>, <strong>vrede</strong> en liefde worde u vermenigvuldigd."
     },
     "185": {
       "reference": "Johannes 21:25",
-      "text": "Er zijn echter nog vele andere dingen, die Jezus gedaan heeft; indien deze één voor één beschreven werden, dan zou, naar ik meen, de wereld zelf de boeken, die geschreven werden, niet kunnen bevatten."
+      "text": "Er zijn echter nog vele andere dingen, die Jezus gedaan heeft; indien deze één voor één beschreven werden, dan zou, naar ik meen, de wereld zelf de boeken, die geschreven werden, niet kunnen bevatten.",
+      "html": "Er zijn echter nog vele andere dingen, die <strong>Jezus</strong> gedaan heeft; indien deze één voor één beschreven werden, dan zou, naar ik meen, de wereld zelf de boeken, die geschreven werden, niet kunnen bevatten."
     },
     "186": {
       "reference": "Matteus 6:25",
-      "text": "Daarom zeg Ik u: Weest niet bezorgd over uw leven, wat gij zult eten [of drinken], of over uw lichaam, waarmede gij het zult kleden. Is het leven niet meer dan het voedsel en het lichaam meer dan de kleding?"
+      "text": "Daarom zeg Ik u: Weest niet bezorgd over uw leven, wat gij zult eten [of drinken], of over uw lichaam, waarmede gij het zult kleden. Is het leven niet meer dan het voedsel en het lichaam meer dan de kleding?",
+      "html": "Daarom zeg Ik u: Weest niet bezorgd over uw <strong>leven</strong>, wat gij zult eten [of drinken], of over uw lichaam, waarmede gij het zult kleden. Is het <strong>leven</strong> niet meer dan het voedsel en het lichaam meer dan de kleding?"
     },
     "187": {
       "reference": "Romeinen 1:6",
-      "text": "tot welke ook gij behoort, geroepenen van Jezus Christus –"
+      "text": "tot welke ook gij behoort, geroepenen van Jezus Christus –",
+      "html": "tot welke ook gij behoort, geroepenen van <strong>Jezus</strong> <strong>Christus</strong> –"
     },
     "188": {
       "reference": "Jesaja 53:4",
-      "text": "Nochtans, onze ziekten heeft hij op zich genomen, en onze smarten gedragen; wij echter hielden hem voor een geplaagde, een door God geslagene en verdrukte."
+      "text": "Nochtans, onze ziekten heeft hij op zich genomen, en onze smarten gedragen; wij echter hielden hem voor een geplaagde, een door God geslagene en verdrukte.",
+      "html": "Nochtans, onze ziekten heeft hij op zich genomen, en onze smarten gedragen; wij echter hielden hem voor een geplaagde, een door <strong>God</strong> geslagene en verdrukte."
     },
     "189": {
       "reference": "Efeziers 1:22",
@@ -764,15 +914,18 @@
     },
     "191": {
       "reference": "Hebreeen 12:2",
-      "text": "Laat ons oog daarbij (alleen) gericht zijn op Jezus, de leidsman en voleinder des geloofs, die, om de vreugde, welke vóór Hem lag, het kruis op Zich genomen heeft, de schande niet achtende, en gezeten is ter rechterzijde van de troon Gods."
+      "text": "Laat ons oog daarbij (alleen) gericht zijn op Jezus, de leidsman en voleinder des geloofs, die, om de vreugde, welke vóór Hem lag, het kruis op Zich genomen heeft, de schande niet achtende, en gezeten is ter rechterzijde van de troon Gods.",
+      "html": "Laat ons oog daarbij (alleen) gericht zijn op <strong>Jezus</strong>, de leidsman en voleinder des geloofs, die, om de vreugde, welke vóór Hem lag, het kruis op Zich genomen heeft, de schande niet achtende, en gezeten is ter rechterzijde van de troon Gods."
     },
     "192": {
       "reference": "Handelingen 2:22",
-      "text": "Mannen van Israël, hoort deze woorden: Jezus, de Nazoreeër, een man u van Godswege aangewezen door krachten, wonderen en tekenen, die God door Hem in uw midden verricht heeft, zoals gij zelf weet,"
+      "text": "Mannen van Israël, hoort deze woorden: Jezus, de Nazoreeër, een man u van Godswege aangewezen door krachten, wonderen en tekenen, die God door Hem in uw midden verricht heeft, zoals gij zelf weet,",
+      "html": "Mannen van Israël, hoort deze woorden: <strong>Jezus</strong>, de Nazoreeër, een man u van Godswege aangewezen door krachten, wonderen en tekenen, die <strong>God</strong> door Hem in uw midden verricht heeft, zoals gij zelf weet,"
     },
     "193": {
       "reference": "Romeinen 8:18",
-      "text": "Want ik ben er zeker van, dat het lijden van de tegenwoordige tijd niet opweegt tegen de heerlijkheid, die over ons geopenbaard zal worden."
+      "text": "Want ik ben er zeker van, dat het lijden van de tegenwoordige tijd niet opweegt tegen de heerlijkheid, die over ons geopenbaard zal worden.",
+      "html": "Want ik ben er zeker van, dat het lijden van de tegenwoordige tijd niet opweegt tegen de <em>heerlijkheid</em>, die over ons geopenbaard zal worden."
     },
     "194": {
       "reference": "Handelingen 17:26",
@@ -780,15 +933,18 @@
     },
     "195": {
       "reference": "Johannes 20:21",
-      "text": "[Jezus] dan zeide nogmaals tot hen: Vrede zij u! Gelijk de Vader Mij gezonden heeft, zend Ik ook u."
+      "text": "[Jezus] dan zeide nogmaals tot hen: Vrede zij u! Gelijk de Vader Mij gezonden heeft, zend Ik ook u.",
+      "html": "[<strong>Jezus</strong>] dan zeide nogmaals tot hen: <strong>Vrede</strong> zij u! Gelijk de Vader Mij gezonden heeft, zend Ik ook u."
     },
     "196": {
       "reference": "Matteus 5:3",
-      "text": "Zalig de armen van geest,want hunner is het Koninkrijk der hemelen."
+      "text": "Zalig de armen van geest,want hunner is het Koninkrijk der hemelen.",
+      "html": "Zalig de armen van <strong>geest</strong>,want hunner is het <strong>Koninkrijk</strong> der hemelen."
     },
     "197": {
       "reference": "Kolossenzen 1:13",
-      "text": "Hij heeft ons verlost uit de macht der duisternis en overgebracht in het Koninkrijk van de Zoon zijner liefde,"
+      "text": "Hij heeft ons verlost uit de macht der duisternis en overgebracht in het Koninkrijk van de Zoon zijner liefde,",
+      "html": "Hij heeft ons verlost uit de macht der duisternis en overgebracht in het <strong>Koninkrijk</strong> van de Zoon zijner <strong>liefde</strong>,"
     },
     "198": {
       "reference": "Lucas 7:36",
@@ -796,19 +952,23 @@
     },
     "199": {
       "reference": "Jesaja 6:1",
-      "text": "In het sterfjaar van koning Uzzia zag ik de Here zitten op een hoge en verheven troon en zijn zomen vulden de tempel."
+      "text": "In het sterfjaar van koning Uzzia zag ik de Here zitten op een hoge en verheven troon en zijn zomen vulden de tempel.",
+      "html": "In het sterfjaar van koning Uzzia zag ik de <strong>Here</strong> zitten op een hoge en verheven troon en zijn zomen vulden de tempel."
     },
     "200": {
       "reference": "Marcus 1:15",
-      "text": "[en Hij zeide]: De tijd is vervuld en het Koninkrijk Gods is nabijgekomen. Bekeert u en gelooft het evangelie."
+      "text": "[en Hij zeide]: De tijd is vervuld en het Koninkrijk Gods is nabijgekomen. Bekeert u en gelooft het evangelie.",
+      "html": "[en Hij zeide]: De tijd is vervuld en het <strong>Koninkrijk</strong> Gods is nabijgekomen. Bekeert u en gelooft het evangelie."
     },
     "201": {
       "reference": "Efeziers 5:21",
-      "text": "en weest elkander onderdanig in de vreze van Christus."
+      "text": "en weest elkander onderdanig in de vreze van Christus.",
+      "html": "en weest elkander onderdanig in de vreze van <strong>Christus</strong>."
     },
     "202": {
       "reference": "1-Korinthiers 6:19",
-      "text": "Of weet gij niet, dat uw lichaam een tempel is van de Heilige Geest, die in u woont, die gij van God ontvangen hebt, en dat gij niet van uzelf zijt?"
+      "text": "Of weet gij niet, dat uw lichaam een tempel is van de Heilige Geest, die in u woont, die gij van God ontvangen hebt, en dat gij niet van uzelf zijt?",
+      "html": "Of weet gij niet, dat uw lichaam een tempel is van de Heilige <strong>Geest</strong>, die in u woont, die gij van <strong>God</strong> ontvangen hebt, en dat gij niet van uzelf zijt?"
     },
     "203": {
       "reference": "Lucas 19:10",
@@ -820,7 +980,8 @@
     },
     "205": {
       "reference": "Hebreeen 4:14",
-      "text": "Daar wij nu een grote hogepriester hebben, die de hemelen is doorgegaan, Jezus, de Zoon van God, laten wij aan die belijdenis vasthouden."
+      "text": "Daar wij nu een grote hogepriester hebben, die de hemelen is doorgegaan, Jezus, de Zoon van God, laten wij aan die belijdenis vasthouden.",
+      "html": "Daar wij nu een grote hogepriester hebben, die de hemelen is doorgegaan, <strong>Jezus</strong>, de Zoon van <strong>God</strong>, laten wij aan die belijdenis vasthouden."
     },
     "206": {
       "reference": "1-Johannes 3:2",
@@ -832,23 +993,28 @@
     },
     "208": {
       "reference": "Johannes 14:12",
-      "text": "Voorwaar, voorwaar, Ik zeg u, wie in Mij gelooft, de werken, die Ik doe, zal hij ook doen, en grotere nog dan deze, want Ik ga tot de Vader;"
+      "text": "Voorwaar, voorwaar, Ik zeg u, wie in Mij gelooft, de werken, die Ik doe, zal hij ook doen, en grotere nog dan deze, want Ik ga tot de Vader;",
+      "html": "Voorwaar, voorwaar, Ik zeg u, wie in Mij gelooft, de werken, die Ik doe, zal hij ook doen, en grotere nog dan deze, want Ik ga tot de <strong>Vader</strong>;"
     },
     "209": {
       "reference": "Johannes 15:16",
-      "text": "Niet gij hebt Mij, maar Ik heb u uitgekozen en u aangewezen, opdat gij zoudt heengaan en vrucht dragen en uw vrucht zou blijven, opdat de Vader u alles geve, wat gij Hem bidt in mijn naam."
+      "text": "Niet gij hebt Mij, maar Ik heb u uitgekozen en u aangewezen, opdat gij zoudt heengaan en vrucht dragen en uw vrucht zou blijven, opdat de Vader u alles geve, wat gij Hem bidt in mijn naam.",
+      "html": "Niet gij hebt Mij, maar Ik heb u uitgekozen en u aangewezen, opdat gij zoudt heengaan en vrucht dragen en uw vrucht zou blijven, opdat de <strong>Vader</strong> u alles geve, wat gij Hem bidt in mijn naam."
     },
     "210": {
       "reference": "Lucas 23:34",
-      "text": "En Jezus zeide: Vader, vergeef het hun, want zij weten niet wat zij doen. En zij wierpen het lot om zijn klederen te verdelen."
+      "text": "En Jezus zeide: Vader, vergeef het hun, want zij weten niet wat zij doen. En zij wierpen het lot om zijn klederen te verdelen.",
+      "html": "En <strong>Jezus</strong> zeide: <strong>Vader</strong>, vergeef het hun, want zij weten niet wat zij doen. En zij wierpen het lot om zijn klederen te verdelen."
     },
     "211": {
       "reference": "Matteus 6:24",
-      "text": "Niemand kan twee heren dienen, want hij zal òf de ene haten en de andere liefhebben, òf zich aan de ene hechten en de andere minachten; gij kunt niet God dienen èn Mammon."
+      "text": "Niemand kan twee heren dienen, want hij zal òf de ene haten en de andere liefhebben, òf zich aan de ene hechten en de andere minachten; gij kunt niet God dienen èn Mammon.",
+      "html": "Niemand kan twee heren dienen, want hij zal òf de ene haten en de andere liefhebben, òf zich aan de ene hechten en de andere minachten; gij kunt niet <strong>God</strong> dienen èn Mammon."
     },
     "212": {
       "reference": "Filippenzen 4:19",
-      "text": "Mijn God zal in al uw behoeften naar zijn rijkdom heerlijk voorzien, in Christus Jezus."
+      "text": "Mijn God zal in al uw behoeften naar zijn rijkdom heerlijk voorzien, in Christus Jezus.",
+      "html": "Mijn <strong>God</strong> zal in al uw behoeften naar zijn rijkdom heerlijk voorzien, in <strong>Christus</strong> Jezus."
     },
     "213": {
       "reference": "Matteus 18:20",
@@ -856,7 +1022,8 @@
     },
     "214": {
       "reference": "Jakobus 4:6",
-      "text": "Maar Hij geeft dan ook des te grotere genade. Daarom heet het: God wederstaat de hoogmoedigen, maar de nederigen geeft Hij genade."
+      "text": "Maar Hij geeft dan ook des te grotere genade. Daarom heet het: God wederstaat de hoogmoedigen, maar de nederigen geeft Hij genade.",
+      "html": "Maar Hij geeft dan ook des te grotere <strong>genade</strong>. Daarom heet het: <strong>God</strong> wederstaat de hoogmoedigen, maar de nederigen geeft Hij genade."
     },
     "215": {
       "reference": "Psalmen 19:1",
@@ -868,15 +1035,18 @@
     },
     "217": {
       "reference": "Matteus 24:14",
-      "text": "En dit evangelie van het Koninkrijk zal in de gehele wereld gepredikt worden tot een getuigenis voor alle volken, en dan zal het einde gekomen zijn."
+      "text": "En dit evangelie van het Koninkrijk zal in de gehele wereld gepredikt worden tot een getuigenis voor alle volken, en dan zal het einde gekomen zijn.",
+      "html": "En dit evangelie van het <strong>Koninkrijk</strong> zal in de gehele wereld gepredikt worden tot een getuigenis voor alle volken, en dan zal het einde gekomen zijn."
     },
     "218": {
       "reference": "Matteus 4:4",
-      "text": "Maar Hij antwoordde en zeide: Er staat geschreven: Niet alleen van brood zal de mens leven, maar van alle woord, dat uit de mond Gods uitgaat."
+      "text": "Maar Hij antwoordde en zeide: Er staat geschreven: Niet alleen van brood zal de mens leven, maar van alle woord, dat uit de mond Gods uitgaat.",
+      "html": "Maar Hij antwoordde en zeide: Er staat geschreven: Niet alleen van brood zal de mens <strong>leven</strong>, maar van alle woord, dat uit de mond Gods uitgaat."
     },
     "219": {
       "reference": "Marcus 12:30",
-      "text": "Het eerste is: Hoor, Israël, de Here, onze God, de Here is één, en gij zult de Here, uw God, liefhebben uit geheel uw hart en uit geheel uw ziel en uit geheel uw verstand en uit geheel uw kracht."
+      "text": "Het eerste is: Hoor, Israël, de Here, onze God, de Here is één, en gij zult de Here, uw God, liefhebben uit geheel uw hart en uit geheel uw ziel en uit geheel uw verstand en uit geheel uw kracht.",
+      "html": "Het eerste is: Hoor, Israël, de <em>Here</em>, onze <em>God</em>, de Here is één, en gij zult de Here, uw God, liefhebben uit geheel uw hart en uit geheel uw ziel en uit geheel uw verstand en uit geheel uw kracht."
     },
     "220": {
       "reference": "Prediker 3:1",
@@ -884,11 +1054,13 @@
     },
     "221": {
       "reference": "Handelingen 2:17",
-      "text": "En het zal zijn in de laatste dagen, zegt God, dat Ik zal uitstorten van mijn Geest op alle vlees;en uw zonen en uw dochters zullen profeteren,en uw jongelingen zullen gezichten zien, en uw ouderen zullen dromen dromen:"
+      "text": "En het zal zijn in de laatste dagen, zegt God, dat Ik zal uitstorten van mijn Geest op alle vlees;en uw zonen en uw dochters zullen profeteren,en uw jongelingen zullen gezichten zien, en uw ouderen zullen dromen dromen:",
+      "html": "En het zal zijn in de laatste dagen, zegt <em>God</em>, dat Ik zal uitstorten van mijn <em>Geest</em> op alle vlees;en uw zonen en uw dochters zullen profeteren,en uw jongelingen zullen gezichten zien, en uw ouderen zullen dromen dromen:"
     },
     "222": {
       "reference": "Filippenzen 4:4",
-      "text": "Verblijdt u in de Here te allen tijde! Wederom zal ik zeggen: Verblijdt u!"
+      "text": "Verblijdt u in de Here te allen tijde! Wederom zal ik zeggen: Verblijdt u!",
+      "html": "Verblijdt u in de <em>Here</em> te allen tijde! Wederom zal ik zeggen: Verblijdt u!"
     },
     "223": {
       "reference": "Lucas 6:38",
@@ -896,19 +1068,23 @@
     },
     "224": {
       "reference": "Romeinen 3:21",
-      "text": "Thans is echter buiten de wet om gerechtigheid Gods openbaar geworden, waarvan de wet en de profeten getuigen,"
+      "text": "Thans is echter buiten de wet om gerechtigheid Gods openbaar geworden, waarvan de wet en de profeten getuigen,",
+      "html": "Thans is echter buiten de wet om <strong>gerechtigheid</strong> Gods openbaar geworden, waarvan de wet en de profeten getuigen,"
     },
     "225": {
       "reference": "Johannes 13:35",
-      "text": "Hieraan zullen allen weten, dat gij discipelen van Mij zijt, indien gij liefde hebt onder elkander."
+      "text": "Hieraan zullen allen weten, dat gij discipelen van Mij zijt, indien gij liefde hebt onder elkander.",
+      "html": "Hieraan zullen allen weten, dat gij discipelen van Mij zijt, indien gij <em>liefde</em> hebt onder elkander."
     },
     "226": {
       "reference": "Romeinen 15:4",
-      "text": "Al wat namelijk tevoren geschreven is, werd tot ons onderricht geschreven, opdat wij in de weg der volharding en van de vertroosting der Schriften de hoop zouden vasthouden."
+      "text": "Al wat namelijk tevoren geschreven is, werd tot ons onderricht geschreven, opdat wij in de weg der volharding en van de vertroosting der Schriften de hoop zouden vasthouden.",
+      "html": "Al wat namelijk tevoren geschreven is, werd tot ons onderricht geschreven, opdat wij in de weg der volharding en van de vertroosting der Schriften de <strong>hoop</strong> zouden vasthouden."
     },
     "227": {
       "reference": "1-Johannes 4:8",
-      "text": "Wie niet liefheeft, kent God niet, want God is liefde."
+      "text": "Wie niet liefheeft, kent God niet, want God is liefde.",
+      "html": "Wie niet liefheeft, kent <strong>God</strong> niet, want <strong>God</strong> is liefde."
     },
     "228": {
       "reference": "1-Johannes 2:2",
@@ -920,11 +1096,13 @@
     },
     "230": {
       "reference": "1-Korinthiers 13:1",
-      "text": "Al ware het, dat ik met de tongen der mensen en der engelen sprak,maar had de liefde niet,ik ware schallend koperof een rinkelende cimbaal."
+      "text": "Al ware het, dat ik met de tongen der mensen en der engelen sprak,maar had de liefde niet,ik ware schallend koperof een rinkelende cimbaal.",
+      "html": "Al ware het, dat ik met de tongen der mensen en der engelen sprak,maar had de <strong>liefde</strong> niet,ik ware schallend koperof een rinkelende cimbaal."
     },
     "231": {
       "reference": "Jakobus 1:13",
-      "text": "Laat niemand, als hij verzocht wordt, zeggen: Ik word van Godswege verzocht. Want God kan door het kwade niet verzocht worden en Hijzelf brengt ook niemand in verzoeking."
+      "text": "Laat niemand, als hij verzocht wordt, zeggen: Ik word van Godswege verzocht. Want God kan door het kwade niet verzocht worden en Hijzelf brengt ook niemand in verzoeking.",
+      "html": "Laat niemand, als hij verzocht wordt, zeggen: Ik word van Godswege verzocht. Want <strong>God</strong> kan door het kwade niet verzocht worden en Hijzelf brengt ook niemand in verzoeking."
     },
     "232": {
       "reference": "Efeziers 2:19",
@@ -932,7 +1110,8 @@
     },
     "233": {
       "reference": "Johannes 10:28",
-      "text": "en Ik geef hun eeuwig leven en zij zullen voorzeker niet verloren gaan in eeuwigheid en niemand zal ze uit mijn hand roven."
+      "text": "en Ik geef hun eeuwig leven en zij zullen voorzeker niet verloren gaan in eeuwigheid en niemand zal ze uit mijn hand roven.",
+      "html": "en Ik geef hun <strong>eeuwig</strong> <strong>leven</strong> en zij zullen voorzeker niet verloren gaan in eeuwigheid en niemand zal ze uit mijn hand roven."
     },
     "234": {
       "reference": "Jakobus 1:19",
@@ -940,7 +1119,8 @@
     },
     "235": {
       "reference": "2-Petrus 1:3",
-      "text": "Zijn goddelijke kracht immers heeft ons met alles, wat tot leven en godsvrucht strekt, begiftigd door de kennis van Hem, die ons geroepen heeft door zijn heerlijkheid en macht;"
+      "text": "Zijn goddelijke kracht immers heeft ons met alles, wat tot leven en godsvrucht strekt, begiftigd door de kennis van Hem, die ons geroepen heeft door zijn heerlijkheid en macht;",
+      "html": "Zijn goddelijke <strong>kracht</strong> immers heeft ons met alles, wat tot <strong>leven</strong> en godsvrucht strekt, begiftigd door de kennis van Hem, die ons geroepen heeft door zijn heerlijkheid en macht;"
     },
     "236": {
       "reference": "Lucas 5:1",
@@ -960,19 +1140,23 @@
     },
     "240": {
       "reference": "2-Timoteus 1:7",
-      "text": "Want God heeft ons niet gegeven een geest van lafhartigheid, maar van kracht, van liefde en van bezonnenheid."
+      "text": "Want God heeft ons niet gegeven een geest van lafhartigheid, maar van kracht, van liefde en van bezonnenheid.",
+      "html": "Want <strong>God</strong> heeft ons niet gegeven een <strong>geest</strong> van lafhartigheid, maar van kracht, van liefde en van bezonnenheid."
     },
     "241": {
       "reference": "Handelingen 4:32",
-      "text": "En de menigte van hen, die tot het geloof gekomen waren, was één van hart en ziel, en ook niet één zeide, dat iets van hetgeen hij bezat zijn persoonlijk eigendom was, doch zij hadden alles gemeenschappelijk."
+      "text": "En de menigte van hen, die tot het geloof gekomen waren, was één van hart en ziel, en ook niet één zeide, dat iets van hetgeen hij bezat zijn persoonlijk eigendom was, doch zij hadden alles gemeenschappelijk.",
+      "html": "En de menigte van hen, die tot het <strong>geloof</strong> gekomen waren, was één van <strong>hart</strong> en ziel, en ook niet één zeide, dat iets van hetgeen hij bezat zijn persoonlijk eigendom was, doch zij hadden alles gemeenschappelijk."
     },
     "242": {
       "reference": "Hebreeen 7:25",
-      "text": "Daarom kan Hij ook volkomen behouden, wie door Hem tot God gaan, daar Hij altijd leeft om voor hen te pleiten."
+      "text": "Daarom kan Hij ook volkomen behouden, wie door Hem tot God gaan, daar Hij altijd leeft om voor hen te pleiten.",
+      "html": "Daarom kan Hij ook volkomen behouden, wie door Hem tot <em>God</em> gaan, daar Hij altijd leeft om voor hen te pleiten."
     },
     "243": {
       "reference": "Romeinen 12:3",
-      "text": "Want krachtens de genade, die mij geschonken is, zeg ik een ieder onder u: koestert geen gedachten, hoger dan u voegen, maar gedachten tot bedachtzaamheid, naar de mate van het geloof, dat God elkeen in het bijzonder heeft toebedeeld."
+      "text": "Want krachtens de genade, die mij geschonken is, zeg ik een ieder onder u: koestert geen gedachten, hoger dan u voegen, maar gedachten tot bedachtzaamheid, naar de mate van het geloof, dat God elkeen in het bijzonder heeft toebedeeld.",
+      "html": "Want krachtens de <strong>genade</strong>, die mij geschonken is, zeg ik een ieder onder u: koestert geen gedachten, hoger dan u voegen, maar gedachten tot bedachtzaamheid, naar de mate van het <strong>geloof</strong>, dat God elkeen in het bijzonder heeft toebedeeld."
     },
     "244": {
       "reference": "Johannes 15:7",
@@ -980,23 +1164,28 @@
     },
     "245": {
       "reference": "Marcus 10:45",
-      "text": "Want ook de Zoon des mensen is niet gekomen om Zich te laten dienen, maar om te dienen en zijn leven te geven als losprijs voor velen."
+      "text": "Want ook de Zoon des mensen is niet gekomen om Zich te laten dienen, maar om te dienen en zijn leven te geven als losprijs voor velen.",
+      "html": "Want ook de Zoon des mensen is niet gekomen om Zich te laten dienen, maar om te dienen en zijn <strong>leven</strong> te geven als losprijs voor velen."
     },
     "246": {
       "reference": "Leviticus 19:18",
-      "text": "Gij zult niet wraakzuchtig en haatdragend zijn tegenover de kinderen van uw volk, maar uw naaste liefhebben als uzelf: Ik ben de Here."
+      "text": "Gij zult niet wraakzuchtig en haatdragend zijn tegenover de kinderen van uw volk, maar uw naaste liefhebben als uzelf: Ik ben de Here.",
+      "html": "Gij zult niet wraakzuchtig en haatdragend zijn tegenover de kinderen van uw volk, maar uw naaste liefhebben als uzelf: Ik ben de <strong>Here</strong>."
     },
     "247": {
       "reference": "1-Johannes 1:5",
-      "text": "En dit is de verkondiging, die wij van Hem gehoord hebben en u verkondigen: God is licht en in Hem is in het geheel geen duisternis."
+      "text": "En dit is de verkondiging, die wij van Hem gehoord hebben en u verkondigen: God is licht en in Hem is in het geheel geen duisternis.",
+      "html": "En dit is de verkondiging, die wij van Hem gehoord hebben en u verkondigen: <strong>God</strong> is <strong>licht</strong> en in Hem is in het geheel geen duisternis."
     },
     "248": {
       "reference": "Handelingen 17:28",
-      "text": "Want in Hem leven wij, bewegen wij ons en zijn wij, gelijk ook enige van uw dichters hebben gezegd:Want wij zijn ook van zijn geslacht."
+      "text": "Want in Hem leven wij, bewegen wij ons en zijn wij, gelijk ook enige van uw dichters hebben gezegd:Want wij zijn ook van zijn geslacht.",
+      "html": "Want in Hem <strong>leven</strong> wij, bewegen wij ons en zijn wij, gelijk ook enige van uw dichters hebben gezegd:Want wij zijn ook van zijn geslacht."
     },
     "249": {
       "reference": "1-Petrus 4:10",
-      "text": "Dient elkander, een ieder naar de genadegave, die hij ontvangen heeft, als goede rentmeesters over de velerlei genade Gods."
+      "text": "Dient elkander, een ieder naar de genadegave, die hij ontvangen heeft, als goede rentmeesters over de velerlei genade Gods.",
+      "html": "Dient elkander, een ieder naar de genadegave, die hij ontvangen heeft, als goede rentmeesters over de velerlei <em>genade</em> Gods."
     },
     "250": {
       "reference": "Filippenzen 2:3",
@@ -1004,7 +1193,8 @@
     },
     "251": {
       "reference": "Efeziers 6:1",
-      "text": "Kinderen, weest uw ouders gehoorzaam [in de Here], want dat is recht."
+      "text": "Kinderen, weest uw ouders gehoorzaam [in de Here], want dat is recht.",
+      "html": "Kinderen, weest uw ouders gehoorzaam [in de <em>Here</em>], want dat is recht."
     },
     "252": {
       "reference": "Jesaja 55:8",
@@ -1020,11 +1210,13 @@
     },
     "255": {
       "reference": "Johannes 6:63",
-      "text": "De Geest is het, die levend maakt, het vlees doet geen nut; de woorden, die Ik tot u gesproken heb, zijn geest en zijn leven."
+      "text": "De Geest is het, die levend maakt, het vlees doet geen nut; de woorden, die Ik tot u gesproken heb, zijn geest en zijn leven.",
+      "html": "De <em>Geest</em> is het, die levend maakt, het vlees doet geen nut; de woorden, die Ik tot u gesproken heb, zijn <em>geest</em> en zijn leven."
     },
     "256": {
       "reference": "Jesaja 51:1",
-      "text": "Hoort naar Mij, gij die de gerechtigheid najaagt, gij die de Here zoekt. Aanschouwt de rots waaruit gij gehouwen zijt, en de holte van de put waaruit gij gegraven zijt;"
+      "text": "Hoort naar Mij, gij die de gerechtigheid najaagt, gij die de Here zoekt. Aanschouwt de rots waaruit gij gehouwen zijt, en de holte van de put waaruit gij gegraven zijt;",
+      "html": "Hoort naar Mij, gij die de <strong>gerechtigheid</strong> najaagt, gij die de <strong>Here</strong> zoekt. Aanschouwt de rots waaruit gij gehouwen zijt, en de holte van de put waaruit gij gegraven zijt;"
     },
     "257": {
       "reference": "Matteus 25:40",
@@ -1032,11 +1224,13 @@
     },
     "258": {
       "reference": "Genesis 1:29",
-      "text": "En God zeide: Zie, Ik geef u al het zaaddragend gewas op de gehele aarde en al het geboomte, waaraan zaaddragende vruchten zijn; het zal u tot spijze dienen."
+      "text": "En God zeide: Zie, Ik geef u al het zaaddragend gewas op de gehele aarde en al het geboomte, waaraan zaaddragende vruchten zijn; het zal u tot spijze dienen.",
+      "html": "En <strong>God</strong> zeide: Zie, Ik geef u al het zaaddragend gewas op de gehele aarde en al het geboomte, waaraan zaaddragende vruchten zijn; het zal u tot spijze dienen."
     },
     "259": {
       "reference": "Johannes 4:14",
-      "text": "maar wie gedronken heeft van het water, dat Ik hem zal geven, zal geen dorst krijgen in eeuwigheid, maar het water, dat Ik hem zal geven, zal in hem worden tot een fontein van water, dat springt ten eeuwigen leven."
+      "text": "maar wie gedronken heeft van het water, dat Ik hem zal geven, zal geen dorst krijgen in eeuwigheid, maar het water, dat Ik hem zal geven, zal in hem worden tot een fontein van water, dat springt ten eeuwigen leven.",
+      "html": "maar wie gedronken heeft van het water, dat Ik hem zal geven, zal geen dorst krijgen in eeuwigheid, maar het water, dat Ik hem zal geven, zal in hem worden tot een fontein van water, dat springt ten eeuwigen <strong>leven</strong>."
     },
     "260": {
       "reference": "Matteus 7:24",
@@ -1044,11 +1238,13 @@
     },
     "261": {
       "reference": "2-Korinthiers 12:9",
-      "text": "En Hij heeft tot mij gezegd: Mijn genade is u genoeg, want de kracht openbaart zich eerst ten volle in zwakheid.Zeer gaarne zal ik dus in zwakheden nog meer roemen, opdat de kracht van Christus over mij kome."
+      "text": "En Hij heeft tot mij gezegd: Mijn genade is u genoeg, want de kracht openbaart zich eerst ten volle in zwakheid.Zeer gaarne zal ik dus in zwakheden nog meer roemen, opdat de kracht van Christus over mij kome.",
+      "html": "En Hij heeft tot mij gezegd: Mijn <strong>genade</strong> is u genoeg, want de <strong>kracht</strong> openbaart zich eerst ten volle in zwakheid.Zeer gaarne zal ik dus in zwakheden nog meer roemen, opdat de kracht van Christus over mij kome."
     },
     "262": {
       "reference": "Romeinen 3:24",
-      "text": "en worden om niet gerechtvaardigd uit zijn genade, door de verlossing in Christus Jezus."
+      "text": "en worden om niet gerechtvaardigd uit zijn genade, door de verlossing in Christus Jezus.",
+      "html": "en worden om niet gerechtvaardigd uit zijn <strong>genade</strong>, door de verlossing in <strong>Christus</strong> Jezus."
     },
     "263": {
       "reference": "Matteus 5:9",
@@ -1056,7 +1252,8 @@
     },
     "264": {
       "reference": "Jozua 1:9",
-      "text": "Heb Ik u niet geboden: wees sterk en moedig? Sidder niet en word niet verschrikt, want de Here, uw God, is met u, overal waar gij gaat."
+      "text": "Heb Ik u niet geboden: wees sterk en moedig? Sidder niet en word niet verschrikt, want de Here, uw God, is met u, overal waar gij gaat.",
+      "html": "Heb Ik u niet geboden: wees sterk en moedig? Sidder niet en word niet verschrikt, want de <strong>Here</strong>, uw <strong>God</strong>, is met u, overal waar gij gaat."
     },
     "265": {
       "reference": "1-Korinthiers 10:31",
@@ -1064,7 +1261,8 @@
     },
     "266": {
       "reference": "Kolossenzen 3:23",
-      "text": "Wat gij ook doet, verricht uw werk van harte, als voor de Here en niet voor mensen;"
+      "text": "Wat gij ook doet, verricht uw werk van harte, als voor de Here en niet voor mensen;",
+      "html": "Wat gij ook doet, verricht uw werk van harte, als voor de <strong>Here</strong> en niet voor mensen;"
     },
     "267": {
       "reference": "Jozua 1:8",
@@ -1076,67 +1274,83 @@
     },
     "269": {
       "reference": "Romeinen 12:9",
-      "text": "De liefde zij ongeveinsd. Weest afkerig van het kwade, gehecht aan het goede."
+      "text": "De liefde zij ongeveinsd. Weest afkerig van het kwade, gehecht aan het goede.",
+      "html": "De <strong>liefde</strong> zij ongeveinsd. Weest afkerig van het kwade, gehecht aan het goede."
     },
     "270": {
       "reference": "Johannes 20:31",
-      "text": "maar deze zijn geschreven, opdat gij gelooft, dat Jezus is de Christus, de Zoon van God, en opdat gij, gelovende, het leven hebt in zijn naam."
+      "text": "maar deze zijn geschreven, opdat gij gelooft, dat Jezus is de Christus, de Zoon van God, en opdat gij, gelovende, het leven hebt in zijn naam.",
+      "html": "maar deze zijn geschreven, opdat gij gelooft, dat <strong>Jezus</strong> is de <strong>Christus</strong>, de Zoon van God, en opdat gij, gelovende, het leven hebt in zijn naam."
     },
     "271": {
       "reference": "Efeziers 6:18",
-      "text": "En bidt daarbij met aanhoudend bidden en smeken bij elke gelegenheid in de Geest, daartoe wakende met alle volharding en smeking voor alle heiligen;"
+      "text": "En bidt daarbij met aanhoudend bidden en smeken bij elke gelegenheid in de Geest, daartoe wakende met alle volharding en smeking voor alle heiligen;",
+      "html": "En bidt daarbij met aanhoudend bidden en smeken bij elke gelegenheid in de <strong>Geest</strong>, daartoe wakende met alle volharding en smeking voor alle heiligen;"
     },
     "272": {
       "reference": "Matteus 3:16",
-      "text": "Terstond nadat Jezus gedoopt was, steeg Hij op uit het water. En zie, de hemelen openden zich, en hij zag de Geest Gods nederdalen als een duif en op Hem komen."
+      "text": "Terstond nadat Jezus gedoopt was, steeg Hij op uit het water. En zie, de hemelen openden zich, en hij zag de Geest Gods nederdalen als een duif en op Hem komen.",
+      "html": "Terstond nadat <strong>Jezus</strong> gedoopt was, steeg Hij op uit het water. En zie, de hemelen openden zich, en hij zag de <strong>Geest</strong> Gods nederdalen als een duif en op Hem komen."
     },
     "273": {
       "reference": "Kolossenzen 1:28",
-      "text": "Hem verkondigen wij, wanneer wij ieder mens terechtwijzen en ieder mens onderrichten in alle wijsheid, om ieder mens in Christus volmaakt te doen zijn."
+      "text": "Hem verkondigen wij, wanneer wij ieder mens terechtwijzen en ieder mens onderrichten in alle wijsheid, om ieder mens in Christus volmaakt te doen zijn.",
+      "html": "Hem verkondigen wij, wanneer wij ieder mens terechtwijzen en ieder mens onderrichten in alle <strong>wijsheid</strong>, om ieder mens in <strong>Christus</strong> volmaakt te doen zijn."
     },
     "274": {
       "reference": "Johannes 14:21",
-      "text": "Wie mijn geboden heeft en ze bewaart, die is het, die Mij liefheeft; en wie Mij liefheeft, zal geliefd worden door mijn Vader en Ik zal hem liefhebben en Mijzelf aan hem openbaren."
+      "text": "Wie mijn geboden heeft en ze bewaart, die is het, die Mij liefheeft; en wie Mij liefheeft, zal geliefd worden door mijn Vader en Ik zal hem liefhebben en Mijzelf aan hem openbaren.",
+      "html": "Wie mijn geboden heeft en ze bewaart, die is het, die Mij liefheeft; en wie Mij liefheeft, zal geliefd worden door mijn <strong>Vader</strong> en Ik zal hem liefhebben en Mijzelf aan hem openbaren."
     },
     "275": {
       "reference": "Lucas 12:32",
-      "text": "Wees niet bevreesd, gij klein kuddeke! Want het heeft uw Vader behaagd u het Koninkrijk te geven."
+      "text": "Wees niet bevreesd, gij klein kuddeke! Want het heeft uw Vader behaagd u het Koninkrijk te geven.",
+      "html": "Wees niet bevreesd, gij klein kuddeke! Want het heeft uw <strong>Vader</strong> behaagd u het <strong>Koninkrijk</strong> te geven."
     },
     "276": {
       "reference": "Jakobus 2:1",
-      "text": "Mijn broeders, houdt uw geloof in onze Here der heerlijkheid, Jezus Christus, vrij van aanzien des persoons."
+      "text": "Mijn broeders, houdt uw geloof in onze Here der heerlijkheid, Jezus Christus, vrij van aanzien des persoons.",
+      "html": "Mijn broeders, houdt uw <strong>geloof</strong> in onze <strong>Here</strong> der heerlijkheid, Jezus Christus, vrij van aanzien des persoons."
     },
     "277": {
       "reference": "1-Johannes 5:11",
-      "text": "En dit is het getuigenis: God heeft ons eeuwig leven gegeven en dit leven is in zijn Zoon."
+      "text": "En dit is het getuigenis: God heeft ons eeuwig leven gegeven en dit leven is in zijn Zoon.",
+      "html": "En dit is het getuigenis: <strong>God</strong> heeft ons <strong>eeuwig</strong> leven gegeven en dit leven is in zijn Zoon."
     },
     "278": {
       "reference": "Openbaring 14:6",
-      "text": "En ik zag een andere engel vliegen in het midden des hemels en hij had een eeuwig evangelie, om dat te verkondigen aan hen, die op de aarde gezeten zijn en aan alle volk en stam en taal en natie;"
+      "text": "En ik zag een andere engel vliegen in het midden des hemels en hij had een eeuwig evangelie, om dat te verkondigen aan hen, die op de aarde gezeten zijn en aan alle volk en stam en taal en natie;",
+      "html": "En ik zag een andere engel vliegen in het midden des hemels en hij had een <strong>eeuwig</strong> evangelie, om dat te verkondigen aan hen, die op de aarde gezeten zijn en aan alle volk en stam en taal en natie;"
     },
     "279": {
       "reference": "1-Petrus 2:21",
-      "text": "Want hiertoe zijt gij geroepen, daar ook Christus voor u geleden heeft en u een voorbeeld heeft nagelaten, opdat gij in zijn voetstappen zoudt treden;"
+      "text": "Want hiertoe zijt gij geroepen, daar ook Christus voor u geleden heeft en u een voorbeeld heeft nagelaten, opdat gij in zijn voetstappen zoudt treden;",
+      "html": "Want hiertoe zijt gij geroepen, daar ook <strong>Christus</strong> voor u geleden heeft en u een voorbeeld heeft nagelaten, opdat gij in zijn voetstappen zoudt treden;"
     },
     "280": {
       "reference": "Romeinen 1:17",
-      "text": "Want gerechtigheid Gods wordt daarin geopenbaard uit geloof tot geloof, gelijk geschreven staat: De rechtvaardige zal uit geloof leven."
+      "text": "Want gerechtigheid Gods wordt daarin geopenbaard uit geloof tot geloof, gelijk geschreven staat: De rechtvaardige zal uit geloof leven.",
+      "html": "Want <em>gerechtigheid</em> Gods wordt daarin geopenbaard uit <em>geloof</em> tot geloof, gelijk geschreven staat: De rechtvaardige zal uit geloof leven."
     },
     "281": {
       "reference": "Kolossenzen 1:9",
-      "text": "Daarom houden ook wij sedert de dag, dat wij dit gehoord hebben, niet op voor u te bidden en te vragen, dat gij met de rechte kennis van zijn wil vervuld moogt worden, in alle wijsheid en geestelijk inzicht,"
+      "text": "Daarom houden ook wij sedert de dag, dat wij dit gehoord hebben, niet op voor u te bidden en te vragen, dat gij met de rechte kennis van zijn wil vervuld moogt worden, in alle wijsheid en geestelijk inzicht,",
+      "html": "Daarom houden ook wij sedert de dag, dat wij dit gehoord hebben, niet op voor u te bidden en te vragen, dat gij met de rechte kennis van zijn wil vervuld moogt worden, in alle <strong>wijsheid</strong> en geestelijk inzicht,"
     },
     "282": {
       "reference": "Efeziers 4:32",
-      "text": "Maar weest jegens elkander vriendelijk, barmhartig, elkander vergevend, zoals God in Christus u vergeving geschonken heeft."
+      "text": "Maar weest jegens elkander vriendelijk, barmhartig, elkander vergevend, zoals God in Christus u vergeving geschonken heeft.",
+      "html": "Maar weest jegens elkander vriendelijk, barmhartig, elkander vergevend, zoals <strong>God</strong> in <strong>Christus</strong> u vergeving geschonken heeft."
     },
     "283": {
       "reference": "Jesaja 41:10",
-      "text": "vrees niet, want Ik ben met u; zie niet angstig rond, want Ik ben uw God. Ik sterk u, ook help Ik u, ook ondersteun Ik u met mijn heilrijke rechterhand."
+      "text": "vrees niet, want Ik ben met u; zie niet angstig rond, want Ik ben uw God. Ik sterk u, ook help Ik u, ook ondersteun Ik u met mijn heilrijke rechterhand.",
+      "html": "vrees niet, want Ik ben met u; zie niet angstig rond, want Ik ben uw <strong>God</strong>. Ik sterk u, ook help Ik u, ook ondersteun Ik u met mijn heilrijke rechterhand."
     },
     "284": {
       "reference": "Psalmen 37:4",
-      "text": "verlustig u in de Here;dan zal Hij u geven de wensen van uw hart."
+      "text": "verlustig u in de Here;dan zal Hij u geven de wensen van uw hart.",
+      "html": "verlustig u in de <strong>Here</strong>;dan zal Hij u geven de wensen van uw <strong>hart</strong>."
     },
     "285": {
       "reference": "1-Johannes 5:14",
@@ -1152,39 +1366,48 @@
     },
     "288": {
       "reference": "Lucas 10:27",
-      "text": "Hij antwoordde en zeide: Gij zult de Here, uw God, liefhebben uit geheel uw hart en met geheel uw ziel en met geheel uw kracht en met geheel uw verstand, en uw naaste als uzelf."
+      "text": "Hij antwoordde en zeide: Gij zult de Here, uw God, liefhebben uit geheel uw hart en met geheel uw ziel en met geheel uw kracht en met geheel uw verstand, en uw naaste als uzelf.",
+      "html": "Hij antwoordde en zeide: Gij zult de <strong>Here</strong>, uw <strong>God</strong>, liefhebben uit geheel uw hart en met geheel uw ziel en met geheel uw kracht en met geheel uw verstand, en uw naaste als uzelf."
     },
     "289": {
       "reference": "2-Timoteus 1:13",
-      "text": "Neem tot voorbeeld de gezonde woorden, die gij van mij gehoord hebt, in het geloof en de liefde, die in Christus Jezus is."
+      "text": "Neem tot voorbeeld de gezonde woorden, die gij van mij gehoord hebt, in het geloof en de liefde, die in Christus Jezus is.",
+      "html": "Neem tot voorbeeld de gezonde woorden, die gij van mij gehoord hebt, in het <strong>geloof</strong> en de <strong>liefde</strong>, die in Christus Jezus is."
     },
     "290": {
       "reference": "Kolossenzen 3:17",
-      "text": "En al wat gij doet met woord of werk, doet het alles in de naam des Heren Jezus, God, de Vader, dankende door Hem!"
+      "text": "En al wat gij doet met woord of werk, doet het alles in de naam des Heren Jezus, God, de Vader, dankende door Hem!",
+      "html": "En al wat gij doet met woord of werk, doet het alles in de naam des Heren <strong>Jezus</strong>, <strong>God</strong>, de Vader, dankende door Hem!"
     },
     "291": {
       "reference": "Efeziers 4:29",
-      "text": "Geen liederlijk woord kome uit uw mond, maar als gij een goed (woord) hebt, tot opbouw, waar dit nuttig is, opdat zij, die het horen, genade ontvangen."
+      "text": "Geen liederlijk woord kome uit uw mond, maar als gij een goed (woord) hebt, tot opbouw, waar dit nuttig is, opdat zij, die het horen, genade ontvangen.",
+      "html": "Geen liederlijk woord kome uit uw mond, maar als gij een goed (woord) hebt, tot opbouw, waar dit nuttig is, opdat zij, die het horen, <strong>genade</strong> ontvangen."
     },
     "292": {
       "reference": "Handelingen 2:44",
-      "text": "En allen, die tot het geloof gekomen en bijeenvergaderd waren, hadden alles gemeenschappelijk;"
+      "text": "En allen, die tot het geloof gekomen en bijeenvergaderd waren, hadden alles gemeenschappelijk;",
+      "html": "En allen, die tot het <strong>geloof</strong> gekomen en bijeenvergaderd waren, hadden alles gemeenschappelijk;"
     },
     "293": {
       "reference": "1-Johannes 4:16",
-      "text": "En wij hebben de liefde onderkend en geloofd, die God jegens ons heeft.God is liefde, en wie in de liefde blijft, blijft in God en God blijft in hem."
+      "text": "En wij hebben de liefde onderkend en geloofd, die God jegens ons heeft.God is liefde, en wie in de liefde blijft, blijft in God en God blijft in hem.",
+      "html": "En wij hebben de <strong>liefde</strong> onderkend en geloofd, die <strong>God</strong> jegens ons heeft.God is liefde, en wie in de liefde blijft, blijft in God en God blijft in hem."
     },
     "294": {
       "reference": "2-Petrus 3:18",
-      "text": "maar wast op in de genade en in de kennis van onze Here en Heiland, Jezus Christus. Hem zij de heerlijkheid, zowel nu als tot de dag der eeuwigheid."
+      "text": "maar wast op in de genade en in de kennis van onze Here en Heiland, Jezus Christus. Hem zij de heerlijkheid, zowel nu als tot de dag der eeuwigheid.",
+      "html": "maar wast op in de <strong>genade</strong> en in de kennis van onze <strong>Here</strong> en Heiland, Jezus Christus. Hem zij de heerlijkheid, zowel nu als tot de dag der eeuwigheid."
     },
     "295": {
       "reference": "2-Korinthiers 1:3",
-      "text": "Geloofd zij de God en Vader van onze Here Jezus Christus, de Vader der barmhartigheden en de God aller vertroosting,"
+      "text": "Geloofd zij de God en Vader van onze Here Jezus Christus, de Vader der barmhartigheden en de God aller vertroosting,",
+      "html": "Geloofd zij de <em>God</em> en <em>Vader</em> van onze Here Jezus Christus, de Vader der barmhartigheden en de God aller vertroosting,"
     },
     "296": {
       "reference": "Handelingen 20:35",
-      "text": "Ik heb u in alles getoond, dat men door zo te arbeiden zich de zwakken moet aantrekken en zich de woorden van de Here Jezus herinneren, die zelf gezegd heeft: Het is zaliger te geven dan te ontvangen."
+      "text": "Ik heb u in alles getoond, dat men door zo te arbeiden zich de zwakken moet aantrekken en zich de woorden van de Here Jezus herinneren, die zelf gezegd heeft: Het is zaliger te geven dan te ontvangen.",
+      "html": "Ik heb u in alles getoond, dat men door zo te arbeiden zich de zwakken moet aantrekken en zich de woorden van de <em>Here</em> <em>Jezus</em> herinneren, die zelf gezegd heeft: Het is zaliger te geven dan te ontvangen."
     },
     "297": {
       "reference": "2-Korinthiers 13:14",
@@ -1204,7 +1427,8 @@
     },
     "301": {
       "reference": "2-Korinthiers 3:4",
-      "text": "Zulk een vertrouwen hebben wij door Christus op God."
+      "text": "Zulk een vertrouwen hebben wij door Christus op God.",
+      "html": "Zulk een vertrouwen hebben wij door <strong>Christus</strong> op <strong>God</strong>."
     },
     "302": {
       "reference": "Johannes 8:36",
@@ -1212,7 +1436,8 @@
     },
     "303": {
       "reference": "Jesaja 26:3",
-      "text": "Standvastige zin bewaart Gij in volkomen vrede, omdat men op U vertrouwt."
+      "text": "Standvastige zin bewaart Gij in volkomen vrede, omdat men op U vertrouwt.",
+      "html": "Standvastige zin bewaart Gij in volkomen <strong>vrede</strong>, omdat men op U vertrouwt."
     },
     "304": {
       "reference": "Romeinen 13:8",
@@ -1228,19 +1453,23 @@
     },
     "307": {
       "reference": "Lucas 6:20",
-      "text": "En Hij hief zijn ogen op naar zijn discipelen en zeide:Zalig, gij armen, want uwer is het Koninkrijk Gods."
+      "text": "En Hij hief zijn ogen op naar zijn discipelen en zeide:Zalig, gij armen, want uwer is het Koninkrijk Gods.",
+      "html": "En Hij hief zijn ogen op naar zijn discipelen en zeide:Zalig, gij armen, want uwer is het <strong>Koninkrijk</strong> Gods."
     },
     "308": {
       "reference": "Galaten 6:2",
-      "text": "Verdraagt elkanders moeilijkheden; zó zult gij de wet van Christus vervullen."
+      "text": "Verdraagt elkanders moeilijkheden; zó zult gij de wet van Christus vervullen.",
+      "html": "Verdraagt elkanders moeilijkheden; zó zult gij de wet van <strong>Christus</strong> vervullen."
     },
     "309": {
       "reference": "Spreuken 4:23",
-      "text": "Behoed uw hart boven al wat te bewaren is,want daaruit zijn de oorsprongen des levens."
+      "text": "Behoed uw hart boven al wat te bewaren is,want daaruit zijn de oorsprongen des levens.",
+      "html": "Behoed uw <strong>hart</strong> boven al wat te bewaren is,want daaruit zijn de oorsprongen des levens."
     },
     "310": {
       "reference": "Hebreeen 4:16",
-      "text": "Laten wij daarom met vrijmoedigheid toegaan tot de troon der genade, opdat wij barmhartigheid ontvangen en genade vinden om hulp te verkrijgen te gelegener tijd."
+      "text": "Laten wij daarom met vrijmoedigheid toegaan tot de troon der genade, opdat wij barmhartigheid ontvangen en genade vinden om hulp te verkrijgen te gelegener tijd.",
+      "html": "Laten wij daarom met vrijmoedigheid toegaan tot de troon der <em>genade</em>, opdat wij <em>barmhartigheid</em> ontvangen en genade vinden om hulp te verkrijgen te gelegener tijd."
     },
     "311": {
       "reference": "Titus 1:9",
@@ -1252,19 +1481,23 @@
     },
     "313": {
       "reference": "Efeziers 5:19",
-      "text": "en spreekt onder elkander in psalmen, lofzangen en geestelijke liederen, en zingt en jubelt de Here van harte,"
+      "text": "en spreekt onder elkander in psalmen, lofzangen en geestelijke liederen, en zingt en jubelt de Here van harte,",
+      "html": "en spreekt onder elkander in psalmen, lofzangen en geestelijke liederen, en zingt en jubelt de <strong>Here</strong> van harte,"
     },
     "314": {
       "reference": "Romeinen 11:33",
-      "text": "O diepte van rijkdom, van wijsheid en van kennis Gods, hoe ondoorgrondelijk zijn zijn beschikkingen en hoe onnaspeurlijk zijn wegen!"
+      "text": "O diepte van rijkdom, van wijsheid en van kennis Gods, hoe ondoorgrondelijk zijn zijn beschikkingen en hoe onnaspeurlijk zijn wegen!",
+      "html": "O diepte van rijkdom, van <em>wijsheid</em> en van kennis Gods, hoe ondoorgrondelijk zijn zijn beschikkingen en hoe onnaspeurlijk zijn wegen!"
     },
     "315": {
       "reference": "1-Korinthiers 2:9",
-      "text": "Maar, gelijk geschreven staat:Wat geen oog heeft gezien en geen oor heeft gehoorden wat in geen mensenhart is opgekomen, al wat God heeft bereid voor degenen, die Hem liefhebben."
+      "text": "Maar, gelijk geschreven staat:Wat geen oog heeft gezien en geen oor heeft gehoorden wat in geen mensenhart is opgekomen, al wat God heeft bereid voor degenen, die Hem liefhebben.",
+      "html": "Maar, gelijk geschreven staat:Wat geen oog heeft gezien en geen oor heeft gehoorden wat in geen mensenhart is opgekomen, al wat <strong>God</strong> heeft bereid voor degenen, die Hem liefhebben."
     },
     "316": {
       "reference": "Handelingen 20:24",
-      "text": "Maar ik tel mijn leven niet en acht het niet kostbaar voor mijzelf, als ik slechts mijn loopbaan mag ten einde brengen en de bediening, die ik van de Here Jezus ontvangen heb om het evangelie der genade Gods te betuigen."
+      "text": "Maar ik tel mijn leven niet en acht het niet kostbaar voor mijzelf, als ik slechts mijn loopbaan mag ten einde brengen en de bediening, die ik van de Here Jezus ontvangen heb om het evangelie der genade Gods te betuigen.",
+      "html": "Maar ik tel mijn <strong>leven</strong> niet en acht het niet kostbaar voor mijzelf, als ik slechts mijn loopbaan mag ten einde brengen en de bediening, die ik van de <strong>Here</strong> Jezus ontvangen heb om het evangelie der genade Gods te betuigen."
     },
     "317": {
       "reference": "Johannes 14:3",
@@ -1272,7 +1505,8 @@
     },
     "318": {
       "reference": "Matteus 10:32",
-      "text": "Een ieder dan, die Mij belijden zal voor de mensen, hem zal ook Ik belijden voor mijn Vader, die in de hemelen is;"
+      "text": "Een ieder dan, die Mij belijden zal voor de mensen, hem zal ook Ik belijden voor mijn Vader, die in de hemelen is;",
+      "html": "Een ieder dan, die Mij belijden zal voor de mensen, hem zal ook Ik belijden voor mijn <strong>Vader</strong>, die in de hemelen is;"
     },
     "319": {
       "reference": "Job 19:25",
@@ -1284,15 +1518,18 @@
     },
     "321": {
       "reference": "1-Tessalonicenzen 5:23",
-      "text": "En Hij, de God des vredes, heilige u geheel en al, en geheel uw geest, ziel en lichaam moge bij de komst van onze Here Jezus Christus blijken in allen dele onberispelijk bewaard te zijn."
+      "text": "En Hij, de God des vredes, heilige u geheel en al, en geheel uw geest, ziel en lichaam moge bij de komst van onze Here Jezus Christus blijken in allen dele onberispelijk bewaard te zijn.",
+      "html": "En Hij, de <strong>God</strong> des vredes, heilige u geheel en al, en geheel uw <strong>geest</strong>, ziel en lichaam moge bij de komst van onze Here Jezus Christus blijken in allen dele onberispelijk bewaard te zijn."
     },
     "322": {
       "reference": "Romeinen 5:5",
-      "text": "en de hoop maakt niet beschaamd, omdat de liefde Gods in onze harten uitgestort is door de heilige Geest, die ons gegeven is,"
+      "text": "en de hoop maakt niet beschaamd, omdat de liefde Gods in onze harten uitgestort is door de heilige Geest, die ons gegeven is,",
+      "html": "en de <strong>hoop</strong> maakt niet beschaamd, omdat de <strong>liefde</strong> Gods in onze harten uitgestort is door de heilige Geest, die ons gegeven is,"
     },
     "323": {
       "reference": "Handelingen 2:46",
-      "text": "en voortdurend waren zij elke dag eendrachtig in de tempel, braken het brood aan huis en gebruikten hun maaltijden met blijdschap en eenvoud des harten,"
+      "text": "en voortdurend waren zij elke dag eendrachtig in de tempel, braken het brood aan huis en gebruikten hun maaltijden met blijdschap en eenvoud des harten,",
+      "html": "en voortdurend waren zij elke dag eendrachtig in de tempel, braken het brood aan huis en gebruikten hun maaltijden met <strong>blijdschap</strong> en eenvoud des harten,"
     },
     "324": {
       "reference": "Johannes 12:32",
@@ -1300,7 +1537,8 @@
     },
     "325": {
       "reference": "Johannes 5:20",
-      "text": "Want de Vader heeft de Zoon lief en toont Hem al wat Hij zelf doet, en Hij zal Hem grotere werken tonen dan deze, opdat gij u verwondert."
+      "text": "Want de Vader heeft de Zoon lief en toont Hem al wat Hij zelf doet, en Hij zal Hem grotere werken tonen dan deze, opdat gij u verwondert.",
+      "html": "Want de <strong>Vader</strong> heeft de Zoon lief en toont Hem al wat Hij zelf doet, en Hij zal Hem grotere werken tonen dan deze, opdat gij u verwondert."
     },
     "326": {
       "reference": "Openbaring 2:3",
@@ -1308,19 +1546,23 @@
     },
     "327": {
       "reference": "Filippenzen 2:13",
-      "text": "want God is het, die om zijn welbehagen zowel het willen als het werken in u werkt."
+      "text": "want God is het, die om zijn welbehagen zowel het willen als het werken in u werkt.",
+      "html": "want <strong>God</strong> is het, die om zijn welbehagen zowel het willen als het werken in u werkt."
     },
     "328": {
       "reference": "1-Petrus 1:13",
-      "text": "Omgordt dus de lendenen van uw verstand, weest nuchter, en vestigt uw hoop volkomen op de genade, die u gebracht wordt door de openbaring van Jezus Christus."
+      "text": "Omgordt dus de lendenen van uw verstand, weest nuchter, en vestigt uw hoop volkomen op de genade, die u gebracht wordt door de openbaring van Jezus Christus.",
+      "html": "Omgordt dus de lendenen van uw verstand, weest nuchter, en vestigt uw <strong>hoop</strong> volkomen op de <strong>genade</strong>, die u gebracht wordt door de openbaring van Jezus Christus."
     },
     "329": {
       "reference": "Hebreeen 13:1",
-      "text": "Laat de broederlijke liefde blijven."
+      "text": "Laat de broederlijke liefde blijven.",
+      "html": "Laat de broederlijke <strong>liefde</strong> blijven."
     },
     "330": {
       "reference": "Kolossenzen 2:6",
-      "text": "Nu gij Christus Jezus, de Here, aanvaard hebt, wandelt in Hem,"
+      "text": "Nu gij Christus Jezus, de Here, aanvaard hebt, wandelt in Hem,",
+      "html": "Nu gij <strong>Christus</strong> <strong>Jezus</strong>, de Here, aanvaard hebt, wandelt in Hem,"
     },
     "331": {
       "reference": "Romeinen 12:15",
@@ -1328,11 +1570,13 @@
     },
     "332": {
       "reference": "Matteus 6:14",
-      "text": "Want indien gij de mensen hun overtredingen vergeeft, zal uw hemelse Vader ook u vergeven;"
+      "text": "Want indien gij de mensen hun overtredingen vergeeft, zal uw hemelse Vader ook u vergeven;",
+      "html": "Want indien gij de mensen hun overtredingen vergeeft, zal uw hemelse <em>Vader</em> ook u <em>vergeven</em>;"
     },
     "333": {
       "reference": "Lucas 4:14",
-      "text": "En Jezus keerde in de kracht des Geestes terug naar Galilea. En de roep over Hem ging uit door de gehele streek."
+      "text": "En Jezus keerde in de kracht des Geestes terug naar Galilea. En de roep over Hem ging uit door de gehele streek.",
+      "html": "En <em>Jezus</em> keerde in de <em>kracht</em> des Geestes terug naar Galilea. En de roep over Hem ging uit door de gehele streek."
     },
     "334": {
       "reference": "Psalmen 46:1",
@@ -1340,23 +1584,28 @@
     },
     "335": {
       "reference": "3-Johannes 1:3",
-      "text": "Want het heeft mij zeer verblijd, als er broeders kwamen en van uw waarheid een goed getuigenis gaven, zoals gij dan ook in de waarheid wandelt."
+      "text": "Want het heeft mij zeer verblijd, als er broeders kwamen en van uw waarheid een goed getuigenis gaven, zoals gij dan ook in de waarheid wandelt.",
+      "html": "Want het heeft mij zeer verblijd, als er broeders kwamen en van uw <strong>waarheid</strong> een goed getuigenis gaven, zoals gij dan ook in de <strong>waarheid</strong> wandelt."
     },
     "336": {
       "reference": "Johannes 14:13",
-      "text": "en wat gij ook vraagt in mijn naam, Ik zal het doen, opdat de Vader in de Zoon verheerlijkt worde."
+      "text": "en wat gij ook vraagt in mijn naam, Ik zal het doen, opdat de Vader in de Zoon verheerlijkt worde.",
+      "html": "en wat gij ook vraagt in mijn naam, Ik zal het doen, opdat de <em>Vader</em> in de Zoon verheerlijkt worde."
     },
     "337": {
       "reference": "Hebreeen 6:1",
-      "text": "Laten wij daarom het eerste onderwijs aangaande Christus laten rusten en ons richten op het volkomene, zonder opnieuw het fundament te leggen van bekering van dode werken en van geloof in God,"
+      "text": "Laten wij daarom het eerste onderwijs aangaande Christus laten rusten en ons richten op het volkomene, zonder opnieuw het fundament te leggen van bekering van dode werken en van geloof in God,",
+      "html": "Laten wij daarom het eerste onderwijs aangaande <strong>Christus</strong> laten rusten en ons richten op het volkomene, zonder opnieuw het fundament te leggen van bekering van dode werken en van <strong>geloof</strong> in God,"
     },
     "338": {
       "reference": "1-Johannes 4:4",
-      "text": "Gíj zijt uit God, kinderkens, en gij hebt hen overwonnen; want Hij, die in u is, is meerder dan die in de wereld is."
+      "text": "Gíj zijt uit God, kinderkens, en gij hebt hen overwonnen; want Hij, die in u is, is meerder dan die in de wereld is.",
+      "html": "Gíj zijt uit <strong>God</strong>, kinderkens, en gij hebt hen overwonnen; want Hij, die in u is, is meerder dan die in de wereld is."
     },
     "339": {
       "reference": "Psalmen 139:1",
-      "text": "Voor de koorleider. Van David. Een psalm. Here, Gij doorgrondt en kent mij;"
+      "text": "Voor de koorleider. Van David. Een psalm. Here, Gij doorgrondt en kent mij;",
+      "html": "Voor de koorleider. Van David. Een psalm. <strong>Here</strong>, Gij doorgrondt en kent mij;"
     },
     "340": {
       "reference": "1-Johannes 2:3",
@@ -1372,7 +1621,8 @@
     },
     "343": {
       "reference": "Openbaring 4:11",
-      "text": "Gij, onze Here en God, zijt waardig te ontvangen de heerlijkheid, de eer en de macht; want Gij hebt alles geschapen, en om uw wil was het en werd het geschapen."
+      "text": "Gij, onze Here en God, zijt waardig te ontvangen de heerlijkheid, de eer en de macht; want Gij hebt alles geschapen, en om uw wil was het en werd het geschapen.",
+      "html": "Gij, onze <strong>Here</strong> en <strong>God</strong>, zijt waardig te ontvangen de heerlijkheid, de eer en de macht; want Gij hebt alles geschapen, en om uw wil was het en werd het geschapen."
     },
     "344": {
       "reference": "Openbaring 22:12",
@@ -1384,27 +1634,33 @@
     },
     "346": {
       "reference": "Lucas 1:32",
-      "text": "Deze zal groot zijn en Zoon des Allerhoogsten genoemd worden, en de Here God zal Hem de troon van zijn vader David geven,"
+      "text": "Deze zal groot zijn en Zoon des Allerhoogsten genoemd worden, en de Here God zal Hem de troon van zijn vader David geven,",
+      "html": "Deze zal groot zijn en Zoon des Allerhoogsten genoemd worden, en de <strong>Here</strong> <strong>God</strong> zal Hem de troon van zijn vader David geven,"
     },
     "347": {
       "reference": "Matteus 25:34",
-      "text": "Dan zal de Koning tot hen, die aan zijn rechterhand zijn, zeggen: Komt, gij gezegenden mijns Vaders, beërft het Koninkrijk, dat u bereid is van de grondlegging der wereld af."
+      "text": "Dan zal de Koning tot hen, die aan zijn rechterhand zijn, zeggen: Komt, gij gezegenden mijns Vaders, beërft het Koninkrijk, dat u bereid is van de grondlegging der wereld af.",
+      "html": "Dan zal de Koning tot hen, die aan zijn rechterhand zijn, zeggen: Komt, gij gezegenden mijns Vaders, beërft het <strong>Koninkrijk</strong>, dat u bereid is van de grondlegging der wereld af."
     },
     "348": {
       "reference": "Psalmen 23:1",
-      "text": "Een psalm van David.De Here is mijn herder, mij ontbreekt niets;"
+      "text": "Een psalm van David.De Here is mijn herder, mij ontbreekt niets;",
+      "html": "Een psalm van David.De <strong>Here</strong> is mijn <strong>herder</strong>, mij ontbreekt niets;"
     },
     "349": {
       "reference": "1-Korinthiers 1:10",
-      "text": "Doch ik vermaan u, broeders, bij de naam van onze Here Jezus Christus: weest allen eenstemmig en laten er geen scheuringen onder u zijn; weest vast aaneengesloten, één van zin en één van gevoelen."
+      "text": "Doch ik vermaan u, broeders, bij de naam van onze Here Jezus Christus: weest allen eenstemmig en laten er geen scheuringen onder u zijn; weest vast aaneengesloten, één van zin en één van gevoelen.",
+      "html": "Doch ik vermaan u, broeders, bij de naam van onze <em>Here</em> <em>Jezus</em> Christus: weest allen eenstemmig en laten er geen scheuringen onder u zijn; weest vast aaneengesloten, één van zin en één van gevoelen."
     },
     "350": {
       "reference": "Jesaja 9:6",
-      "text": "Groot zal de heerschappij zijn en eindeloos de vrede op de troon van David en over zijn koninkrijk, doordat hij het sticht en grondvest met recht en gerechtigheid, van nu aan tot in eeuwigheid. De ijver van de Here der heerscharen zal dit doen."
+      "text": "Groot zal de heerschappij zijn en eindeloos de vrede op de troon van David en over zijn koninkrijk, doordat hij het sticht en grondvest met recht en gerechtigheid, van nu aan tot in eeuwigheid. De ijver van de Here der heerscharen zal dit doen.",
+      "html": "Groot zal de heerschappij zijn en eindeloos de <strong>vrede</strong> op de troon van David en over zijn <strong>koninkrijk</strong>, doordat hij het sticht en grondvest met recht en gerechtigheid, van nu aan tot in eeuwigheid. De ijver van de Here der heerscharen zal dit doen."
     },
     "351": {
       "reference": "Jesaja 7:14",
-      "text": "Daarom zal de Here zelf u een teken geven: Zie, de jonkvrouw zal zwanger worden en een zoon baren; en zij zal hem de naam Immanuël geven."
+      "text": "Daarom zal de Here zelf u een teken geven: Zie, de jonkvrouw zal zwanger worden en een zoon baren; en zij zal hem de naam Immanuël geven.",
+      "html": "Daarom zal de <em>Here</em> zelf u een teken geven: Zie, de jonkvrouw zal zwanger worden en een zoon baren; en zij zal hem de naam Immanuël geven."
     },
     "352": {
       "reference": "Micha 5:2",
@@ -1416,23 +1672,28 @@
     },
     "354": {
       "reference": "Johannes 1:9",
-      "text": "Het waarachtige licht, dat ieder mens verlicht, was komende in de wereld."
+      "text": "Het waarachtige licht, dat ieder mens verlicht, was komende in de wereld.",
+      "html": "Het waarachtige <strong>licht</strong>, dat ieder mens verlicht, was komende in de wereld."
     },
     "355": {
       "reference": "Matteus 1:18",
-      "text": "De geboorte van Jezus Christus geschiedde aldus. Terwijl zijn moeder Maria ondertrouwd was met Jozef, bleek zij, voordat zij gingen samenwonen, zwanger te zijn uit de heilige Geest."
+      "text": "De geboorte van Jezus Christus geschiedde aldus. Terwijl zijn moeder Maria ondertrouwd was met Jozef, bleek zij, voordat zij gingen samenwonen, zwanger te zijn uit de heilige Geest.",
+      "html": "De geboorte van <strong>Jezus</strong> <strong>Christus</strong> geschiedde aldus. Terwijl zijn moeder Maria ondertrouwd was met Jozef, bleek zij, voordat zij gingen samenwonen, zwanger te zijn uit de heilige Geest."
     },
     "356": {
       "reference": "Lucas 1:35",
-      "text": "En de engel antwoordde en zeide tot haar: De heilige Geest zal over u komen en de kracht des Allerhoogsten zal u overschaduwen; daarom zal ook het heilige, dat verwekt wordt, Zoon Gods genoemd worden."
+      "text": "En de engel antwoordde en zeide tot haar: De heilige Geest zal over u komen en de kracht des Allerhoogsten zal u overschaduwen; daarom zal ook het heilige, dat verwekt wordt, Zoon Gods genoemd worden.",
+      "html": "En de engel antwoordde en zeide tot haar: De heilige <strong>Geest</strong> zal over u komen en de <strong>kracht</strong> des Allerhoogsten zal u overschaduwen; daarom zal ook het heilige, dat verwekt wordt, Zoon Gods genoemd worden."
     },
     "357": {
       "reference": "Matteus 1:21",
-      "text": "Zij zal een zoon baren en gij zult Hem de naam Jezus geven. Want Hij is het, die zijn volk zal redden van hun zonden."
+      "text": "Zij zal een zoon baren en gij zult Hem de naam Jezus geven. Want Hij is het, die zijn volk zal redden van hun zonden.",
+      "html": "Zij zal een zoon baren en gij zult Hem de naam <strong>Jezus</strong> geven. Want Hij is het, die zijn volk zal redden van hun zonden."
     },
     "358": {
       "reference": "Galaten 4:4",
-      "text": "Maar toen de volheid des tijds gekomen was, heeft God zijn Zoon uitgezonden, geboren uit een vrouw, geboren onder de wet,"
+      "text": "Maar toen de volheid des tijds gekomen was, heeft God zijn Zoon uitgezonden, geboren uit een vrouw, geboren onder de wet,",
+      "html": "Maar toen de volheid des tijds gekomen was, heeft <strong>God</strong> zijn Zoon uitgezonden, geboren uit een vrouw, geboren onder de wet,"
     },
     "359": {
       "reference": "Kolossenzen 2:9",
@@ -1440,7 +1701,8 @@
     },
     "360": {
       "reference": "Lucas 1:46",
-      "text": "En Maria zeide:Mijn ziel maakt groot de Here,"
+      "text": "En Maria zeide:Mijn ziel maakt groot de Here,",
+      "html": "En Maria zeide:Mijn ziel maakt groot de <strong>Here</strong>,"
     },
     "361": {
       "reference": "Hebreeen 1:2",
@@ -1448,23 +1710,28 @@
     },
     "362": {
       "reference": "Lucas 12:15",
-      "text": "Hij zeide tot hen: Ziet toe, dat gij u wacht voor alle hebzucht, want ook als iemand overvloed heeft, behoort zijn leven niet tot zijn bezit."
+      "text": "Hij zeide tot hen: Ziet toe, dat gij u wacht voor alle hebzucht, want ook als iemand overvloed heeft, behoort zijn leven niet tot zijn bezit.",
+      "html": "Hij zeide tot hen: Ziet toe, dat gij u wacht voor alle hebzucht, want ook als iemand overvloed heeft, behoort zijn <strong>leven</strong> niet tot zijn bezit."
     },
     "363": {
       "reference": "Marcus 13:32",
-      "text": "Maar van die dag of van die ure weet niemand, ook de engelen in de hemel niet, ook de Zoon niet, alleen de Vader."
+      "text": "Maar van die dag of van die ure weet niemand, ook de engelen in de hemel niet, ook de Zoon niet, alleen de Vader.",
+      "html": "Maar van die dag of van die ure weet niemand, ook de engelen in de hemel niet, ook de Zoon niet, alleen de <strong>Vader</strong>."
     },
     "364": {
       "reference": "Openbaring 1:8",
-      "text": "Ik ben de alfa en de omega, zegt de Here God, die is en die was en die komt, de Almachtige."
+      "text": "Ik ben de alfa en de omega, zegt de Here God, die is en die was en die komt, de Almachtige.",
+      "html": "Ik ben de alfa en de omega, zegt de <strong>Here</strong> <strong>God</strong>, die is en die was en die komt, de Almachtige."
     },
     "365": {
       "reference": "Genesis 2:1",
-      "text": "Alzo werden voltooid de hemel en de aarde en al hun heer."
+      "text": "Alzo werden voltooid de hemel en de aarde en al hun heer.",
+      "html": "Alzo werden voltooid de hemel en de aarde en al hun <strong>heer</strong>."
     },
     "366": {
       "reference": "Johannes 11:35",
-      "text": "Jezus weende."
+      "text": "Jezus weende.",
+      "html": "<em>Jezus</em> weende."
     }
   }
 }

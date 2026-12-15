@@ -107,10 +107,24 @@
       }
     }
 
+    const updateNavLinks = () => {
+      const p = new URLSearchParams();
+      if (version === "v2") {
+        p.set("v", "2");
+        const [l, t] = (transSelect.value || "").split("/");
+        if (l) p.set("lang", l);
+        if (t) p.set("translation", t);
+      }
+      const qs = p.toString();
+      const href = qs ? `preview.html?${qs}` : "preview.html";
+      document.querySelectorAll('a[href^="preview.html"]').forEach((a) => (a.href = href));
+    };
+
     const updateToggleLabel = () => {
       versionBtn.textContent = version;
       versionBtn.title = version === "v1" ? "Switch to v2" : "Switch to v1";
       transSelect.classList.toggle("d-none", version !== "v2");
+      updateNavLinks();
     }
 
     const fetchV1 = () => {
@@ -143,6 +157,7 @@
         transSelect.value = `${votd.lang}/${votd.translation}`;
         collapseTransLabel();
       }
+      updateNavLinks();
 
       const options = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
       const displayDay = getDateFromDay(new Date().getFullYear(), votd.day).toLocaleDateString("en-US", options);
@@ -214,6 +229,7 @@
       next.set("lang", lang);
       next.set("translation", translation);
       history.replaceState(null, "", `?${next.toString()}`);
+      updateNavLinks();
       renderV2();
     });
 

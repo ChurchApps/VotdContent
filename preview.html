@@ -82,10 +82,27 @@
     const transSelect = document.getElementById("v2Translation");
     let observer = null;
 
+    const getV2Query = () => {
+      if (version !== "v2") return "";
+      const p = new URLSearchParams();
+      p.set("v", "2");
+      const [l, t] = (transSelect.value || "").split("/");
+      if (l) p.set("lang", l);
+      if (t) p.set("translation", t);
+      return p.toString();
+    };
+
+    const updateNavLinks = () => {
+      const qs = getV2Query();
+      const href = qs ? `index.html?${qs}` : "index.html";
+      document.querySelectorAll('a[href^="index.html"]').forEach((a) => (a.href = href));
+    };
+
     const updateToggleLabel = () => {
       versionBtn.textContent = version;
       versionBtn.title = version === "v1" ? "Switch to v2" : "Switch to v1";
       transSelect.classList.toggle("d-none", version !== "v2");
+      updateNavLinks();
     }
 
     const expandTransLabels = () => {
@@ -123,8 +140,9 @@
 
     const getDay = (verse, shape) => {
       const colSize = (shape === "9x16") ? "col-6 col-md-4 col-lg-2" : "col-6 col-md-4 col-lg-3";
-      const linkHref = version === "v2"
-        ? `./index.html?day=${verse.day}&v=2`
+      const qs = getV2Query();
+      const linkHref = qs
+        ? `./index.html?day=${verse.day}&${qs}`
         : `./index.html?day=${verse.day}`;
       const media = version === "v2"
         ? `<canvas class="img-fluid rounded w-100 v2-thumb" data-day="${verse.day}" style="aspect-ratio:${shape.replace("x", "/")};background:#18181b;"></canvas>`
@@ -167,6 +185,7 @@
       updateToggleLabel();
       if (version === "v2") {
         await ensureTranslations();
+        updateNavLinks();
         const [selLang, selTrans] = (transSelect.value || "en/net").split("/");
         const baseData = await fetch("v2/verses/en/net.json").then(r => r.json());
         const langData = (selLang === "en" && selTrans === "net")

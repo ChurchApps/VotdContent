@@ -1,10 +1,11 @@
 {
   "style": "",
   "verse": {
-    "style": "font-family: Anton; font-weight: 600; color: #ffffff; text-align: center; line-height: 1.38; text-shadow: rgba(0, 0, 0, 0.45); padding: 2%;"
+    "style": "font-family: Anton; font-weight: 400; color: #ffffff; text-align: center; text-transform: uppercase; line-height: 1.28; text-shadow: 0 3px 14px rgba(0, 0, 0, 0.55); padding: 2%;",
+    "em": "font-family: Arkipelago-MxRJ; font-size: 2.2em; text-transform: none; color: #ffffff;"
   },
   "reference": {
-    "style": "font-family: Arkipelago-MxRJ; font-weight: 500; color: rgba(255, 255, 255, 0.88); text-align: center; text-shadow: rgba(0, 0, 0, 0.45); padding: 1.5%;"
+    "style": "font-family: Anton; font-weight: 400; color: #ffffff; background: #163a6b; text-align: center; text-shadow: none; padding: 1%;"
   },
   "aspects": {
     "16x9": {

@@ -12,7 +12,8 @@
     },
     "3": {
       "reference": "Isaías 40:29",
-      "text": "Ele dá força ao cansado, e multiplica as forças daquele que não tem vigor."
+      "text": "Ele dá força ao cansado, e multiplica as forças daquele que não tem vigor.",
+      "html": "Ele dá <strong>força</strong> ao <strong>cansado</strong>, e multiplica as forças daquele que não tem <strong>vigor</strong>."
     },
     "4": {
       "reference": "Tiago 1:5",
@@ -24,55 +25,68 @@
     },
     "6": {
       "reference": "1 João 2:15-16",
-      "text": "Não ameis o mundo, nem as coisas que há no mundo. Se alguém ama o mundo, o amor do Pai não está nele. Pois tudo o que há no mundo, a cobiça da carne, a cobiça dos olhos, e a ostentação da vida, não é do Pai, mas do mundo."
+      "text": "Não ameis o mundo, nem as coisas que há no mundo. Se alguém ama o mundo, o amor do Pai não está nele. Pois tudo o que há no mundo, a cobiça da carne, a cobiça dos olhos, e a ostentação da vida, não é do Pai, mas do mundo.",
+      "html": "Não ameis o mundo, nem as coisas que há no mundo. Se alguém ama o mundo, o <strong>amor</strong> do <strong>Pai</strong> não está nele. Pois tudo o que há no mundo, a cobiça da carne, a cobiça dos olhos, e a ostentação da vida, não é do <strong>Pai</strong>, mas do mundo."
     },
     "7": {
       "reference": "Salmos 34:8",
-      "text": "Experimentai, e vede que o SENHOR é bom; bem-aventurado é o homem que confia nele."
+      "text": "Experimentai, e vede que o SENHOR é bom; bem-aventurado é o homem que confia nele.",
+      "html": "Experimentai, e vede que o SENHOR é <em>bom</em>; <em>bem-aventurado</em> é o homem que confia nele."
     },
     "8": {
       "reference": "2 Coríntios 1:4",
-      "text": "Que nos consola em toda aflição nossa, para que também possamos consolar aos que estiverem em alguma aflição, com a consolação com que nós mesmos por Deus somos consolados."
+      "text": "Que nos consola em toda aflição nossa, para que também possamos consolar aos que estiverem em alguma aflição, com a consolação com que nós mesmos por Deus somos consolados.",
+      "html": "Que nos consola em toda aflição nossa, para que também possamos consolar aos que estiverem em alguma aflição, com a consolação com que nós mesmos por <em>Deus</em> somos consolados."
     },
     "9": {
       "reference": "Efésios 3:16",
-      "text": "Oro para que, conforme a sua riquíssima glória, ele vos conceda que sejais fortalecidos com poder pelo seu Espírito no interior de cada um,"
+      "text": "Oro para que, conforme a sua riquíssima glória, ele vos conceda que sejais fortalecidos com poder pelo seu Espírito no interior de cada um,",
+      "html": "Oro para que, conforme a sua riquíssima <strong>glória</strong>, ele vos conceda que sejais fortalecidos com <strong>poder</strong> pelo seu <strong>Espírito</strong> no interior de cada um,"
     },
     "10": {
       "reference": "Salmos 121:2",
-      "text": "Meu socorro vem do SENHOR, que fez os céus e a terra."
+      "text": "Meu socorro vem do SENHOR, que fez os céus e a terra.",
+      "html": "Meu socorro vem do <em>SENHOR</em>, que fez os céus e a terra."
     },
     "11": {
       "reference": "Mateus 6:33",
-      "text": "Mas buscai primeiramente o Reino de Deus e a sua justiça, e todas estas coisas vos serão acrescentadas."
+      "text": "Mas buscai primeiramente o Reino de Deus e a sua justiça, e todas estas coisas vos serão acrescentadas.",
+      "html": "Mas buscai primeiramente o <em>Reino</em> de Deus e a sua <em>justiça</em>, e todas estas coisas vos serão acrescentadas."
     },
     "12": {
       "reference": "Marcos 16:15",
-      "text": "E disse-lhes: Ide por todo o mundo, pregai o Evangelho a toda criatura."
+      "text": "E disse-lhes: Ide por todo o mundo, pregai o Evangelho a toda criatura.",
+      "html": "E disse-lhes: Ide por todo o <em>mundo</em>, pregai o <em>Evangelho</em> a toda criatura."
     },
     "13": {
       "reference": "2 Timóteo 3:16",
-      "text": "Toda a Escritura é divinamente inspirada e proveitosa para ensinar, para mostrar erros, para corrigir, e para instruir na justiça;"
+      "text": "Toda a Escritura é divinamente inspirada e proveitosa para ensinar, para mostrar erros, para corrigir, e para instruir na justiça;",
+      "html": "Toda a <em>Escritura</em> é divinamente inspirada e proveitosa para ensinar, para mostrar erros, para corrigir, e para instruir na <em>justiça</em>;"
     },
     "14": {
       "reference": "João 1:3",
-      "text": "Por esta foram feitas todas as coisas, e sem ela não se fez coisa nenhuma do que foi feito."
+      "text": "Por esta foram feitas todas as coisas, e sem ela não se fez coisa nenhuma do que foi feito.",
+      "html": "Por esta foram <em>feitas</em> todas as coisas, e sem ela não se fez coisa nenhuma do que foi feito."
     },
     "15": {
       "reference": "João 16:7",
-      "text": "Mas vos digo a verdade, que vos convém que eu vá; porque se eu não for, o Consolador não virá a vós; porém se eu for, eu o enviarei a vós."
+      "text": "Mas vos digo a verdade, que vos convém que eu vá; porque se eu não for, o Consolador não virá a vós; porém se eu for, eu o enviarei a vós.",
+      "html": "Mas vos digo a <em>verdade</em>, que vos convém que eu vá; porque se eu não for, o <em>Consolador</em> não virá a vós; porém se eu for, eu o enviarei a vós."
     },
     "16": {
       "reference": "Mateus 6:9",
-      "text": "Vós, portanto, orareis assim: Pai nosso, que estás nos céus, santificado seja o teu nome."
+      "text": "Vós, portanto, orareis assim: Pai nosso, que estás nos céus, santificado seja o teu nome.",
+      "html": "Vós, portanto, orareis assim: <em>Pai</em> nosso, que estás nos <em>céus</em>, santificado seja o teu nome."
     },
     "17": {
       "reference": "Gálatas 6:7",
-      "text": "Não vos enganeis: Deus não se deixa escarnecer; pois, o que o ser humano semear, isso também colherá."
+      "text": "Não vos enganeis: Deus não se deixa escarnecer; pois, o que o ser humano semear, isso também colherá.",
+      "html": "Não vos enganeis: <strong>Deus</strong> não se deixa escarnecer; pois, o que o ser humano <strong>semear</strong>, isso também colherá."
     },
     "18": {
       "reference": "Romanos 12:2",
-      "text": "E não vos conformeis com a presente era; mas transformai-vos pela renovação da vossa mentalidade, para que experimenteis qual seja a boa, agradável, e perfeita vontade de Deus."
+      "text": "E não vos conformeis com a presente era; mas transformai-vos pela renovação da vossa mentalidade, para que experimenteis qual seja a boa, agradável, e perfeita vontade de Deus.",
+      "html": "E não vos conformeis com a presente era; mas <em>transformai-vos</em> pela renovação da vossa mentalidade, para que experimenteis qual seja a boa, agradável, e perfeita vontade de <em>Deus</em>."
     },
     "19": {
       "reference": "João 4:10",
@@ -80,11 +94,13 @@
     },
     "20": {
       "reference": "João 7:37",
-      "text": "E no último e grande dia da festa se pôs Jesus em pé, e exclamou, dizendo: Se alguém tem sede, venha a mim, e beba."
+      "text": "E no último e grande dia da festa se pôs Jesus em pé, e exclamou, dizendo: Se alguém tem sede, venha a mim, e beba.",
+      "html": "E no último e grande dia da festa se pôs Jesus em pé, e exclamou, dizendo: Se alguém tem <em>sede</em>, venha a mim, e beba."
     },
     "21": {
       "reference": "Tiago 1:17",
-      "text": "Toda boa dádiva e todo dom perfeito vem do alto, e desce do Pai das luzes, em quem não há mudança nem sombra de variação."
+      "text": "Toda boa dádiva e todo dom perfeito vem do alto, e desce do Pai das luzes, em quem não há mudança nem sombra de variação.",
+      "html": "Toda boa dádiva e todo dom perfeito vem do alto, e desce do <strong>Pai</strong> das luzes, em quem não há mudança nem sombra de variação."
     },
     "22": {
       "reference": "Hebreus 11:1",
@@ -96,11 +112,13 @@
     },
     "24": {
       "reference": "Romanos 8:1",
-      "text": "Portanto, agora, nenhuma condenação há para os que estão em Cristo Jesus, que não andam segundo a carne, mas sim segundo o Espírito."
+      "text": "Portanto, agora, nenhuma condenação há para os que estão em Cristo Jesus, que não andam segundo a carne, mas sim segundo o Espírito.",
+      "html": "Portanto, agora, nenhuma condenação há para os que estão em <em>Cristo</em> <em>Jesus</em>, que não andam segundo a carne, mas sim segundo o Espírito."
     },
     "25": {
       "reference": "Romanos 5:1",
-      "text": "Portanto, agora que somos justificados pela fé, temos paz com Deus por meio do nosso Senhor Jesus Cristo."
+      "text": "Portanto, agora que somos justificados pela fé, temos paz com Deus por meio do nosso Senhor Jesus Cristo.",
+      "html": "Portanto, agora que somos justificados pela fé, temos <em>paz</em> com <em>Deus</em> por meio do nosso Senhor Jesus Cristo."
     },
     "26": {
       "reference": "João 17:20",
@@ -112,35 +130,43 @@
     },
     "28": {
       "reference": "Isaías 40:31",
-      "text": "Mas os que confiam no SENHOR renovarão as forças, subirão com asas como águias; correrão, e não se cansarão; caminharão, e não se fatigarão."
+      "text": "Mas os que confiam no SENHOR renovarão as forças, subirão com asas como águias; correrão, e não se cansarão; caminharão, e não se fatigarão.",
+      "html": "Mas os que confiam no <em>SENHOR</em> renovarão as forças, subirão com asas como águias; correrão, e não se cansarão; caminharão, e não se fatigarão."
     },
     "29": {
       "reference": "Isaías 53:5",
-      "text": "Porém ele foi ferido por nossas transgressões, e esmagado por nossas perversidades; o castigo que nos traz a paz estava sobre ele, e por suas feridas fomos curados."
+      "text": "Porém ele foi ferido por nossas transgressões, e esmagado por nossas perversidades; o castigo que nos traz a paz estava sobre ele, e por suas feridas fomos curados.",
+      "html": "Porém ele foi ferido por nossas transgressões, e esmagado por nossas perversidades; o castigo que nos traz a <strong>paz</strong> estava sobre ele, e por suas feridas fomos curados."
     },
     "30": {
       "reference": "João 16:33",
-      "text": "Estas coisas tenho vos dito para que tenhais paz em mim; no mundo tereis aflição; mas tende bom ânimo; eu venci o mundo."
+      "text": "Estas coisas tenho vos dito para que tenhais paz em mim; no mundo tereis aflição; mas tende bom ânimo; eu venci o mundo.",
+      "html": "Estas coisas tenho vos dito para que tenhais <strong>paz</strong> em mim; no mundo tereis aflição; mas tende bom ânimo; eu venci o mundo."
     },
     "31": {
       "reference": "João 4:24",
-      "text": "Deus é Espírito, e os que o adoram devem adorá -lo em espírito e em verdade."
+      "text": "Deus é Espírito, e os que o adoram devem adorá -lo em espírito e em verdade.",
+      "html": "<strong>Deus</strong> é <strong>Espírito</strong>, e os que o adoram devem adorá -lo em espírito e em verdade."
     },
     "32": {
       "reference": "Atos 16:31",
-      "text": "E eles lhe disseram: Crê no Senhor Jesus Cristo, e serás salvo, tu e a tua casa."
+      "text": "E eles lhe disseram: Crê no Senhor Jesus Cristo, e serás salvo, tu e a tua casa.",
+      "html": "E eles lhe disseram: Crê no <em>Senhor</em> <em>Jesus</em> Cristo, e serás salvo, tu e a tua casa."
     },
     "33": {
       "reference": "Atos 1:8",
-      "text": "Mas vós recebereis poder do Espírito Santo, que virá sobre vós; e vós sereis minhas testemunhas, tanto em Jerusalém como em toda a Judeia, e Samaria, e até ao último lugar da terra."
+      "text": "Mas vós recebereis poder do Espírito Santo, que virá sobre vós; e vós sereis minhas testemunhas, tanto em Jerusalém como em toda a Judeia, e Samaria, e até ao último lugar da terra.",
+      "html": "Mas vós recebereis <em>poder</em> do <em>Espírito</em> Santo, que virá sobre vós; e vós sereis minhas testemunhas, tanto em Jerusalém como em toda a Judeia, e Samaria, e até ao último lugar da terra."
     },
     "34": {
       "reference": "Mateus 7:21",
-      "text": "Não é qualquer um que me diz: “Senhor, Senhor” que entrará no Reino dos céus; mas sim aquele que faz a vontade do meu Pai que está nos céus."
+      "text": "Não é qualquer um que me diz: “Senhor, Senhor” que entrará no Reino dos céus; mas sim aquele que faz a vontade do meu Pai que está nos céus.",
+      "html": "Não é qualquer um que me diz: “<em>Senhor</em>, <em>Senhor</em>” que entrará no Reino dos céus; mas sim aquele que faz a vontade do meu Pai que está nos céus."
     },
     "35": {
       "reference": "1 João 4:7",
-      "text": "Amados, nos amemos uns aos outros; porque o amor é de Deus, e todo aquele que ama é nascido de Deus e conhece a Deus."
+      "text": "Amados, nos amemos uns aos outros; porque o amor é de Deus, e todo aquele que ama é nascido de Deus e conhece a Deus.",
+      "html": "Amados, nos amemos uns aos outros; porque o <strong>amor</strong> é de <strong>Deus</strong>, e todo aquele que ama é nascido de Deus e conhece a Deus."
     },
     "36": {
       "reference": "Mateus 11:28",
@@ -148,7 +174,8 @@
     },
     "37": {
       "reference": "Hebreus 10:24",
-      "text": "e sejamos atenciosos uns para com os outros, a fim de incentivar o amor e as boas obras;"
+      "text": "e sejamos atenciosos uns para com os outros, a fim de incentivar o amor e as boas obras;",
+      "html": "e sejamos atenciosos uns para com os outros, a fim de incentivar o <strong>amor</strong> e as boas obras;"
     },
     "38": {
       "reference": "Mateus 7:8",
@@ -156,15 +183,18 @@
     },
     "39": {
       "reference": "João 1:4",
-      "text": "Nela estava a vida, e a vida era a luz dos seres humanos."
+      "text": "Nela estava a vida, e a vida era a luz dos seres humanos.",
+      "html": "Nela estava a <em>vida</em>, e a <em>vida</em> era a luz dos seres humanos."
     },
     "40": {
       "reference": "Mateus 28:18",
-      "text": "Jesus se aproximou deles, e lhes falou: Todo o poder me é dado no céu e na terra."
+      "text": "Jesus se aproximou deles, e lhes falou: Todo o poder me é dado no céu e na terra.",
+      "html": "<strong>Jesus</strong> se aproximou deles, e lhes falou: Todo o <strong>poder</strong> me é dado no céu e na terra."
     },
     "41": {
       "reference": "João 10:30",
-      "text": "Eu e o Pai somos um."
+      "text": "Eu e o Pai somos um.",
+      "html": "Eu e o <strong>Pai</strong> somos um."
     },
     "42": {
       "reference": "Atos 2:42",
@@ -172,39 +202,48 @@
     },
     "43": {
       "reference": "Efésios 2:8",
-      "text": "Porque pela graça sois salvos, por meio da fé; e isto não vem de vós; é dom de Deus;"
+      "text": "Porque pela graça sois salvos, por meio da fé; e isto não vem de vós; é dom de Deus;",
+      "html": "Porque pela <strong>graça</strong> sois salvos, por meio da fé; e isto não vem de vós; é dom de <strong>Deus</strong>;"
     },
     "44": {
       "reference": "João 5:24",
-      "text": "Em verdade, em verdade vos digo, que quem ouve minha palavra, e crê ao que me enviou, tem vida eterna, e não virá em condenação, mas passou da morte para a vida."
+      "text": "Em verdade, em verdade vos digo, que quem ouve minha palavra, e crê ao que me enviou, tem vida eterna, e não virá em condenação, mas passou da morte para a vida.",
+      "html": "Em <strong>verdade</strong>, em <strong>verdade</strong> vos digo, que quem ouve minha palavra, e crê ao que me enviou, tem vida eterna, e não virá em condenação, mas passou da morte para a vida."
     },
     "45": {
       "reference": "Hebreus 11:6",
-      "text": "Ora, sem fé é impossível agradar a Deus. Pois é necessário que aquele que se aproxima de Deus creia que ele existe, e que ele é recompensador dos que o buscam."
+      "text": "Ora, sem fé é impossível agradar a Deus. Pois é necessário que aquele que se aproxima de Deus creia que ele existe, e que ele é recompensador dos que o buscam.",
+      "html": "Ora, sem fé é impossível agradar a <strong>Deus</strong>. Pois é necessário que aquele que se aproxima de <strong>Deus</strong> creia que ele existe, e que ele é recompensador dos que o buscam."
     },
     "46": {
       "reference": "João 5:19",
-      "text": "Respondeu pois Jesus, e disse-lhes: Em verdade, em verdade vos digo, que não pode o Filho fazer coisa alguma de si mesmo, a não ser aquilo que ele veja o Pai fazer; porque todas as coisas que ele faz, semelhantemente o Filho também as faz."
+      "text": "Respondeu pois Jesus, e disse-lhes: Em verdade, em verdade vos digo, que não pode o Filho fazer coisa alguma de si mesmo, a não ser aquilo que ele veja o Pai fazer; porque todas as coisas que ele faz, semelhantemente o Filho também as faz.",
+      "html": "Respondeu pois <strong>Jesus</strong>, e disse-lhes: Em <strong>verdade</strong>, em verdade vos digo, que não pode o Filho fazer coisa alguma de si mesmo, a não ser aquilo que ele veja o Pai fazer; porque todas as coisas que ele faz, semelhantemente o Filho também as faz."
     },
     "47": {
       "reference": "Atos 20:28",
-      "text": "Portanto prestai atenção por vós mesmos, e por todo o rebanho sobre os quais o Espírito Santo tem vos posto como supervisores, para apascentardes a igreja de Deus, a qual ele adquiriu por meio de seu próprio sangue."
+      "text": "Portanto prestai atenção por vós mesmos, e por todo o rebanho sobre os quais o Espírito Santo tem vos posto como supervisores, para apascentardes a igreja de Deus, a qual ele adquiriu por meio de seu próprio sangue.",
+      "html": "Portanto prestai atenção por vós mesmos, e por todo o rebanho sobre os quais o <strong>Espírito</strong> <strong>Santo</strong> tem vos posto como supervisores, para apascentardes a igreja de Deus, a qual ele adquiriu por meio de seu próprio sangue."
     },
     "48": {
       "reference": "Efésios 1:7",
-      "text": "Nele temos a libertação pelo seu sangue, o perdão dos pecados, conforme as riquezas da sua graça,"
+      "text": "Nele temos a libertação pelo seu sangue, o perdão dos pecados, conforme as riquezas da sua graça,",
+      "html": "Nele temos a libertação pelo seu sangue, o <em>perdão</em> dos pecados, conforme as riquezas da sua <em>graça</em>,"
     },
     "49": {
       "reference": "Romanos 1:16",
-      "text": "Porque não me envergonho do Evangelho de Cristo, pois é o poder de Deus para a salvação de todo aquele que crê, primeiramente do judeu, e também do grego."
+      "text": "Porque não me envergonho do Evangelho de Cristo, pois é o poder de Deus para a salvação de todo aquele que crê, primeiramente do judeu, e também do grego.",
+      "html": "Porque não me envergonho do Evangelho de <strong>Cristo</strong>, pois é o <strong>poder</strong> de Deus para a salvação de todo aquele que crê, primeiramente do judeu, e também do grego."
     },
     "50": {
       "reference": "João 14:6",
-      "text": "Jesus lhe disse: Eu sou o caminho, e a verdade, e a vida. Ninguém vem ao Pai, a não ser por mim."
+      "text": "Jesus lhe disse: Eu sou o caminho, e a verdade, e a vida. Ninguém vem ao Pai, a não ser por mim.",
+      "html": "<em>Jesus</em> lhe disse: Eu sou o caminho, e a <em>verdade</em>, e a vida. Ninguém vem ao Pai, a não ser por mim."
     },
     "51": {
       "reference": "João 13:1",
-      "text": "E antes da festa da páscoa, sabendo Jesus que sua hora já era vinda, para que deste mundo passasse para o Pai, havendo amado aos seus, que estavam no mundo, até o fim os amou."
+      "text": "E antes da festa da páscoa, sabendo Jesus que sua hora já era vinda, para que deste mundo passasse para o Pai, havendo amado aos seus, que estavam no mundo, até o fim os amou.",
+      "html": "E antes da festa da páscoa, sabendo <strong>Jesus</strong> que sua hora já era vinda, para que deste mundo passasse para o <strong>Pai</strong>, havendo amado aos seus, que estavam no mundo, até o fim os amou."
     },
     "52": {
       "reference": "João 15:5",
@@ -212,39 +251,48 @@
     },
     "53": {
       "reference": "Hebreus 4:12",
-      "text": "Porque a palavra de Deus é viva e eficaz, e mais afiada do que toda espada de dois gumes, e que penetra até a divisão da alma e do espírito, das juntas e das medulas, e é apta para julgar os pensamentos e intenções do coração."
+      "text": "Porque a palavra de Deus é viva e eficaz, e mais afiada do que toda espada de dois gumes, e que penetra até a divisão da alma e do espírito, das juntas e das medulas, e é apta para julgar os pensamentos e intenções do coração.",
+      "html": "Porque a palavra de <strong>Deus</strong> é viva e eficaz, e mais afiada do que toda espada de dois gumes, e que penetra até a divisão da alma e do <strong>espírito</strong>, das juntas e das medulas, e é apta para julgar os pensamentos e intenções do coração."
     },
     "54": {
       "reference": "João 8:32",
-      "text": "E conhecereis a verdade, e a verdade vos libertará."
+      "text": "E conhecereis a verdade, e a verdade vos libertará.",
+      "html": "E conhecereis a <strong>verdade</strong>, e a <strong>verdade</strong> vos libertará."
     },
     "55": {
       "reference": "Miqueias 6:8",
-      "text": "Ele já declarou a ti, ó ser humano, o que é bom; e que mais o SENHOR pede de ti, a não ser fazer o que é justo, amar a bondade, e andar humildemente com teu Deus?"
+      "text": "Ele já declarou a ti, ó ser humano, o que é bom; e que mais o SENHOR pede de ti, a não ser fazer o que é justo, amar a bondade, e andar humildemente com teu Deus?",
+      "html": "Ele já declarou a ti, ó ser humano, o que é bom; e que mais o <strong>SENHOR</strong> pede de ti, a não ser fazer o que é justo, amar a bondade, e andar humildemente com teu <strong>Deus</strong>?"
     },
     "56": {
       "reference": "João 4:23",
-      "text": "Porém a hora vem, e agora é, quando os verdadeiros adoradores adorarão ao Pai em espírito e em verdade; porque também o Pai busca a tais que o adorem."
+      "text": "Porém a hora vem, e agora é, quando os verdadeiros adoradores adorarão ao Pai em espírito e em verdade; porque também o Pai busca a tais que o adorem.",
+      "html": "Porém a hora vem, e agora é, quando os verdadeiros adoradores adorarão ao <strong>Pai</strong> em <strong>espírito</strong> e em verdade; porque também o Pai busca a tais que o adorem."
     },
     "57": {
       "reference": "Filipenses 1:6",
-      "text": "E disto tenho certeza: aquele que começou a boa obra em vós irá completá-la até o dia de Jesus Cristo."
+      "text": "E disto tenho certeza: aquele que começou a boa obra em vós irá completá-la até o dia de Jesus Cristo.",
+      "html": "E disto tenho certeza: aquele que começou a boa obra em vós irá completá-la até o dia de <strong>Jesus</strong> <strong>Cristo</strong>."
     },
     "58": {
       "reference": "Romanos 8:28",
-      "text": "E sabemos que todas as coisas juntamente contribuem para o bem daqueles que amam a Deus, dos que são chamados segundo o seu propósito."
+      "text": "E sabemos que todas as coisas juntamente contribuem para o bem daqueles que amam a Deus, dos que são chamados segundo o seu propósito.",
+      "html": "E sabemos que todas as coisas juntamente contribuem para o bem daqueles que amam a <strong>Deus</strong>, dos que são chamados segundo o seu propósito."
     },
     "59": {
       "reference": "João 1:7",
-      "text": "Este veio por testemunho, para que testemunhasse da Luz, para que todos por ele cressem."
+      "text": "Este veio por testemunho, para que testemunhasse da Luz, para que todos por ele cressem.",
+      "html": "Este veio por testemunho, para que testemunhasse da <strong>Luz</strong>, para que todos por ele cressem."
     },
     "60": {
       "reference": "Gênesis 1:3",
-      "text": "E disse Deus: Haja luz; e houve luz."
+      "text": "E disse Deus: Haja luz; e houve luz.",
+      "html": "E disse <strong>Deus</strong>: Haja <strong>luz</strong>; e houve luz."
     },
     "61": {
       "reference": "2 Coríntios 5:17",
-      "text": "Portanto, se alguém está em Cristo, uma nova criatura é; as coisas velhas já passaram, eis que tudo se fez novo."
+      "text": "Portanto, se alguém está em Cristo, uma nova criatura é; as coisas velhas já passaram, eis que tudo se fez novo.",
+      "html": "Portanto, se alguém está em <strong>Cristo</strong>, uma nova criatura é; as coisas velhas já passaram, eis que tudo se fez novo."
     },
     "62": {
       "reference": "Hebreus 12:1",
@@ -252,23 +300,28 @@
     },
     "63": {
       "reference": "João 10:11",
-      "text": "Eu sou o bom Pastor; o bom Pastor dá sua vida pelas ovelhas."
+      "text": "Eu sou o bom Pastor; o bom Pastor dá sua vida pelas ovelhas.",
+      "html": "Eu sou o bom <strong>Pastor</strong>; o bom <strong>Pastor</strong> dá sua vida pelas ovelhas."
     },
     "64": {
       "reference": "Tito 2:11",
-      "text": "Porque a graça salvadora de Deus se manifestou a todos os homens."
+      "text": "Porque a graça salvadora de Deus se manifestou a todos os homens.",
+      "html": "Porque a <strong>graça</strong> salvadora de <strong>Deus</strong> se manifestou a todos os homens."
     },
     "65": {
       "reference": "João 1:14",
-      "text": "E aquela Palavra se fez carne, e habitou entre nós; (e vimos sua glória, como glória do unigênito do Pai) cheio de graça e de verdade."
+      "text": "E aquela Palavra se fez carne, e habitou entre nós; (e vimos sua glória, como glória do unigênito do Pai) cheio de graça e de verdade.",
+      "html": "E aquela Palavra se fez carne, e habitou entre nós; (e vimos sua <strong>glória</strong>, como <strong>glória</strong> do unigênito do Pai) cheio de graça e de verdade."
     },
     "66": {
       "reference": "Mateus 5:14",
-      "text": "Vós sois a luz do mundo; não se pode esconder uma cidade fundada sobre o monte;"
+      "text": "Vós sois a luz do mundo; não se pode esconder uma cidade fundada sobre o monte;",
+      "html": "Vós sois a <strong>luz</strong> do mundo; não se pode esconder uma cidade fundada sobre o monte;"
     },
     "67": {
       "reference": "João 10:10",
-      "text": "O ladrão não vem, senão para roubar, matar, e destruir; eu vim para que tenham vida, e a tenham em abundância."
+      "text": "O ladrão não vem, senão para roubar, matar, e destruir; eu vim para que tenham vida, e a tenham em abundância.",
+      "html": "O ladrão não vem, senão para roubar, matar, e destruir; eu vim para que tenham <strong>vida</strong>, e a tenham em abundância."
     },
     "68": {
       "reference": "Romanos 8:29",
@@ -276,7 +329,8 @@
     },
     "69": {
       "reference": "Romanos 6:23",
-      "text": "porque o salário do pecado é a morte, mas o dom gratuito de Deus é a vida eterna em Cristo Jesus nosso Senhor."
+      "text": "porque o salário do pecado é a morte, mas o dom gratuito de Deus é a vida eterna em Cristo Jesus nosso Senhor.",
+      "html": "porque o salário do pecado é a morte, mas o dom gratuito de <strong>Deus</strong> é a <strong>vida</strong> eterna em Cristo Jesus nosso Senhor."
     },
     "70": {
       "reference": "1 João 1:9",
@@ -284,7 +338,8 @@
     },
     "71": {
       "reference": "Romanos 12:1",
-      "text": "Rogo-vos, pois, irmãos, pelas misericórdias de Deus, que apresenteis os vossos corpos como sacrifício vivo, santo e agradável a Deus, que é o vosso culto racional."
+      "text": "Rogo-vos, pois, irmãos, pelas misericórdias de Deus, que apresenteis os vossos corpos como sacrifício vivo, santo e agradável a Deus, que é o vosso culto racional.",
+      "html": "Rogo-vos, pois, irmãos, pelas misericórdias de <em>Deus</em>, que apresenteis os vossos corpos como sacrifício vivo, <em>santo</em> e agradável a Deus, que é o vosso culto racional."
     },
     "72": {
       "reference": "Colossenses 1:16",
@@ -292,19 +347,23 @@
     },
     "73": {
       "reference": "João 8:12",
-      "text": "Falou-lhes pois Jesus outra vez, dizendo: Eu sou a luz do mundo; quem me seguir não andará em trevas, mas terá luz de vida."
+      "text": "Falou-lhes pois Jesus outra vez, dizendo: Eu sou a luz do mundo; quem me seguir não andará em trevas, mas terá luz de vida.",
+      "html": "Falou-lhes pois <em>Jesus</em> outra vez, dizendo: Eu sou a <em>luz</em> do mundo; quem me seguir não andará em trevas, mas terá luz de vida."
     },
     "74": {
       "reference": "Romanos 8:14",
-      "text": "Pois todos quantos são guiados pelo Espírito de Deus são filhos de Deus."
+      "text": "Pois todos quantos são guiados pelo Espírito de Deus são filhos de Deus.",
+      "html": "Pois todos quantos são guiados pelo <strong>Espírito</strong> de <strong>Deus</strong> são filhos de Deus."
     },
     "75": {
       "reference": "Romanos 8:31",
-      "text": "Então, que diremos acerca dessas coisas? Se Deus é por nós, quem será contra nós?"
+      "text": "Então, que diremos acerca dessas coisas? Se Deus é por nós, quem será contra nós?",
+      "html": "Então, que diremos acerca dessas coisas? Se <strong>Deus</strong> é por nós, quem será contra nós?"
     },
     "76": {
       "reference": "João 15:1",
-      "text": "Eu sou a videira verdadeira, e meu Pai é o lavrador."
+      "text": "Eu sou a videira verdadeira, e meu Pai é o lavrador.",
+      "html": "Eu sou a videira verdadeira, e meu <strong>Pai</strong> é o lavrador."
     },
     "77": {
       "reference": "Tiago 5:16",
@@ -312,31 +371,38 @@
     },
     "78": {
       "reference": "1 Coríntios 15:3",
-      "text": "Porque primeiramente vos entreguei o que também recebi, que Cristo morreu por nossos pecados, segundo as Escrituras;"
+      "text": "Porque primeiramente vos entreguei o que também recebi, que Cristo morreu por nossos pecados, segundo as Escrituras;",
+      "html": "Porque primeiramente vos entreguei o que também recebi, que <strong>Cristo</strong> morreu por nossos pecados, segundo as Escrituras;"
     },
     "79": {
       "reference": "1 Pedro 2:9",
-      "text": "Mas vós sois a geração escolhida, o sacerdócio real, a nação santa, o povo adquirido; a fim de que anuncieis as virtudes daquele que vos chamou das trevas para a sua maravilhosa luz."
+      "text": "Mas vós sois a geração escolhida, o sacerdócio real, a nação santa, o povo adquirido; a fim de que anuncieis as virtudes daquele que vos chamou das trevas para a sua maravilhosa luz.",
+      "html": "Mas vós sois a geração escolhida, o sacerdócio real, a nação santa, o povo adquirido; a fim de que anuncieis as virtudes daquele que vos chamou das trevas para a sua maravilhosa <strong>luz</strong>."
     },
     "80": {
       "reference": "Mateus 28:19",
-      "text": "Portanto ide, fazei discípulos a todas as nações, batizando-os em nome do Pai, do Filho, e do Espírito Santo,"
+      "text": "Portanto ide, fazei discípulos a todas as nações, batizando-os em nome do Pai, do Filho, e do Espírito Santo,",
+      "html": "Portanto ide, fazei discípulos a todas as nações, batizando-os em nome do <strong>Pai</strong>, do Filho, e do <strong>Espírito</strong> Santo,"
     },
     "81": {
       "reference": "Salmos 119:105",
-      "text": "Nun:Tua palavra é lâmpada para meus pés e luz para meu caminho."
+      "text": "Nun:Tua palavra é lâmpada para meus pés e luz para meu caminho.",
+      "html": "Nun:Tua palavra é lâmpada para meus pés e <strong>luz</strong> para meu caminho."
     },
     "82": {
       "reference": "João 14:26",
-      "text": "Mas aquele Consolador, o Espírito Santo, ao qual o Pai enviará em meu nome, esse vos ensinará tudo, e tudo quanto tenho dito vós, ele vos fará lembrar."
+      "text": "Mas aquele Consolador, o Espírito Santo, ao qual o Pai enviará em meu nome, esse vos ensinará tudo, e tudo quanto tenho dito vós, ele vos fará lembrar.",
+      "html": "Mas aquele Consolador, o <strong>Espírito</strong> <strong>Santo</strong>, ao qual o Pai enviará em meu nome, esse vos ensinará tudo, e tudo quanto tenho dito vós, ele vos fará lembrar."
     },
     "83": {
       "reference": "Efésios 6:10",
-      "text": "Por fim, meus irmãos, fortalecei-vos no Senhor e na força do seu poder."
+      "text": "Por fim, meus irmãos, fortalecei-vos no Senhor e na força do seu poder.",
+      "html": "Por fim, meus irmãos, fortalecei-vos no <strong>Senhor</strong> e na <strong>força</strong> do seu poder."
     },
     "84": {
       "reference": "João 17:17",
-      "text": "Santifica-os em tua verdade; tua palavra é a verdade."
+      "text": "Santifica-os em tua verdade; tua palavra é a verdade.",
+      "html": "Santifica-os em tua <strong>verdade</strong>; tua palavra é a <strong>verdade</strong>."
     },
     "85": {
       "reference": "Apocalipse 3:20",
@@ -344,31 +410,38 @@
     },
     "86": {
       "reference": "Colossenses 3:1",
-      "text": "Portanto, se fostes ressuscitados com Cristo, buscai as coisas de cima, onde Cristo está sentado à direita de Deus."
+      "text": "Portanto, se fostes ressuscitados com Cristo, buscai as coisas de cima, onde Cristo está sentado à direita de Deus.",
+      "html": "Portanto, se fostes ressuscitados com <strong>Cristo</strong>, buscai as coisas de cima, onde <strong>Cristo</strong> está sentado à direita de Deus."
     },
     "87": {
       "reference": "João 1:5",
-      "text": "E a luz brilha nas trevas; e as trevas não a compreenderam."
+      "text": "E a luz brilha nas trevas; e as trevas não a compreenderam.",
+      "html": "E a <strong>luz</strong> brilha nas trevas; e as trevas não a compreenderam."
     },
     "88": {
       "reference": "1 Pedro 2:24",
-      "text": "Ele levou nossos pecados em seu próprio corpo sobre o madeiro; para que nós, estando mortos para os pecados, vivamos para a justiça. Pela ferida dele fostes sarados."
+      "text": "Ele levou nossos pecados em seu próprio corpo sobre o madeiro; para que nós, estando mortos para os pecados, vivamos para a justiça. Pela ferida dele fostes sarados.",
+      "html": "Ele levou nossos pecados em seu próprio corpo sobre o madeiro; para que nós, estando mortos para os pecados, vivamos para a <strong>justiça</strong>. Pela ferida dele fostes sarados."
     },
     "89": {
       "reference": "Gênesis 2:7",
-      "text": "Formou, pois, o SENHOR Deus ao homem do pó da terra, e assoprou em seu nariz sopro de vida; e foi o homem em alma vivente."
+      "text": "Formou, pois, o SENHOR Deus ao homem do pó da terra, e assoprou em seu nariz sopro de vida; e foi o homem em alma vivente.",
+      "html": "Formou, pois, o <strong>SENHOR</strong> <strong>Deus</strong> ao homem do pó da terra, e assoprou em seu nariz sopro de vida; e foi o homem em alma vivente."
     },
     "90": {
       "reference": "Gênesis 1:1",
-      "text": "No princípio criou Deus os céus e a terra."
+      "text": "No princípio criou Deus os céus e a terra.",
+      "html": "No princípio criou <em>Deus</em> os céus e a terra."
     },
     "91": {
       "reference": "Colossenses 3:16",
-      "text": "A palavra de Cristo habite abundantemente em vós com toda sabedoria, ensinando-vos e advertindo-vos uns aos outros; e cantai ao Senhor com salmos, hinos, e cânticos espirituais, com graça no vosso coração."
+      "text": "A palavra de Cristo habite abundantemente em vós com toda sabedoria, ensinando-vos e advertindo-vos uns aos outros; e cantai ao Senhor com salmos, hinos, e cânticos espirituais, com graça no vosso coração.",
+      "html": "A palavra de <strong>Cristo</strong> habite abundantemente em vós com toda <strong>sabedoria</strong>, ensinando-vos e advertindo-vos uns aos outros; e cantai ao Senhor com salmos, hinos, e cânticos espirituais, com graça no vosso coração."
     },
     "92": {
       "reference": "Filipenses 4:6",
-      "text": "Não estejais ansiosos por coisa alguma; mas em tudo, por meio de orações e súplicas com ações de gratidão, sejam os vossos pedidos conhecidos por Deus;"
+      "text": "Não estejais ansiosos por coisa alguma; mas em tudo, por meio de orações e súplicas com ações de gratidão, sejam os vossos pedidos conhecidos por Deus;",
+      "html": "Não estejais ansiosos por coisa alguma; mas em tudo, por meio de orações e súplicas com ações de gratidão, sejam os vossos pedidos conhecidos por <strong>Deus</strong>;"
     },
     "93": {
       "reference": "João 14:15",
@@ -380,23 +453,28 @@
     },
     "95": {
       "reference": "João 14:2",
-      "text": "Na casa de meu Pai há muitas moradas; senão, eu vos diria; vou para vos preparar lugar."
+      "text": "Na casa de meu Pai há muitas moradas; senão, eu vos diria; vou para vos preparar lugar.",
+      "html": "Na casa de meu <strong>Pai</strong> há muitas moradas; senão, eu vos diria; vou para vos preparar lugar."
     },
     "96": {
       "reference": "1 Pedro 3:15",
-      "text": "Mas santificai a Deus como Senhor em vossos corações; e estai sempre preparados para responder com mansidão e respeito a todo aquele que vos pedir a razão da esperança que há em vós,"
+      "text": "Mas santificai a Deus como Senhor em vossos corações; e estai sempre preparados para responder com mansidão e respeito a todo aquele que vos pedir a razão da esperança que há em vós,",
+      "html": "Mas santificai a <strong>Deus</strong> como <strong>Senhor</strong> em vossos corações; e estai sempre preparados para responder com mansidão e respeito a todo aquele que vos pedir a razão da esperança que há em vós,"
     },
     "97": {
       "reference": "Tito 3:5",
-      "text": "Não pelas obras de justiça que nós tivéssemos feito, mas sim segundo sua misericórdia, ele nos salvou pelo banho do novo nascimento, e da renovação do Espírito Santo;"
+      "text": "Não pelas obras de justiça que nós tivéssemos feito, mas sim segundo sua misericórdia, ele nos salvou pelo banho do novo nascimento, e da renovação do Espírito Santo;",
+      "html": "Não pelas obras de <strong>justiça</strong> que nós tivéssemos feito, mas sim segundo sua <strong>misericórdia</strong>, ele nos salvou pelo banho do novo nascimento, e da renovação do Espírito Santo;"
     },
     "98": {
       "reference": "Atos 2:4",
-      "text": "E eles foram todos cheios do Espírito Santo, e começaram a falar em outras línguas, conforme o Espírito lhes dava a discursarem."
+      "text": "E eles foram todos cheios do Espírito Santo, e começaram a falar em outras línguas, conforme o Espírito lhes dava a discursarem.",
+      "html": "E eles foram todos cheios do <strong>Espírito</strong> <strong>Santo</strong>, e começaram a falar em outras línguas, conforme o Espírito lhes dava a discursarem."
     },
     "99": {
       "reference": "Lucas 11:1",
-      "text": "E aconteceu que ele estava orando em um certo lugar. Quando terminou, lhe disse um de seus discípulos: Senhor, ensina-nos a orar, como João também ensinou a seus discípulos."
+      "text": "E aconteceu que ele estava orando em um certo lugar. Quando terminou, lhe disse um de seus discípulos: Senhor, ensina-nos a orar, como João também ensinou a seus discípulos.",
+      "html": "E aconteceu que ele estava orando em um certo lugar. Quando terminou, lhe disse um de seus discípulos: <strong>Senhor</strong>, ensina-nos a orar, como João também ensinou a seus discípulos."
     },
     "100": {
       "reference": "Efésios 4:11",
@@ -408,59 +486,73 @@
     },
     "102": {
       "reference": "1 Pedro 3:18",
-      "text": "Porque também Cristo sofreu uma vez pelos pecados, o justo pelos injustos; para que nos levasse a Deus. Ele estava, de fato, morto na carne, mas vivificado pelo Espírito,"
+      "text": "Porque também Cristo sofreu uma vez pelos pecados, o justo pelos injustos; para que nos levasse a Deus. Ele estava, de fato, morto na carne, mas vivificado pelo Espírito,",
+      "html": "Porque também <strong>Cristo</strong> sofreu uma vez pelos pecados, o justo pelos injustos; para que nos levasse a <strong>Deus</strong>. Ele estava, de fato, morto na carne, mas vivificado pelo Espírito,"
     },
     "103": {
       "reference": "Atos 4:12",
-      "text": "E em nenhum outro há salvação; porque nenhum outro nome há abaixo do céu, dado entre os seres humanos, em quem devemos ser salvos."
+      "text": "E em nenhum outro há salvação; porque nenhum outro nome há abaixo do céu, dado entre os seres humanos, em quem devemos ser salvos.",
+      "html": "E em nenhum outro há <strong>salvação</strong>; porque nenhum outro nome há abaixo do céu, dado entre os seres humanos, em quem devemos ser salvos."
     },
     "104": {
       "reference": "2 Pedro 1:21",
-      "text": "Porque a profecia jamais foi produzida pela vontade humana, mas os santos homens de Deus falaram conduzidos pelo Espírito Santo."
+      "text": "Porque a profecia jamais foi produzida pela vontade humana, mas os santos homens de Deus falaram conduzidos pelo Espírito Santo.",
+      "html": "Porque a profecia jamais foi produzida pela vontade humana, mas os santos homens de <strong>Deus</strong> falaram conduzidos pelo <strong>Espírito</strong> Santo."
     },
     "105": {
       "reference": "João 14:1",
-      "text": "Não se perturbe vosso coração; credes em Deus, crede também em mim."
+      "text": "Não se perturbe vosso coração; credes em Deus, crede também em mim.",
+      "html": "Não se perturbe vosso <strong>coração</strong>; credes em <strong>Deus</strong>, crede também em mim."
     },
     "106": {
       "reference": "Tito 2:13",
-      "text": "Aguardando a bem-aventurada esperança e o aparecimento da glória do grande Deus e nosso Salvador Jesus Cristo;"
+      "text": "Aguardando a bem-aventurada esperança e o aparecimento da glória do grande Deus e nosso Salvador Jesus Cristo;",
+      "html": "Aguardando a bem-aventurada <em>esperança</em> e o aparecimento da <em>glória</em> do grande Deus e nosso Salvador Jesus Cristo;"
     },
     "107": {
       "reference": "Gálatas 5:22-23",
-      "text": "Mas o fruto do Espírito é: amor, alegria, paz, paciência, benignidade, bondade, fidelidade, mansidão, domínio próprio. Contra essas coisas não há lei."
+      "text": "Mas o fruto do Espírito é: amor, alegria, paz, paciência, benignidade, bondade, fidelidade, mansidão, domínio próprio. Contra essas coisas não há lei.",
+      "html": "Mas o fruto do <em>Espírito</em> é: <em>amor</em>, alegria, paz, paciência, benignidade, bondade, fidelidade, mansidão, domínio próprio. Contra essas coisas não há lei."
     },
     "108": {
       "reference": "Romanos 10:13",
-      "text": "Pois: “Todo aquele que invocar o nome do Senhor será salvo.” Joel 2:32"
+      "text": "Pois: “Todo aquele que invocar o nome do Senhor será salvo.” Joel 2:32",
+      "html": "Pois: “Todo aquele que invocar o nome do <strong>Senhor</strong> será salvo.” Joel 2:32"
     },
     "109": {
       "reference": "Romanos 6:4",
-      "text": "Por isso, estamos sepultados com ele pelo batismo na morte; para que, assim como Cristo ressuscitou dos mortos para a glória do Pai, assim também nós andemos em novidade de vida."
+      "text": "Por isso, estamos sepultados com ele pelo batismo na morte; para que, assim como Cristo ressuscitou dos mortos para a glória do Pai, assim também nós andemos em novidade de vida.",
+      "html": "Por isso, estamos sepultados com ele pelo batismo na morte; para que, assim como <strong>Cristo</strong> ressuscitou dos mortos para a <strong>glória</strong> do Pai, assim também nós andemos em novidade de vida."
     },
     "110": {
       "reference": "João 16:13",
-      "text": "Porém quando vier aquele Espírito de verdade, ele vos guiará em toda verdade. Porque de si mesmo não falará; mas falará tudo o que ouvir; E ele vos anunciará as coisas que virão."
+      "text": "Porém quando vier aquele Espírito de verdade, ele vos guiará em toda verdade. Porque de si mesmo não falará; mas falará tudo o que ouvir; E ele vos anunciará as coisas que virão.",
+      "html": "Porém quando vier aquele <strong>Espírito</strong> de <strong>verdade</strong>, ele vos guiará em toda verdade. Porque de si mesmo não falará; mas falará tudo o que ouvir; E ele vos anunciará as coisas que virão."
     },
     "111": {
       "reference": "Romanos 13:1",
-      "text": "Toda pessoa esteja sujeita às autoridades superiores, porque não há autoridade que não seja da parte de Deus; e as autoridades que existem são ordenadas por Deus."
+      "text": "Toda pessoa esteja sujeita às autoridades superiores, porque não há autoridade que não seja da parte de Deus; e as autoridades que existem são ordenadas por Deus.",
+      "html": "Toda pessoa esteja sujeita às autoridades superiores, porque não há autoridade que não seja da parte de <strong>Deus</strong>; e as autoridades que existem são ordenadas por <strong>Deus</strong>."
     },
     "112": {
       "reference": "Gálatas 5:1",
-      "text": "Estai, pois, firmes na liberdade com que Cristo nos libertou, e não volteis a vos prender com o jugo da escravidão."
+      "text": "Estai, pois, firmes na liberdade com que Cristo nos libertou, e não volteis a vos prender com o jugo da escravidão.",
+      "html": "Estai, pois, firmes na liberdade com que <strong>Cristo</strong> nos libertou, e não volteis a vos prender com o jugo da escravidão."
     },
     "113": {
       "reference": "Colossenses 3:12",
-      "text": "Por isso, como escolhidos de Deus, santos e amados, revesti-vos de sentimentos de misericórdia, bondade, humildade, mansidão, e paciência."
+      "text": "Por isso, como escolhidos de Deus, santos e amados, revesti-vos de sentimentos de misericórdia, bondade, humildade, mansidão, e paciência.",
+      "html": "Por isso, como escolhidos de <strong>Deus</strong>, santos e amados, revesti-vos de sentimentos de <strong>misericórdia</strong>, bondade, humildade, mansidão, e paciência."
     },
     "114": {
       "reference": "Atos 2:38",
-      "text": "E Pedro lhes disse: Arrependei-vos, e batize-se cada um de vós no nome de Jesus Cristo, para perdão dos pecados; e vós recebereis o dom do Espírito Santo."
+      "text": "E Pedro lhes disse: Arrependei-vos, e batize-se cada um de vós no nome de Jesus Cristo, para perdão dos pecados; e vós recebereis o dom do Espírito Santo.",
+      "html": "E Pedro lhes disse: Arrependei-vos, e batize-se cada um de vós no nome de <strong>Jesus</strong> <strong>Cristo</strong>, para perdão dos pecados; e vós recebereis o dom do Espírito Santo."
     },
     "115": {
       "reference": "João 8:31",
-      "text": "Dizia, pois, Jesus aos judeus que criam nele: Se vós permanecerdes em minha palavra, verdadeiramente sereis meus discípulos."
+      "text": "Dizia, pois, Jesus aos judeus que criam nele: Se vós permanecerdes em minha palavra, verdadeiramente sereis meus discípulos.",
+      "html": "Dizia, pois, <strong>Jesus</strong> aos judeus que criam nele: Se vós permanecerdes em minha palavra, verdadeiramente sereis meus discípulos."
     },
     "116": {
       "reference": "Gálatas 5:14",
@@ -468,7 +560,8 @@
     },
     "117": {
       "reference": "Romanos 5:8",
-      "text": "Mas Deus prova o seu amor por nós através de Cristo haver morrido por nós, quando ainda éramos pecadores."
+      "text": "Mas Deus prova o seu amor por nós através de Cristo haver morrido por nós, quando ainda éramos pecadores.",
+      "html": "Mas <em>Deus</em> prova o seu <em>amor</em> por nós através de Cristo haver morrido por nós, quando ainda éramos pecadores."
     },
     "118": {
       "reference": "Mateus 7:7",
@@ -476,35 +569,43 @@
     },
     "119": {
       "reference": "2 Timóteo 2:15",
-      "text": "Procura apresentar-te aprovado a Deuscomo um trabalhador que não tem de que se envergonhar, que usa bem a palavra da verdade."
+      "text": "Procura apresentar-te aprovado a Deuscomo um trabalhador que não tem de que se envergonhar, que usa bem a palavra da verdade.",
+      "html": "Procura apresentar-te aprovado a Deuscomo um trabalhador que não tem de que se envergonhar, que usa bem a palavra da <strong>verdade</strong>."
     },
     "120": {
       "reference": "Gálatas 3:26",
-      "text": "pois todos vós sois filhos de Deus por meio da fé em Cristo Jesus;"
+      "text": "pois todos vós sois filhos de Deus por meio da fé em Cristo Jesus;",
+      "html": "pois todos vós sois filhos de <strong>Deus</strong> por meio da fé em <strong>Cristo</strong> Jesus;"
     },
     "121": {
       "reference": "Gênesis 1:11",
-      "text": "E disse Deus: Produza a terra erva verde, erva que dê semente; árvore de fruto que dê fruto segundo a sua espécie, que sua semente esteja nela, sobre a terra: e foi assim."
+      "text": "E disse Deus: Produza a terra erva verde, erva que dê semente; árvore de fruto que dê fruto segundo a sua espécie, que sua semente esteja nela, sobre a terra: e foi assim.",
+      "html": "E disse <strong>Deus</strong>: Produza a terra erva verde, erva que dê semente; árvore de fruto que dê fruto segundo a sua espécie, que sua semente esteja nela, sobre a terra: e foi assim."
     },
     "122": {
       "reference": "1 Timóteo 2:5",
-      "text": "Pois há um só Deus, e um só Mediador entre Deus e os seres humanos: o humano Cristo Jesus."
+      "text": "Pois há um só Deus, e um só Mediador entre Deus e os seres humanos: o humano Cristo Jesus.",
+      "html": "Pois há um só <strong>Deus</strong>, e um só Mediador entre <strong>Deus</strong> e os seres humanos: o humano Cristo Jesus."
     },
     "123": {
       "reference": "Mateus 5:7",
-      "text": "Benditos são os misericordiosos, porque eles alcançarão misericórdia."
+      "text": "Benditos são os misericordiosos, porque eles alcançarão misericórdia.",
+      "html": "Benditos são os misericordiosos, porque eles alcançarão <em>misericórdia</em>."
     },
     "124": {
       "reference": "Mateus 5:16",
-      "text": "Assim brilhe vossa luz diante das pessoas, para que vejam vossas boas obras, e glorifiquem ao vosso Pai, que está nos céus."
+      "text": "Assim brilhe vossa luz diante das pessoas, para que vejam vossas boas obras, e glorifiquem ao vosso Pai, que está nos céus.",
+      "html": "Assim brilhe vossa <em>luz</em> diante das pessoas, para que vejam vossas boas obras, e glorifiquem ao vosso <em>Pai</em>, que está nos céus."
     },
     "125": {
       "reference": "João 20:19",
-      "text": "Vinda pois já a tarde, o primeiro dia da semana, e fechadas as portas onde os Discípulos, por medo dos judeus, tinham se reunido, veio Jesus, e pôs-se no meio deles,e disse-lhes: Tenhais paz!"
+      "text": "Vinda pois já a tarde, o primeiro dia da semana, e fechadas as portas onde os Discípulos, por medo dos judeus, tinham se reunido, veio Jesus, e pôs-se no meio deles,e disse-lhes: Tenhais paz!",
+      "html": "Vinda pois já a tarde, o primeiro dia da semana, e fechadas as portas onde os Discípulos, por medo dos judeus, tinham se reunido, veio <em>Jesus</em>, e pôs-se no meio deles,e disse-lhes: Tenhais <em>paz</em>!"
     },
     "126": {
       "reference": "João 14:23",
-      "text": "Respondeu Jesus, e disse-lhe: Se alguém me ama, guardará minha palavra, e meu Pai o amará, e viremos a ele, e faremos morada com ele."
+      "text": "Respondeu Jesus, e disse-lhe: Se alguém me ama, guardará minha palavra, e meu Pai o amará, e viremos a ele, e faremos morada com ele.",
+      "html": "Respondeu <em>Jesus</em>, e disse-lhe: Se alguém me ama, guardará minha palavra, e meu <em>Pai</em> o amará, e viremos a ele, e faremos morada com ele."
     },
     "127": {
       "reference": "João 10:27",
@@ -512,35 +613,43 @@
     },
     "128": {
       "reference": "2 Pedro 3:9",
-      "text": "O Senhor não é tardio em sua promessa (como alguns a consideram tardia); mas ele é paciente para conosco, não querendo que alguns pereçam, mas sim que todos venham ao arrependimento."
+      "text": "O Senhor não é tardio em sua promessa (como alguns a consideram tardia); mas ele é paciente para conosco, não querendo que alguns pereçam, mas sim que todos venham ao arrependimento.",
+      "html": "O <strong>Senhor</strong> não é tardio em sua promessa (como alguns a consideram tardia); mas ele é paciente para conosco, não querendo que alguns pereçam, mas sim que todos venham ao arrependimento."
     },
     "129": {
       "reference": "João 1:29",
-      "text": "O dia seguinte viu João a Jesus vir a ele, e disse: Eis o Cordeiro de Deus, que tira o pecado do mundo."
+      "text": "O dia seguinte viu João a Jesus vir a ele, e disse: Eis o Cordeiro de Deus, que tira o pecado do mundo.",
+      "html": "O dia seguinte viu João a <strong>Jesus</strong> vir a ele, e disse: Eis o Cordeiro de <strong>Deus</strong>, que tira o pecado do mundo."
     },
     "130": {
       "reference": "1 João 1:7",
-      "text": "Porém, se andamos na luz, como ele está na luz, temos comunhão uns com os outros, e o sangue de Jesus Cristo, seu Filho, nos purifica de todo pecado."
+      "text": "Porém, se andamos na luz, como ele está na luz, temos comunhão uns com os outros, e o sangue de Jesus Cristo, seu Filho, nos purifica de todo pecado.",
+      "html": "Porém, se andamos na <em>luz</em>, como ele está na <em>luz</em>, temos comunhão uns com os outros, e o sangue de Jesus Cristo, seu Filho, nos purifica de todo pecado."
     },
     "131": {
       "reference": "João 17:3",
-      "text": "E esta é a vida eterna: que conheçam a ti, o único Deus verdadeiro, e a Jesus Cristo, a quem tens enviado."
+      "text": "E esta é a vida eterna: que conheçam a ti, o único Deus verdadeiro, e a Jesus Cristo, a quem tens enviado.",
+      "html": "E esta é a <strong>vida</strong> eterna: que conheçam a ti, o único <strong>Deus</strong> verdadeiro, e a Jesus Cristo, a quem tens enviado."
     },
     "132": {
       "reference": "Lucas 18:1",
-      "text": "E Jesus lhes disse também uma parábola sobre o dever de sempre orar, e nunca se cansar."
+      "text": "E Jesus lhes disse também uma parábola sobre o dever de sempre orar, e nunca se cansar.",
+      "html": "E <strong>Jesus</strong> lhes disse também uma parábola sobre o dever de sempre orar, e nunca se cansar."
     },
     "133": {
       "reference": "Hebreus 13:8",
-      "text": "Jesus Cristo é o mesmo ontem, hoje, e eternamente."
+      "text": "Jesus Cristo é o mesmo ontem, hoje, e eternamente.",
+      "html": "<strong>Jesus</strong> <strong>Cristo</strong> é o mesmo ontem, hoje, e eternamente."
     },
     "134": {
       "reference": "Mateus 22:37",
-      "text": "E Jesus lhe respondeu: Amarás ao Senhor teu Deus com todo o teu coração, com toda a tua alma, e com todo o teu entendimento: Deuteronômio 6:5"
+      "text": "E Jesus lhe respondeu: Amarás ao Senhor teu Deus com todo o teu coração, com toda a tua alma, e com todo o teu entendimento: Deuteronômio 6:5",
+      "html": "E <em>Jesus</em> lhe respondeu: Amarás ao <em>Senhor</em> teu Deus com todo o teu coração, com toda a tua alma, e com todo o teu entendimento: Deuteronômio 6:5"
     },
     "135": {
       "reference": "2 Coríntios 5:21",
-      "text": "Pois ele fez com que aquele que não conheceu pecado se tornasse pecado por nós; para que nós nele fôssemos feitos justiça de Deus."
+      "text": "Pois ele fez com que aquele que não conheceu pecado se tornasse pecado por nós; para que nós nele fôssemos feitos justiça de Deus.",
+      "html": "Pois ele fez com que aquele que não conheceu pecado se tornasse pecado por nós; para que nós nele fôssemos feitos <strong>justiça</strong> de <strong>Deus</strong>."
     },
     "136": {
       "reference": "Lucas 9:23",
@@ -548,19 +657,23 @@
     },
     "137": {
       "reference": "João 14:27",
-      "text": "A paz vos deixo, minha paz vos dou; vou dá- la a vós, não como o mundo a dá. Não se perturbe vosso coração, nem se atemorize."
+      "text": "A paz vos deixo, minha paz vos dou; vou dá- la a vós, não como o mundo a dá. Não se perturbe vosso coração, nem se atemorize.",
+      "html": "A <strong>paz</strong> vos deixo, minha <strong>paz</strong> vos dou; vou dá- la a vós, não como o mundo a dá. Não se perturbe vosso coração, nem se atemorize."
     },
     "138": {
       "reference": "Romanos 8:26",
-      "text": "E da mesma maneira também o Espírito ajuda em nossas fraquezas. Pois não sabemos orar como se deve, mas o próprio Espírito intercede por nós com gemidos inexprimíveis."
+      "text": "E da mesma maneira também o Espírito ajuda em nossas fraquezas. Pois não sabemos orar como se deve, mas o próprio Espírito intercede por nós com gemidos inexprimíveis.",
+      "html": "E da mesma maneira também o <strong>Espírito</strong> ajuda em nossas fraquezas. Pois não sabemos orar como se deve, mas o próprio <strong>Espírito</strong> intercede por nós com gemidos inexprimíveis."
     },
     "139": {
       "reference": "João 15:26",
-      "text": "Mas quando vier o Consolador, que eu do Pai vos enviarei, aquele Espírito de verdade, que sai do Pai, ele testemunhará de mim."
+      "text": "Mas quando vier o Consolador, que eu do Pai vos enviarei, aquele Espírito de verdade, que sai do Pai, ele testemunhará de mim.",
+      "html": "Mas quando vier o Consolador, que eu do <strong>Pai</strong> vos enviarei, aquele <strong>Espírito</strong> de verdade, que sai do Pai, ele testemunhará de mim."
     },
     "140": {
       "reference": "João 8:58",
-      "text": "Jesus lhes disse: Em verdade, em verdade vos digo, que antes que Abraão fosse, eu sou."
+      "text": "Jesus lhes disse: Em verdade, em verdade vos digo, que antes que Abraão fosse, eu sou.",
+      "html": "<strong>Jesus</strong> lhes disse: Em <strong>verdade</strong>, em verdade vos digo, que antes que Abraão fosse, eu sou."
     },
     "141": {
       "reference": "Hebreus 13:5",
@@ -568,11 +681,13 @@
     },
     "142": {
       "reference": "Colossenses 1:15",
-      "text": "Ele é a imagem do Deus invisível, o primogênito de toda a criação;"
+      "text": "Ele é a imagem do Deus invisível, o primogênito de toda a criação;",
+      "html": "Ele é a imagem do <em>Deus</em> invisível, o primogênito de toda a criação;"
     },
     "143": {
       "reference": "Efésios 2:10",
-      "text": "Pois nós fomos feitos por ele, criados em Cristo Jesus para as boas obras, que Deus preparou para que nelas andássemos."
+      "text": "Pois nós fomos feitos por ele, criados em Cristo Jesus para as boas obras, que Deus preparou para que nelas andássemos.",
+      "html": "Pois nós fomos feitos por ele, criados em <strong>Cristo</strong> <strong>Jesus</strong> para as boas obras, que Deus preparou para que nelas andássemos."
     },
     "144": {
       "reference": "Efésios 2:1",
@@ -580,27 +695,33 @@
     },
     "145": {
       "reference": "João 1:1",
-      "text": "No princípio era a Palavra, e a Palavra estava junto de Deus, e a Palavra era Deus."
+      "text": "No princípio era a Palavra, e a Palavra estava junto de Deus, e a Palavra era Deus.",
+      "html": "No princípio era a Palavra, e a Palavra estava junto de <strong>Deus</strong>, e a Palavra era <strong>Deus</strong>."
     },
     "146": {
       "reference": "Provérbios 3:5",
-      "text": "Confia no SENHOR com todo o teu coração; e não te apoies em teu próprio entendimento."
+      "text": "Confia no SENHOR com todo o teu coração; e não te apoies em teu próprio entendimento.",
+      "html": "<em>Confia</em> no <em>SENHOR</em> com todo o teu coração; e não te apoies em teu próprio entendimento."
     },
     "147": {
       "reference": "João 6:37",
-      "text": "Tudo o que o Pai me dá virá a mim; e ao que vem a mim, em maneira nenhuma o lançarei fora."
+      "text": "Tudo o que o Pai me dá virá a mim; e ao que vem a mim, em maneira nenhuma o lançarei fora.",
+      "html": "Tudo o que o <strong>Pai</strong> me dá virá a mim; e ao que vem a mim, em maneira nenhuma o lançarei fora."
     },
     "148": {
       "reference": "Êxodo 3:14",
-      "text": "Deus respondeu a Moisés: EU SOU O QUE SOU. E disse: Assim dirás aos filhos de Israel: EU SOU me enviou a vós."
+      "text": "Deus respondeu a Moisés: EU SOU O QUE SOU. E disse: Assim dirás aos filhos de Israel: EU SOU me enviou a vós.",
+      "html": "<strong>Deus</strong> respondeu a Moisés: EU SOU O QUE SOU. E disse: Assim dirás aos filhos de Israel: EU SOU me enviou a vós."
     },
     "149": {
       "reference": "2 Coríntios 1:2",
-      "text": "Graça e paz de Deus nosso Pai, e do Senhor Jesus Cristo."
+      "text": "Graça e paz de Deus nosso Pai, e do Senhor Jesus Cristo.",
+      "html": "<strong>Graça</strong> e <strong>paz</strong> de Deus nosso Pai, e do Senhor Jesus Cristo."
     },
     "150": {
       "reference": "Joel 2:28",
-      "text": "E será depois que derramarei meu Espírito sobre toda carne; e vossos filhos e vossas filhas profetizarão; vossos velhos terão sonhos, e vossos jovens terão visões."
+      "text": "E será depois que derramarei meu Espírito sobre toda carne; e vossos filhos e vossas filhas profetizarão; vossos velhos terão sonhos, e vossos jovens terão visões.",
+      "html": "E será depois que derramarei meu <strong>Espírito</strong> sobre toda carne; e vossos filhos e vossas filhas profetizarão; vossos velhos terão sonhos, e vossos jovens terão visões."
     },
     "151": {
       "reference": "João 5:28",
@@ -608,7 +729,8 @@
     },
     "152": {
       "reference": "Filipenses 4:13",
-      "text": "Posso todas as coisas em Cristo que me fortalece."
+      "text": "Posso todas as coisas em Cristo que me fortalece.",
+      "html": "Posso todas as coisas em <strong>Cristo</strong> que me fortalece."
     },
     "153": {
       "reference": "Mateus 7:1",
@@ -616,15 +738,18 @@
     },
     "154": {
       "reference": "João 14:16",
-      "text": "E eu rogarei ao Pai, e ele vos dará outro Consolador, para que fique sempre convosco;"
+      "text": "E eu rogarei ao Pai, e ele vos dará outro Consolador, para que fique sempre convosco;",
+      "html": "E eu rogarei ao <strong>Pai</strong>, e ele vos dará outro Consolador, para que fique sempre convosco;"
     },
     "155": {
       "reference": "Efésios 1:3",
-      "text": "Bendito seja o Deus e Pai do nosso Senhor Jesus Cristo, que nos abençoou com todas as bênçãos espirituis nos lugares celestiais em Cristo."
+      "text": "Bendito seja o Deus e Pai do nosso Senhor Jesus Cristo, que nos abençoou com todas as bênçãos espirituis nos lugares celestiais em Cristo.",
+      "html": "<em>Bendito</em> seja o <em>Deus</em> e Pai do nosso Senhor Jesus Cristo, que nos abençoou com todas as bênçãos espirituis nos lugares celestiais em Cristo."
     },
     "156": {
       "reference": "Gálatas 3:28",
-      "text": "Assim, não há judeu nem grego; não há servo nem livre; não há macho nem fêmea. Pois todos vós sois um em Cristo Jesus."
+      "text": "Assim, não há judeu nem grego; não há servo nem livre; não há macho nem fêmea. Pois todos vós sois um em Cristo Jesus.",
+      "html": "Assim, não há judeu nem grego; não há servo nem livre; não há macho nem fêmea. Pois todos vós sois um em <strong>Cristo</strong> <strong>Jesus</strong>."
     },
     "157": {
       "reference": "Tiago 1:22",
@@ -632,79 +757,98 @@
     },
     "158": {
       "reference": "João 6:44",
-      "text": "Ninguém pode vir a mim se o Pai que me enviou não o trouxer; e eu o ressuscitarei no último dia."
+      "text": "Ninguém pode vir a mim se o Pai que me enviou não o trouxer; e eu o ressuscitarei no último dia.",
+      "html": "Ninguém pode vir a mim se o <strong>Pai</strong> que me enviou não o trouxer; e eu o ressuscitarei no último dia."
     },
     "159": {
       "reference": "João 3:2",
-      "text": "Este veio a Jesus de noite, e disse-lhe: Rabi, bem sabemos que és Mestre vindo de Deus; porque ninguém pode fazer estes sinais que tu fazes, se Deus não for com ele."
+      "text": "Este veio a Jesus de noite, e disse-lhe: Rabi, bem sabemos que és Mestre vindo de Deus; porque ninguém pode fazer estes sinais que tu fazes, se Deus não for com ele.",
+      "html": "Este veio a <strong>Jesus</strong> de noite, e disse-lhe: Rabi, bem sabemos que és Mestre vindo de <strong>Deus</strong>; porque ninguém pode fazer estes sinais que tu fazes, se Deus não for com ele."
     },
     "160": {
       "reference": "Atos 3:19",
-      "text": "Arrependei-vos, pois, e convertei-vos, para que vosso pecados sejam apagados, quando vierem os tempos do refrigério da presença do Senhor."
+      "text": "Arrependei-vos, pois, e convertei-vos, para que vosso pecados sejam apagados, quando vierem os tempos do refrigério da presença do Senhor.",
+      "html": "Arrependei-vos, pois, e convertei-vos, para que vosso pecados sejam apagados, quando vierem os tempos do refrigério da presença do <em>Senhor</em>."
     },
     "161": {
       "reference": "Jeremias 29:11",
-      "text": "Porque eu sei os pensamentos que penso quanto a vós, diz o SENHOR, pensamentos de paz, e não de mal, para vos dar um futuro com esperança."
+      "text": "Porque eu sei os pensamentos que penso quanto a vós, diz o SENHOR, pensamentos de paz, e não de mal, para vos dar um futuro com esperança.",
+      "html": "Porque eu sei os pensamentos que penso quanto a vós, diz o <em>SENHOR</em>, pensamentos de <em>paz</em>, e não de mal, para vos dar um futuro com esperança."
     },
     "162": {
       "reference": "João 3:8",
-      "text": "O vento sopra onde quer, e ouves o seu som; porém não sabes de onde vem, nem para onde vai; assim é todo aquele que é nascido do Espírito."
+      "text": "O vento sopra onde quer, e ouves o seu som; porém não sabes de onde vem, nem para onde vai; assim é todo aquele que é nascido do Espírito.",
+      "html": "O vento sopra onde quer, e ouves o seu som; porém não sabes de onde vem, nem para onde vai; assim é todo aquele que é nascido do <em>Espírito</em>."
     },
     "163": {
       "reference": "1 João 2:1",
-      "text": "Meus filhinhos, vos escrevo estas coisas para que não pequeis; mas se alguém pecar, temos um advogado com o Pai: Jesus Cristo, o justo."
+      "text": "Meus filhinhos, vos escrevo estas coisas para que não pequeis; mas se alguém pecar, temos um advogado com o Pai: Jesus Cristo, o justo.",
+      "html": "Meus filhinhos, vos escrevo estas coisas para que não pequeis; mas se alguém pecar, temos um advogado com o <strong>Pai</strong>: <strong>Jesus</strong> Cristo, o justo."
     },
     "164": {
       "reference": "João 11:25",
-      "text": "Disse-lhe Jesus: Eu sou a ressurreição, e a vida; quem crê em mim, ainda que esteja morto, viverá."
+      "text": "Disse-lhe Jesus: Eu sou a ressurreição, e a vida; quem crê em mim, ainda que esteja morto, viverá.",
+      "html": "Disse-lhe <strong>Jesus</strong>: Eu sou a ressurreição, e a <strong>vida</strong>; quem crê em mim, ainda que esteja morto, viverá."
     },
     "165": {
       "reference": "Atos 17:30",
-      "text": "Portanto Deus, tendo desconsiderado os tempos da vossa ignorância, agora anuncia a todos as pessoas, em todo lugar, para que se arrependam."
+      "text": "Portanto Deus, tendo desconsiderado os tempos da vossa ignorância, agora anuncia a todos as pessoas, em todo lugar, para que se arrependam.",
+      "html": "Portanto <em>Deus</em>, tendo desconsiderado os tempos da vossa ignorância, agora anuncia a todos as pessoas, em todo lugar, para que se arrependam."
     },
     "166": {
       "reference": "João 3:17",
-      "text": "Porque Deus não mandou seu Filho ao mundo para que condenasse ao mundo; mas sim para que o mundo por ele fosse salvo;"
+      "text": "Porque Deus não mandou seu Filho ao mundo para que condenasse ao mundo; mas sim para que o mundo por ele fosse salvo;",
+      "html": "Porque <strong>Deus</strong> não mandou seu Filho ao mundo para que condenasse ao mundo; mas sim para que o mundo por ele fosse salvo;"
     },
     "167": {
       "reference": "Gênesis 1:27",
-      "text": "E criou Deus o ser humano à sua imagem, à imagem de Deus o criou; macho e fêmea os criou."
+      "text": "E criou Deus o ser humano à sua imagem, à imagem de Deus o criou; macho e fêmea os criou.",
+      "html": "E criou <strong>Deus</strong> o ser humano à sua imagem, à imagem de <strong>Deus</strong> o criou; macho e fêmea os criou."
     },
     "168": {
       "reference": "Tiago 4:7",
-      "text": "Sujeitai-vos, pois, a Deus; resisti ao diabo, e ele fugirá de vós."
+      "text": "Sujeitai-vos, pois, a Deus; resisti ao diabo, e ele fugirá de vós.",
+      "html": "Sujeitai-vos, pois, a <strong>Deus</strong>; resisti ao diabo, e ele fugirá de vós."
     },
     "169": {
       "reference": "Mateus 25:31",
-      "text": "E quando o Filho do homem vier em sua glória, e todos os santos anjos com ele, então ele se assentará sobre o trono de sua glória."
+      "text": "E quando o Filho do homem vier em sua glória, e todos os santos anjos com ele, então ele se assentará sobre o trono de sua glória.",
+      "html": "E quando o Filho do homem vier em sua <strong>glória</strong>, e todos os santos anjos com ele, então ele se assentará sobre o trono de sua <strong>glória</strong>."
     },
     "170": {
       "reference": "Romanos 10:17",
-      "text": "Portanto, a fé vem pelo ouvir, e o ouvir pela palavra de Deus."
+      "text": "Portanto, a fé vem pelo ouvir, e o ouvir pela palavra de Deus.",
+      "html": "Portanto, a fé vem pelo ouvir, e o ouvir pela palavra de <strong>Deus</strong>."
     },
     "171": {
       "reference": "Atos 10:34",
-      "text": "E Pedro, abrindo a boca, disse: Reconheço que é verdade que Deus não faz acepção de pessoas."
+      "text": "E Pedro, abrindo a boca, disse: Reconheço que é verdade que Deus não faz acepção de pessoas.",
+      "html": "E Pedro, abrindo a boca, disse: Reconheço que é <strong>verdade</strong> que <strong>Deus</strong> não faz acepção de pessoas."
     },
     "172": {
       "reference": "Atos 4:31",
-      "text": "E tendo orado, agitou-se o lugar em que eles estavam juntos, e foram todos cheios do Espírito Santo, e falavam a palavra de Deus com ousadia."
+      "text": "E tendo orado, agitou-se o lugar em que eles estavam juntos, e foram todos cheios do Espírito Santo, e falavam a palavra de Deus com ousadia.",
+      "html": "E tendo orado, agitou-se o lugar em que eles estavam juntos, e foram todos cheios do <strong>Espírito</strong> <strong>Santo</strong>, e falavam a palavra de Deus com ousadia."
     },
     "173": {
       "reference": "Romanos 10:9",
-      "text": "Pois, se com a tua boca declarares que Jesus é Senhor, e em teu coração creres que Deus o ressuscitou dos mortos, serás salvo."
+      "text": "Pois, se com a tua boca declarares que Jesus é Senhor, e em teu coração creres que Deus o ressuscitou dos mortos, serás salvo.",
+      "html": "Pois, se com a tua boca declarares que <strong>Jesus</strong> é <strong>Senhor</strong>, e em teu coração creres que Deus o ressuscitou dos mortos, serás salvo."
     },
     "174": {
       "reference": "Tiago 1:27",
-      "text": "A religião pura e não contaminada para com Deus e Pai é esta: visitar os órfãos e as viúvas nas suas aflições, e guardar-se sem a corrupção do mundo."
+      "text": "A religião pura e não contaminada para com Deus e Pai é esta: visitar os órfãos e as viúvas nas suas aflições, e guardar-se sem a corrupção do mundo.",
+      "html": "A religião pura e não contaminada para com <strong>Deus</strong> e <strong>Pai</strong> é esta: visitar os órfãos e as viúvas nas suas aflições, e guardar-se sem a corrupção do mundo."
     },
     "175": {
       "reference": "João 5:39",
-      "text": "Investigai as Escrituras; porque vós pensais que nelas tendes a vida eterna, e elas são as que de mim testemunham."
+      "text": "Investigai as Escrituras; porque vós pensais que nelas tendes a vida eterna, e elas são as que de mim testemunham.",
+      "html": "Investigai as Escrituras; porque vós pensais que nelas tendes a <strong>vida</strong> eterna, e elas são as que de mim testemunham."
     },
     "176": {
       "reference": "Efésios 1:13",
-      "text": "E também vós, depois que ouvistes a palavra da verdade, o evangelho da vossa salvação, e nele crestes, nele fostes selados com o Espírito Santo da promessa,"
+      "text": "E também vós, depois que ouvistes a palavra da verdade, o evangelho da vossa salvação, e nele crestes, nele fostes selados com o Espírito Santo da promessa,",
+      "html": "E também vós, depois que ouvistes a palavra da <strong>verdade</strong>, o evangelho da vossa <strong>salvação</strong>, e nele crestes, nele fostes selados com o Espírito Santo da promessa,"
     },
     "177": {
       "reference": "Apocalipse 21:1",
@@ -712,7 +856,8 @@
     },
     "178": {
       "reference": "Gênesis 1:28",
-      "text": "E Deus os abençoou; e disse-lhes Deus: Frutificai e multiplicai, e enchei a terra, e subjugai-a, e dominai os peixes do mar, as aves dos céus, e todos os animais que se movem sobre a terra."
+      "text": "E Deus os abençoou; e disse-lhes Deus: Frutificai e multiplicai, e enchei a terra, e subjugai-a, e dominai os peixes do mar, as aves dos céus, e todos os animais que se movem sobre a terra.",
+      "html": "E <strong>Deus</strong> os abençoou; e disse-lhes <strong>Deus</strong>: Frutificai e multiplicai, e enchei a terra, e subjugai-a, e dominai os peixes do mar, as aves dos céus, e todos os animais que se movem sobre a terra."
     },
     "179": {
       "reference": "Êxodo 20:8",
@@ -720,39 +865,48 @@
     },
     "180": {
       "reference": "Efésios 5:25",
-      "text": "Maridos, amai as vossas próprias esposas, assim como também Cristo amou a Igreja, e se entregou por ela;"
+      "text": "Maridos, amai as vossas próprias esposas, assim como também Cristo amou a Igreja, e se entregou por ela;",
+      "html": "Maridos, amai as vossas próprias esposas, assim como também <strong>Cristo</strong> amou a Igreja, e se entregou por ela;"
     },
     "181": {
       "reference": "1 Pedro 1:3",
-      "text": "Bendito seja o Deus e Pai de nosso Senhor Jesus Cristo. Segundo sua grande misericórdia, ele nos regenerou para uma esperança viva, por meio da ressurreição de Jesus Cristo dentre os mortos."
+      "text": "Bendito seja o Deus e Pai de nosso Senhor Jesus Cristo. Segundo sua grande misericórdia, ele nos regenerou para uma esperança viva, por meio da ressurreição de Jesus Cristo dentre os mortos.",
+      "html": "<strong>Bendito</strong> seja o <strong>Deus</strong> e Pai de nosso Senhor Jesus Cristo. Segundo sua grande misericórdia, ele nos regenerou para uma esperança viva, por meio da ressurreição de Jesus Cristo dentre os mortos."
     },
     "182": {
       "reference": "1 Coríntios 13:4",
-      "text": "O amor é paciente, é bondoso; o amor não é invejoso; o amor não é orgulhoso, não é arrogante."
+      "text": "O amor é paciente, é bondoso; o amor não é invejoso; o amor não é orgulhoso, não é arrogante.",
+      "html": "O <em>amor</em> é paciente, é bondoso; o <em>amor</em> não é invejoso; o amor não é orgulhoso, não é arrogante."
     },
     "183": {
       "reference": "João 6:35",
-      "text": "E Jesus lhes disse: Eu sou o pão da vida; quem vem a mim de maneira nenhuma terá fome, e quem crê em mim nunca terá sede."
+      "text": "E Jesus lhes disse: Eu sou o pão da vida; quem vem a mim de maneira nenhuma terá fome, e quem crê em mim nunca terá sede.",
+      "html": "E <strong>Jesus</strong> lhes disse: Eu sou o pão da <strong>vida</strong>; quem vem a mim de maneira nenhuma terá fome, e quem crê em mim nunca terá sede."
     },
     "184": {
       "reference": "Judas 1:2",
-      "text": "Misericórdia a vós, e a paz e o amor vos sejam multiplicados."
+      "text": "Misericórdia a vós, e a paz e o amor vos sejam multiplicados.",
+      "html": "<strong>Misericórdia</strong> a vós, e a <strong>paz</strong> e o amor vos sejam multiplicados."
     },
     "185": {
       "reference": "João 21:25",
-      "text": "Ainda há, porém, muitas outras coisas que Jesus fez, que se sobre cada uma delas se escrevessem, penso que nem mesmo o mundo poderia caber os livros escritos. Amém."
+      "text": "Ainda há, porém, muitas outras coisas que Jesus fez, que se sobre cada uma delas se escrevessem, penso que nem mesmo o mundo poderia caber os livros escritos. Amém.",
+      "html": "Ainda há, porém, muitas outras coisas que <strong>Jesus</strong> fez, que se sobre cada uma delas se escrevessem, penso que nem mesmo o mundo poderia caber os livros escritos. Amém."
     },
     "186": {
       "reference": "Mateus 6:25",
-      "text": "Por isso vos digo: não andeis ansiosos por vossa vida, sobre o que haveis de comer, ou que haveis de beber; nem por vosso corpo, sobre com que vos haveis de vestir. Não é a vida mais que o alimento, e o corpo mais que a roupa?"
+      "text": "Por isso vos digo: não andeis ansiosos por vossa vida, sobre o que haveis de comer, ou que haveis de beber; nem por vosso corpo, sobre com que vos haveis de vestir. Não é a vida mais que o alimento, e o corpo mais que a roupa?",
+      "html": "Por isso vos digo: não andeis ansiosos por vossa <strong>vida</strong>, sobre o que haveis de comer, ou que haveis de beber; nem por vosso corpo, sobre com que vos haveis de vestir. Não é a <strong>vida</strong> mais que o alimento, e o corpo mais que a roupa?"
     },
     "187": {
       "reference": "Romanos 1:6",
-      "text": "Entre elas sois também vós, chamados para serdes de Jesus Cristo."
+      "text": "Entre elas sois também vós, chamados para serdes de Jesus Cristo.",
+      "html": "Entre elas sois também vós, chamados para serdes de <strong>Jesus</strong> <strong>Cristo</strong>."
     },
     "188": {
       "reference": "Isaías 53:4",
-      "text": "Verdadeiramente ele tomou sobre si nossas enfermidades, e nossas dores levou sobre si; e nós o considerávamos como afligido, ferido por Deus, e oprimido."
+      "text": "Verdadeiramente ele tomou sobre si nossas enfermidades, e nossas dores levou sobre si; e nós o considerávamos como afligido, ferido por Deus, e oprimido.",
+      "html": "Verdadeiramente ele tomou sobre si nossas enfermidades, e nossas dores levou sobre si; e nós o considerávamos como afligido, ferido por <strong>Deus</strong>, e oprimido."
     },
     "189": {
       "reference": "Efésios 1:22",
@@ -760,19 +914,23 @@
     },
     "190": {
       "reference": "1 João 1:1",
-      "text": "O que era desde o princípio, o que ouvimos, o que vimos com os nossos olhos, o que temos contemplado, e nossas mãos tocaram, quanto à Palavra da vida,"
+      "text": "O que era desde o princípio, o que ouvimos, o que vimos com os nossos olhos, o que temos contemplado, e nossas mãos tocaram, quanto à Palavra da vida,",
+      "html": "O que era desde o princípio, o que ouvimos, o que vimos com os nossos olhos, o que temos contemplado, e nossas mãos tocaram, quanto à Palavra da <strong>vida</strong>,"
     },
     "191": {
       "reference": "Hebreus 12:2",
-      "text": "olhando para Jesus, Autor e aperfeiçoador da fé. Ele, pela alegria que lhe estava proposta, suportou a cruz, desprezando a humilhação, e assentou-se à direita do trono de Deus."
+      "text": "olhando para Jesus, Autor e aperfeiçoador da fé. Ele, pela alegria que lhe estava proposta, suportou a cruz, desprezando a humilhação, e assentou-se à direita do trono de Deus.",
+      "html": "olhando para <strong>Jesus</strong>, Autor e aperfeiçoador da fé. Ele, pela <strong>alegria</strong> que lhe estava proposta, suportou a cruz, desprezando a humilhação, e assentou-se à direita do trono de Deus."
     },
     "192": {
       "reference": "Atos 2:22",
-      "text": "Homens israelitas, ouvi estas palavras: Jesus o nazareno, homem aprovado por Deus entre vós, com maravilhas, milagres e sinais, que Deus fez por meio dele no meio de vós, assim como vós mesmos também sabeis;"
+      "text": "Homens israelitas, ouvi estas palavras: Jesus o nazareno, homem aprovado por Deus entre vós, com maravilhas, milagres e sinais, que Deus fez por meio dele no meio de vós, assim como vós mesmos também sabeis;",
+      "html": "Homens israelitas, ouvi estas palavras: <strong>Jesus</strong> o nazareno, homem aprovado por <strong>Deus</strong> entre vós, com maravilhas, milagres e sinais, que Deus fez por meio dele no meio de vós, assim como vós mesmos também sabeis;"
     },
     "193": {
       "reference": "Romanos 8:18",
-      "text": "Pois considero que as aflições deste tempo presente nem se comparam com a glória que nos será revelada."
+      "text": "Pois considero que as aflições deste tempo presente nem se comparam com a glória que nos será revelada.",
+      "html": "Pois considero que as aflições deste tempo presente nem se comparam com a <em>glória</em> que nos será revelada."
     },
     "194": {
       "reference": "Atos 17:26",
@@ -780,15 +938,18 @@
     },
     "195": {
       "reference": "João 20:21",
-      "text": "Disse-lhes pois Jesus outra vez: Tenhais Paz! Como o Pai me enviou, assim eu vos envio."
+      "text": "Disse-lhes pois Jesus outra vez: Tenhais Paz! Como o Pai me enviou, assim eu vos envio.",
+      "html": "Disse-lhes pois <strong>Jesus</strong> outra vez: Tenhais <strong>Paz</strong>! Como o Pai me enviou, assim eu vos envio."
     },
     "196": {
       "reference": "Mateus 5:3",
-      "text": "Benditos são os humildes de espírito, porque deles é o Reino dos céus."
+      "text": "Benditos são os humildes de espírito, porque deles é o Reino dos céus.",
+      "html": "Benditos são os humildes de <strong>espírito</strong>, porque deles é o <strong>Reino</strong> dos céus."
     },
     "197": {
       "reference": "Colossenses 1:13",
-      "text": "Ele nos tirou do domínio das trevas, e nos transportou para o reino do seu amado Filho,"
+      "text": "Ele nos tirou do domínio das trevas, e nos transportou para o reino do seu amado Filho,",
+      "html": "Ele nos tirou do domínio das trevas, e nos transportou para o <strong>reino</strong> do seu amado Filho,"
     },
     "198": {
       "reference": "Lucas 7:36",
@@ -796,19 +957,23 @@
     },
     "199": {
       "reference": "Isaías 6:1",
-      "text": "No ano em que o rei Uzias morreu, eu vi o Senhor sentado sobre um alto e elevado trono; e as bordas de seu manto enchiam o templo."
+      "text": "No ano em que o rei Uzias morreu, eu vi o Senhor sentado sobre um alto e elevado trono; e as bordas de seu manto enchiam o templo.",
+      "html": "No ano em que o rei Uzias morreu, eu vi o <strong>Senhor</strong> sentado sobre um alto e elevado trono; e as bordas de seu manto enchiam o templo."
     },
     "200": {
       "reference": "Marcos 1:15",
-      "text": "e dizendo: O tempo se cumpriu, e o Reino de Deus está perto; arrependei-vos, e crede no Evangelho."
+      "text": "e dizendo: O tempo se cumpriu, e o Reino de Deus está perto; arrependei-vos, e crede no Evangelho.",
+      "html": "e dizendo: O tempo se cumpriu, e o <strong>Reino</strong> de <strong>Deus</strong> está perto; arrependei-vos, e crede no Evangelho."
     },
     "201": {
       "reference": "Efésios 5:21",
-      "text": "sujeitando-vos uns aos outros no temor a Deus."
+      "text": "sujeitando-vos uns aos outros no temor a Deus.",
+      "html": "sujeitando-vos uns aos outros no temor a <strong>Deus</strong>."
     },
     "202": {
       "reference": "1 Coríntios 6:19",
-      "text": "Ou não sabeis que vosso corpo é templo do Espírito Santo, o qual está em vós, o qual tendes de Deus, e que não sois de vós mesmos?"
+      "text": "Ou não sabeis que vosso corpo é templo do Espírito Santo, o qual está em vós, o qual tendes de Deus, e que não sois de vós mesmos?",
+      "html": "Ou não sabeis que vosso corpo é templo do <strong>Espírito</strong> <strong>Santo</strong>, o qual está em vós, o qual tendes de Deus, e que não sois de vós mesmos?"
     },
     "203": {
       "reference": "Lucas 19:10",
@@ -820,11 +985,13 @@
     },
     "205": {
       "reference": "Hebreus 4:14",
-      "text": "Visto que temos um grande Sumo Sacerdote, Jesus, o Filho de Deus, que penetrou nos céus, mantenhamos firme a nossa declaração de fé."
+      "text": "Visto que temos um grande Sumo Sacerdote, Jesus, o Filho de Deus, que penetrou nos céus, mantenhamos firme a nossa declaração de fé.",
+      "html": "Visto que temos um grande Sumo Sacerdote, <strong>Jesus</strong>, o Filho de <strong>Deus</strong>, que penetrou nos céus, mantenhamos firme a nossa declaração de fé."
     },
     "206": {
       "reference": "1 João 3:2",
-      "text": "Amados, agora somos filhos de Deus, e ainda não está manifesto o que seremos. Porém sabemos que, quando ele se manifestar, seremos semelhantes a ele, pois o veremos como ele é."
+      "text": "Amados, agora somos filhos de Deus, e ainda não está manifesto o que seremos. Porém sabemos que, quando ele se manifestar, seremos semelhantes a ele, pois o veremos como ele é.",
+      "html": "Amados, agora somos filhos de <strong>Deus</strong>, e ainda não está manifesto o que seremos. Porém sabemos que, quando ele se manifestar, seremos semelhantes a ele, pois o veremos como ele é."
     },
     "207": {
       "reference": "1 Coríntios 15:1",
@@ -832,23 +999,28 @@
     },
     "208": {
       "reference": "João 14:12",
-      "text": "Em verdade, em verdade vos digo, que aquele que crê em mim, as obras que eu faço também ele as fará; e fará maiores que estas. Porque eu vou a meu Pai."
+      "text": "Em verdade, em verdade vos digo, que aquele que crê em mim, as obras que eu faço também ele as fará; e fará maiores que estas. Porque eu vou a meu Pai.",
+      "html": "Em <strong>verdade</strong>, em <strong>verdade</strong> vos digo, que aquele que crê em mim, as obras que eu faço também ele as fará; e fará maiores que estas. Porque eu vou a meu Pai."
     },
     "209": {
       "reference": "João 15:16",
-      "text": "Não fostes vós que me escolhestes, porém eu vos escolhi, e tenho vos posto para que vades, e deis fruto, e vosso fruto permaneça; para que tudo quanto pedirdes ao Pai em meu nome, ele vos dê."
+      "text": "Não fostes vós que me escolhestes, porém eu vos escolhi, e tenho vos posto para que vades, e deis fruto, e vosso fruto permaneça; para que tudo quanto pedirdes ao Pai em meu nome, ele vos dê.",
+      "html": "Não fostes vós que me escolhestes, porém eu vos escolhi, e tenho vos posto para que vades, e deis fruto, e vosso fruto permaneça; para que tudo quanto pedirdes ao <strong>Pai</strong> em meu nome, ele vos dê."
     },
     "210": {
       "reference": "Lucas 23:34",
-      "text": "E Jesus dizia: Pai, perdoa-lhes, porque não sabem o que fazem. E, repartindo suas roupas, lançaram sortes."
+      "text": "E Jesus dizia: Pai, perdoa-lhes, porque não sabem o que fazem. E, repartindo suas roupas, lançaram sortes.",
+      "html": "E <strong>Jesus</strong> dizia: <strong>Pai</strong>, perdoa-lhes, porque não sabem o que fazem. E, repartindo suas roupas, lançaram sortes."
     },
     "211": {
       "reference": "Mateus 6:24",
-      "text": "Ninguém pode servir a dois senhores; pois ou odiará um e amará outro; ou se apegará a um, e desprezará o outro. Não podeis servir a Deus e às riquezas."
+      "text": "Ninguém pode servir a dois senhores; pois ou odiará um e amará outro; ou se apegará a um, e desprezará o outro. Não podeis servir a Deus e às riquezas.",
+      "html": "Ninguém pode servir a dois senhores; pois ou odiará um e amará outro; ou se apegará a um, e desprezará o outro. Não podeis servir a <strong>Deus</strong> e às riquezas."
     },
     "212": {
       "reference": "Filipenses 4:19",
-      "text": "E meu Deus suprirá todas a vossas necessidades segundo as suas riquezas em glória em Cristo Jesus."
+      "text": "E meu Deus suprirá todas a vossas necessidades segundo as suas riquezas em glória em Cristo Jesus.",
+      "html": "E meu <strong>Deus</strong> suprirá todas a vossas necessidades segundo as suas riquezas em <strong>glória</strong> em Cristo Jesus."
     },
     "213": {
       "reference": "Mateus 18:20",
@@ -856,11 +1028,13 @@
     },
     "214": {
       "reference": "Tiago 4:6",
-      "text": "Porém ele concede uma graça maior. Por isso diz: Deus resiste aos soberbos, mas concede graça aos humildes. Provérbios 3:34"
+      "text": "Porém ele concede uma graça maior. Por isso diz: Deus resiste aos soberbos, mas concede graça aos humildes. Provérbios 3:34",
+      "html": "Porém ele concede uma <strong>graça</strong> maior. Por isso diz: <strong>Deus</strong> resiste aos soberbos, mas concede graça aos humildes. Provérbios 3:34"
     },
     "215": {
       "reference": "Salmos 19:1",
-      "text": "Os céus declaram a glória de Deus; e o firmamento anuncia a obra de suas mãos."
+      "text": "Os céus declaram a glória de Deus; e o firmamento anuncia a obra de suas mãos.",
+      "html": "Os céus declaram a <strong>glória</strong> de <strong>Deus</strong>; e o firmamento anuncia a obra de suas mãos."
     },
     "216": {
       "reference": "Lucas 6:27",
@@ -868,15 +1042,18 @@
     },
     "217": {
       "reference": "Mateus 24:14",
-      "text": "E este Evangelho do Reino será pregado em todo o mundo, como testemunho a todas as nações, e então virá o fim."
+      "text": "E este Evangelho do Reino será pregado em todo o mundo, como testemunho a todas as nações, e então virá o fim.",
+      "html": "E este Evangelho do <strong>Reino</strong> será pregado em todo o mundo, como testemunho a todas as nações, e então virá o fim."
     },
     "218": {
       "reference": "Mateus 4:4",
-      "text": "Mas Jesus respondeu: Está escrito: Não só de pão viverá o ser humano, mas de toda palavra que sai da boca de Deus. Deuteronômio 8:3"
+      "text": "Mas Jesus respondeu: Está escrito: Não só de pão viverá o ser humano, mas de toda palavra que sai da boca de Deus. Deuteronômio 8:3",
+      "html": "Mas <strong>Jesus</strong> respondeu: Está escrito: Não só de pão viverá o ser humano, mas de toda palavra que sai da boca de <strong>Deus</strong>. Deuteronômio 8:3"
     },
     "219": {
       "reference": "Marcos 12:30",
-      "text": "amarás, pois, ao Senhor teu Deus com todo o teu coração, com toda a tua alma, com todo o teu entendimento, e com todas as tuas forças.” Deuteronômio 6:4-5 Este é o primeiro mandamento."
+      "text": "amarás, pois, ao Senhor teu Deus com todo o teu coração, com toda a tua alma, com todo o teu entendimento, e com todas as tuas forças.” Deuteronômio 6:4-5 Este é o primeiro mandamento.",
+      "html": "amarás, pois, ao <em>Senhor</em> teu <em>Deus</em> com todo o teu coração, com toda a tua alma, com todo o teu entendimento, e com todas as tuas forças.” Deuteronômio 6:4-5 Este é o primeiro mandamento."
     },
     "220": {
       "reference": "Eclesiastes 3:1",
@@ -884,11 +1061,13 @@
     },
     "221": {
       "reference": "Atos 2:17",
-      "text": "E será nos últimos dias, diz Deus, que: Eu derramarei do meu Espírito sobre toda carne, e vossos filhos e filhas profetizarão, e vossos rapazes terão visões, e vossos velhos sonharão sonhos;"
+      "text": "E será nos últimos dias, diz Deus, que: Eu derramarei do meu Espírito sobre toda carne, e vossos filhos e filhas profetizarão, e vossos rapazes terão visões, e vossos velhos sonharão sonhos;",
+      "html": "E será nos últimos dias, diz <em>Deus</em>, que: Eu derramarei do meu <em>Espírito</em> sobre toda carne, e vossos filhos e filhas profetizarão, e vossos rapazes terão visões, e vossos velhos sonharão sonhos;"
     },
     "222": {
       "reference": "Filipenses 4:4",
-      "text": "Alegrai-vos sempre no Senhor. Volto a dizer: alegrai-vos."
+      "text": "Alegrai-vos sempre no Senhor. Volto a dizer: alegrai-vos.",
+      "html": "Alegrai-vos sempre no <em>Senhor</em>. Volto a dizer: alegrai-vos."
     },
     "223": {
       "reference": "Lucas 6:38",
@@ -896,23 +1075,28 @@
     },
     "224": {
       "reference": "Romanos 3:21",
-      "text": "Mas agora, independentemente da Lei, a justiça de Deus se manifestou, tendo testemunho da Lei e dos Profetas;"
+      "text": "Mas agora, independentemente da Lei, a justiça de Deus se manifestou, tendo testemunho da Lei e dos Profetas;",
+      "html": "Mas agora, independentemente da Lei, a <strong>justiça</strong> de <strong>Deus</strong> se manifestou, tendo testemunho da Lei e dos Profetas;"
     },
     "225": {
       "reference": "João 13:35",
-      "text": "Nisto todos conhecerão que sois meus discípulos: se vós tiverdes amor uns aos outros."
+      "text": "Nisto todos conhecerão que sois meus discípulos: se vós tiverdes amor uns aos outros.",
+      "html": "Nisto todos conhecerão que sois meus discípulos: se vós tiverdes <em>amor</em> uns aos outros."
     },
     "226": {
       "reference": "Romanos 15:4",
-      "text": "Pois todas as coisas que foram escritas com antecedência foram escritas para o nosso ensino; para que, pela paciência e consolação das Escrituras, tenhamos esperança."
+      "text": "Pois todas as coisas que foram escritas com antecedência foram escritas para o nosso ensino; para que, pela paciência e consolação das Escrituras, tenhamos esperança.",
+      "html": "Pois todas as coisas que foram escritas com antecedência foram escritas para o nosso ensino; para que, pela paciência e consolação das Escrituras, tenhamos <strong>esperança</strong>."
     },
     "227": {
       "reference": "1 João 4:8",
-      "text": "Aquele que não ama não conhece a Deus, porque Deus é amor."
+      "text": "Aquele que não ama não conhece a Deus, porque Deus é amor.",
+      "html": "Aquele que não ama não conhece a <strong>Deus</strong>, porque <strong>Deus</strong> é amor."
     },
     "228": {
       "reference": "1 João 2:2",
-      "text": "E ele é o sacrifício para perdão dos nossos pecados; e não somente dos nossos, mas também dos de todo o mundo."
+      "text": "E ele é o sacrifício para perdão dos nossos pecados; e não somente dos nossos, mas também dos de todo o mundo.",
+      "html": "E ele é o sacrifício para <strong>perdão</strong> dos nossos pecados; e não somente dos nossos, mas também dos de todo o mundo."
     },
     "229": {
       "reference": "João 15:12",
@@ -920,19 +1104,23 @@
     },
     "230": {
       "reference": "1 Coríntios 13:1",
-      "text": "Ainda que eu falasse as línguas dos seres humanos e dos anjos, e não tivesse amor, seria como o metal que soa, ou como o sino que retine."
+      "text": "Ainda que eu falasse as línguas dos seres humanos e dos anjos, e não tivesse amor, seria como o metal que soa, ou como o sino que retine.",
+      "html": "Ainda que eu falasse as línguas dos seres humanos e dos anjos, e não tivesse <strong>amor</strong>, seria como o metal que soa, ou como o sino que retine."
     },
     "231": {
       "reference": "Tiago 1:13",
-      "text": "Ninguém, quando for tentado, diga: “Sou tentado por Deus”; porque Deus não é tentado pelo mal, e ele mesmo tenta ninguém;"
+      "text": "Ninguém, quando for tentado, diga: “Sou tentado por Deus”; porque Deus não é tentado pelo mal, e ele mesmo tenta ninguém;",
+      "html": "Ninguém, quando for tentado, diga: “Sou tentado por <strong>Deus</strong>”; porque <strong>Deus</strong> não é tentado pelo mal, e ele mesmo tenta ninguém;"
     },
     "232": {
       "reference": "Efésios 2:19",
-      "text": "Portanto, já não sois estrangeiros, nem forasteiros, mas sim, concidadãos dos santos, e membros da família de Deus,"
+      "text": "Portanto, já não sois estrangeiros, nem forasteiros, mas sim, concidadãos dos santos, e membros da família de Deus,",
+      "html": "Portanto, já não sois estrangeiros, nem forasteiros, mas sim, concidadãos dos santos, e membros da família de <strong>Deus</strong>,"
     },
     "233": {
       "reference": "João 10:28",
-      "text": "E eu lhes dou a vida eterna, e para sempre não perecerão, e ninguém as arrancará de minha mão."
+      "text": "E eu lhes dou a vida eterna, e para sempre não perecerão, e ninguém as arrancará de minha mão.",
+      "html": "E eu lhes dou a <strong>vida</strong> eterna, e para sempre não perecerão, e ninguém as arrancará de minha mão."
     },
     "234": {
       "reference": "Tiago 1:19",
@@ -940,11 +1128,13 @@
     },
     "235": {
       "reference": "2 Pedro 1:3",
-      "text": "Como seu divino poder ele tem nos dado tudo o que pertence à vida e à devoção divina, por meio do conhecimento daquele que nos chamou à glória e virtude;"
+      "text": "Como seu divino poder ele tem nos dado tudo o que pertence à vida e à devoção divina, por meio do conhecimento daquele que nos chamou à glória e virtude;",
+      "html": "Como seu divino <strong>poder</strong> ele tem nos dado tudo o que pertence à <strong>vida</strong> e à devoção divina, por meio do conhecimento daquele que nos chamou à glória e virtude;"
     },
     "236": {
       "reference": "Lucas 5:1",
-      "text": "E aconteceu que as multidões o comprimiam para ouvir a palavra de Deus, quando ele estava junto ao lago de Genesaré."
+      "text": "E aconteceu que as multidões o comprimiam para ouvir a palavra de Deus, quando ele estava junto ao lago de Genesaré.",
+      "html": "E aconteceu que as multidões o comprimiam para ouvir a palavra de <strong>Deus</strong>, quando ele estava junto ao lago de Genesaré."
     },
     "237": {
       "reference": "Colossenses 1:18",
@@ -956,11 +1146,13 @@
     },
     "239": {
       "reference": "Tiago 1:12",
-      "text": "Bendito é o homem que suporta a provação; pois, quando for aprovado, receberá a coroa da vida, que o Senhor prometeu aos que o amam."
+      "text": "Bendito é o homem que suporta a provação; pois, quando for aprovado, receberá a coroa da vida, que o Senhor prometeu aos que o amam.",
+      "html": "<strong>Bendito</strong> é o homem que suporta a provação; pois, quando for aprovado, receberá a coroa da <strong>vida</strong>, que o Senhor prometeu aos que o amam."
     },
     "240": {
       "reference": "2 Timóteo 1:7",
-      "text": "Pois Deus não nos deu espírito de medo; mas sim de força, de amor, e de moderação."
+      "text": "Pois Deus não nos deu espírito de medo; mas sim de força, de amor, e de moderação.",
+      "html": "Pois <strong>Deus</strong> não nos deu <strong>espírito</strong> de medo; mas sim de força, de amor, e de moderação."
     },
     "241": {
       "reference": "Atos 4:32",
@@ -968,11 +1160,13 @@
     },
     "242": {
       "reference": "Hebreus 7:25",
-      "text": "Portanto, ele também pode salvar de maneira completa os que se aproximam de Deus por meio dele, visto que ele vive para sempre para interceder por eles."
+      "text": "Portanto, ele também pode salvar de maneira completa os que se aproximam de Deus por meio dele, visto que ele vive para sempre para interceder por eles.",
+      "html": "Portanto, ele também pode salvar de maneira completa os que se aproximam de <em>Deus</em> por meio dele, visto que ele vive para sempre para interceder por eles."
     },
     "243": {
       "reference": "Romanos 12:3",
-      "text": "Pois, pela graça que me foi dada, digo a cada um dentre vós que não se estime mais do que convém se estimar; em vez disso, cada um estime a si mesmo com bom senso, conforme a medida de fé que Deus repartiu a cada um."
+      "text": "Pois, pela graça que me foi dada, digo a cada um dentre vós que não se estime mais do que convém se estimar; em vez disso, cada um estime a si mesmo com bom senso, conforme a medida de fé que Deus repartiu a cada um.",
+      "html": "Pois, pela <strong>graça</strong> que me foi dada, digo a cada um dentre vós que não se estime mais do que convém se estimar; em vez disso, cada um estime a si mesmo com bom senso, conforme a medida de fé que <strong>Deus</strong> repartiu a cada um."
     },
     "244": {
       "reference": "João 15:7",
@@ -980,15 +1174,18 @@
     },
     "245": {
       "reference": "Marcos 10:45",
-      "text": "Porque também não veio o Filho do homem para ser servido, mas para servir, e dar sua vida em resgate por muitos."
+      "text": "Porque também não veio o Filho do homem para ser servido, mas para servir, e dar sua vida em resgate por muitos.",
+      "html": "Porque também não veio o Filho do homem para ser servido, mas para servir, e dar sua <strong>vida</strong> em resgate por muitos."
     },
     "246": {
       "reference": "Levítico 19:18",
-      "text": "Não te vingarás, nem guardarás rancor aos filhos de teu povo: mas amarás a teu próximo como a ti mesmo: Eu sou o SENHOR."
+      "text": "Não te vingarás, nem guardarás rancor aos filhos de teu povo: mas amarás a teu próximo como a ti mesmo: Eu sou o SENHOR.",
+      "html": "Não te vingarás, nem guardarás rancor aos filhos de teu povo: mas amarás a teu próximo como a ti mesmo: Eu sou o <strong>SENHOR</strong>."
     },
     "247": {
       "reference": "1 João 1:5",
-      "text": "E esta é a mensagem que dele ouvimos, e vos anunciamos: que Deus é luz, e não há nele nada de trevas."
+      "text": "E esta é a mensagem que dele ouvimos, e vos anunciamos: que Deus é luz, e não há nele nada de trevas.",
+      "html": "E esta é a mensagem que dele ouvimos, e vos anunciamos: que <strong>Deus</strong> é <strong>luz</strong>, e não há nele nada de trevas."
     },
     "248": {
       "reference": "Atos 17:28",
@@ -996,7 +1193,8 @@
     },
     "249": {
       "reference": "1 Pedro 4:10",
-      "text": "Cada um sirva aos outros segundo o dom que recebeu, como bons administradores da variada graça de Deus."
+      "text": "Cada um sirva aos outros segundo o dom que recebeu, como bons administradores da variada graça de Deus.",
+      "html": "Cada um sirva aos outros segundo o dom que recebeu, como bons administradores da variada <em>graça</em> de <em>Deus</em>."
     },
     "250": {
       "reference": "Filipenses 2:3",
@@ -1004,11 +1202,13 @@
     },
     "251": {
       "reference": "Efésios 6:1",
-      "text": "Filhos, sede obedientes aos vossos pais no Senhor, porque isso é justo."
+      "text": "Filhos, sede obedientes aos vossos pais no Senhor, porque isso é justo.",
+      "html": "Filhos, sede obedientes aos vossos pais no <em>Senhor</em>, porque isso é justo."
     },
     "252": {
       "reference": "Isaías 55:8",
-      "text": "Pois meus pensamentos não são vossos pensamentos, nem vossos caminhos são meus caminhos, diz o SENHOR."
+      "text": "Pois meus pensamentos não são vossos pensamentos, nem vossos caminhos são meus caminhos, diz o SENHOR.",
+      "html": "Pois meus pensamentos não são vossos pensamentos, nem vossos caminhos são meus caminhos, diz o <em>SENHOR</em>."
     },
     "253": {
       "reference": "1 Pedro 5:7",
@@ -1020,23 +1220,28 @@
     },
     "255": {
       "reference": "João 6:63",
-      "text": "O Espírito é o que vivifica, a carne para nada aproveita; as palavras que eu vos digo são espírito e são vida."
+      "text": "O Espírito é o que vivifica, a carne para nada aproveita; as palavras que eu vos digo são espírito e são vida.",
+      "html": "O <em>Espírito</em> é o que vivifica, a carne para nada aproveita; as palavras que eu vos digo são <em>espírito</em> e são vida."
     },
     "256": {
       "reference": "Isaías 51:1",
-      "text": "Ouvi-me, vós que seguis a justiça, os que buscais ao SENHOR; olhai para a rocha de onde fostes cortados, e para a escavação do poço de onde fostes cavados."
+      "text": "Ouvi-me, vós que seguis a justiça, os que buscais ao SENHOR; olhai para a rocha de onde fostes cortados, e para a escavação do poço de onde fostes cavados.",
+      "html": "Ouvi-me, vós que seguis a <strong>justiça</strong>, os que buscais ao <strong>SENHOR</strong>; olhai para a rocha de onde fostes cortados, e para a escavação do poço de onde fostes cavados."
     },
     "257": {
       "reference": "Mateus 25:40",
-      "text": "E o Rei lhes responderá: “Em verdade vos digo que, todas as vezes que fizestes a um destes menores dos meus irmãos, fizestes a mim”."
+      "text": "E o Rei lhes responderá: “Em verdade vos digo que, todas as vezes que fizestes a um destes menores dos meus irmãos, fizestes a mim”.",
+      "html": "E o Rei lhes responderá: “Em <strong>verdade</strong> vos digo que, todas as vezes que fizestes a um destes menores dos meus irmãos, fizestes a mim”."
     },
     "258": {
       "reference": "Gênesis 1:29",
-      "text": "E disse Deus: Eis que vos dei toda erva que dá semente, que está sobre a face de toda a terra; e toda árvore em que há fruto de árvore que dá semente, vos será para comer."
+      "text": "E disse Deus: Eis que vos dei toda erva que dá semente, que está sobre a face de toda a terra; e toda árvore em que há fruto de árvore que dá semente, vos será para comer.",
+      "html": "E disse <strong>Deus</strong>: Eis que vos dei toda erva que dá semente, que está sobre a face de toda a terra; e toda árvore em que há fruto de árvore que dá semente, vos será para comer."
     },
     "259": {
       "reference": "João 4:14",
-      "text": "Porém aquele que beber da água que eu lhe der, para sempre não terá sede, mas a água que eu lhe der se fará nele fonte de água, que salte para vida eterna."
+      "text": "Porém aquele que beber da água que eu lhe der, para sempre não terá sede, mas a água que eu lhe der se fará nele fonte de água, que salte para vida eterna.",
+      "html": "Porém aquele que beber da água que eu lhe der, para sempre não terá sede, mas a água que eu lhe der se fará nele fonte de água, que salte para <strong>vida</strong> eterna."
     },
     "260": {
       "reference": "Mateus 7:24",
@@ -1044,27 +1249,33 @@
     },
     "261": {
       "reference": "2 Coríntios 12:9",
-      "text": "Mas ele me disse: “Minha graça te basta, porque meu poder se aperfeiçoa na fraqueza”. Por isso, com muito prazer, eu me orgulharei nas minhas fraquezas, para que o poder de Cristo habite em mim."
+      "text": "Mas ele me disse: “Minha graça te basta, porque meu poder se aperfeiçoa na fraqueza”. Por isso, com muito prazer, eu me orgulharei nas minhas fraquezas, para que o poder de Cristo habite em mim.",
+      "html": "Mas ele me disse: “Minha <strong>graça</strong> te basta, porque meu <strong>poder</strong> se aperfeiçoa na fraqueza”. Por isso, com muito prazer, eu me orgulharei nas minhas fraquezas, para que o poder de Cristo habite em mim."
     },
     "262": {
       "reference": "Romanos 3:24",
-      "text": "e são justificados gratuitamente pela sua graça, por meio da redenção que há em Cristo Jesus."
+      "text": "e são justificados gratuitamente pela sua graça, por meio da redenção que há em Cristo Jesus.",
+      "html": "e são justificados gratuitamente pela sua <strong>graça</strong>, por meio da redenção que há em <strong>Cristo</strong> Jesus."
     },
     "263": {
       "reference": "Mateus 5:9",
-      "text": "Benditos são os pacíficos, porque eles serão chamados filhos de Deus."
+      "text": "Benditos são os pacíficos, porque eles serão chamados filhos de Deus.",
+      "html": "Benditos são os pacíficos, porque eles serão chamados filhos de <strong>Deus</strong>."
     },
     "264": {
       "reference": "Josué 1:9",
-      "text": "Olha que te mando que te esforces e sejas valente: não temas nem desmaies, porque o SENHOR teu Deus será contigo onde quer que fores."
+      "text": "Olha que te mando que te esforces e sejas valente: não temas nem desmaies, porque o SENHOR teu Deus será contigo onde quer que fores.",
+      "html": "Olha que te mando que te esforces e sejas valente: não temas nem desmaies, porque o <strong>SENHOR</strong> teu <strong>Deus</strong> será contigo onde quer que fores."
     },
     "265": {
       "reference": "1 Coríntios 10:31",
-      "text": "Portanto, ao comer, ou ao beber, ou ao fazer qualquer coisa, fazei tudo para a glória de Deus."
+      "text": "Portanto, ao comer, ou ao beber, ou ao fazer qualquer coisa, fazei tudo para a glória de Deus.",
+      "html": "Portanto, ao comer, ou ao beber, ou ao fazer qualquer coisa, fazei tudo para a <em>glória</em> de <em>Deus</em>."
     },
     "266": {
       "reference": "Colossenses 3:23",
-      "text": "E tudo quanto fizerdes, fazei de coração, como para o Senhor, e não para as pessoas."
+      "text": "E tudo quanto fizerdes, fazei de coração, como para o Senhor, e não para as pessoas.",
+      "html": "E tudo quanto fizerdes, fazei de <strong>coração</strong>, como para o <strong>Senhor</strong>, e não para as pessoas."
     },
     "267": {
       "reference": "Josué 1:8",
@@ -1072,71 +1283,88 @@
     },
     "268": {
       "reference": "Efésios 5:1",
-      "text": "Portanto, sede imitadores de Deus, como filhos amados;"
+      "text": "Portanto, sede imitadores de Deus, como filhos amados;",
+      "html": "Portanto, sede imitadores de <strong>Deus</strong>, como filhos amados;"
     },
     "269": {
       "reference": "Romanos 12:9",
-      "text": "O amor seja sem hipocrisia. Odiai o mal, e apegai-vos ao bem."
+      "text": "O amor seja sem hipocrisia. Odiai o mal, e apegai-vos ao bem.",
+      "html": "O <strong>amor</strong> seja sem hipocrisia. Odiai o mal, e apegai-vos ao bem."
     },
     "270": {
       "reference": "João 20:31",
-      "text": "Porém estes estão escritos, para que creiais que Jesus é o Cristo, o Filho de Deus; e para que crendo, tenhais vida em seu nome."
+      "text": "Porém estes estão escritos, para que creiais que Jesus é o Cristo, o Filho de Deus; e para que crendo, tenhais vida em seu nome.",
+      "html": "Porém estes estão escritos, para que creiais que <strong>Jesus</strong> é o <strong>Cristo</strong>, o Filho de Deus; e para que crendo, tenhais vida em seu nome."
     },
     "271": {
       "reference": "Efésios 6:18",
-      "text": "orando em todo tempo com toda oração e súplica no Espírito, e vigiando nisso com toda perseverança e súplica por todos os santos,"
+      "text": "orando em todo tempo com toda oração e súplica no Espírito, e vigiando nisso com toda perseverança e súplica por todos os santos,",
+      "html": "orando em todo tempo com toda oração e súplica no <strong>Espírito</strong>, e vigiando nisso com toda perseverança e súplica por todos os santos,"
     },
     "272": {
       "reference": "Mateus 3:16",
-      "text": "E tendo Jesus sido batizado, subiu logo da água. E eis que os céus se lhe abriram, e ele viu o Espírito de Deus descendo como uma pomba, vindo sobre ele."
+      "text": "E tendo Jesus sido batizado, subiu logo da água. E eis que os céus se lhe abriram, e ele viu o Espírito de Deus descendo como uma pomba, vindo sobre ele.",
+      "html": "E tendo <strong>Jesus</strong> sido batizado, subiu logo da água. E eis que os céus se lhe abriram, e ele viu o <strong>Espírito</strong> de Deus descendo como uma pomba, vindo sobre ele."
     },
     "273": {
       "reference": "Colossenses 1:28",
-      "text": "Ele é quem anunciamos, advertindo a toda pessoa, e ensinando a toda pessoa, com toda sabedoria; a fim de que apresentemos toda pessoa como completa em Cristo Jesus."
+      "text": "Ele é quem anunciamos, advertindo a toda pessoa, e ensinando a toda pessoa, com toda sabedoria; a fim de que apresentemos toda pessoa como completa em Cristo Jesus.",
+      "html": "Ele é quem anunciamos, advertindo a toda pessoa, e ensinando a toda pessoa, com toda <strong>sabedoria</strong>; a fim de que apresentemos toda pessoa como completa em <strong>Cristo</strong> Jesus."
     },
     "274": {
       "reference": "João 14:21",
-      "text": "Quem tem meus mandamentos, e os guarda, esse é o que me ama; e quem a mim me ama, será amado de meu Pai, e eu o amarei, e a ele me manifestarei."
+      "text": "Quem tem meus mandamentos, e os guarda, esse é o que me ama; e quem a mim me ama, será amado de meu Pai, e eu o amarei, e a ele me manifestarei.",
+      "html": "Quem tem meus mandamentos, e os guarda, esse é o que me ama; e quem a mim me ama, será amado de meu <strong>Pai</strong>, e eu o amarei, e a ele me manifestarei."
     },
     "275": {
       "reference": "Lucas 12:32",
-      "text": "Não temas, ó pequeno rebanho; porque vosso Pai se agradou de dar a vós o Reino."
+      "text": "Não temas, ó pequeno rebanho; porque vosso Pai se agradou de dar a vós o Reino.",
+      "html": "Não temas, ó pequeno rebanho; porque vosso <strong>Pai</strong> se agradou de dar a vós o <strong>Reino</strong>."
     },
     "276": {
       "reference": "Tiago 2:1",
-      "text": "Meus irmãos, não tenhais a fé do nosso glorioso Senhor Jesus Cristo em acepção de pessoas."
+      "text": "Meus irmãos, não tenhais a fé do nosso glorioso Senhor Jesus Cristo em acepção de pessoas.",
+      "html": "Meus irmãos, não tenhais a fé do nosso glorioso <strong>Senhor</strong> <strong>Jesus</strong> Cristo em acepção de pessoas."
     },
     "277": {
       "reference": "1 João 5:11",
-      "text": "E este é o testemunho: que Deus nos deu a vida eterna; e essa vida está no seu Filho."
+      "text": "E este é o testemunho: que Deus nos deu a vida eterna; e essa vida está no seu Filho.",
+      "html": "E este é o testemunho: que <strong>Deus</strong> nos deu a <strong>vida</strong> eterna; e essa vida está no seu Filho."
     },
     "278": {
       "reference": "Apocalipse 14:6",
-      "text": "E eu vi outro anjo voando tendo o evangelho eterno, para proclamá-lo aos que habitam sobre a terra, e a toda nação, tribo, língua e povo;"
+      "text": "E eu vi outro anjo voando tendo o evangelho eterno, para proclamá-lo aos que habitam sobre a terra, e a toda nação, tribo, língua e povo;",
+      "html": "E eu vi outro anjo voando tendo o evangelho <strong>eterno</strong>, para proclamá-lo aos que habitam sobre a terra, e a toda nação, tribo, língua e povo;"
     },
     "279": {
       "reference": "1 Pedro 2:21",
-      "text": "Pois para isto fostes chamados, porque também Cristo sofreu por nós, deixando-nos exemplo, para que sigais os seus passos."
+      "text": "Pois para isto fostes chamados, porque também Cristo sofreu por nós, deixando-nos exemplo, para que sigais os seus passos.",
+      "html": "Pois para isto fostes chamados, porque também <strong>Cristo</strong> sofreu por nós, deixando-nos exemplo, para que sigais os seus passos."
     },
     "280": {
       "reference": "Romanos 1:17",
-      "text": "Pois no Evangelho se revela a justiça de Deus de fé em fé; como está escrito: O justo viverá pela fé. Habacuque 2:4"
+      "text": "Pois no Evangelho se revela a justiça de Deus de fé em fé; como está escrito: O justo viverá pela fé. Habacuque 2:4",
+      "html": "Pois no Evangelho se revela a <em>justiça</em> de <em>Deus</em> de fé em fé; como está escrito: O justo viverá pela fé. Habacuque 2:4"
     },
     "281": {
       "reference": "Colossenses 1:9",
-      "text": "Por isso também, desde o dia que o ouvimos, não paramos de orar por vós, e de pedir que sejais cheios do conhecimento da sua vontade, em toda sabedoria e entendimento espiritual;"
+      "text": "Por isso também, desde o dia que o ouvimos, não paramos de orar por vós, e de pedir que sejais cheios do conhecimento da sua vontade, em toda sabedoria e entendimento espiritual;",
+      "html": "Por isso também, desde o dia que o ouvimos, não paramos de orar por vós, e de pedir que sejais cheios do conhecimento da sua vontade, em toda <strong>sabedoria</strong> e entendimento espiritual;"
     },
     "282": {
       "reference": "Efésios 4:32",
-      "text": "Em vez disso, sede benignos uns com os outros, misericordiosos, perdoando-vos uns aos outros, como também Deus vos perdoou em Cristo."
+      "text": "Em vez disso, sede benignos uns com os outros, misericordiosos, perdoando-vos uns aos outros, como também Deus vos perdoou em Cristo.",
+      "html": "Em vez disso, sede benignos uns com os outros, misericordiosos, perdoando-vos uns aos outros, como também <strong>Deus</strong> vos perdoou em <strong>Cristo</strong>."
     },
     "283": {
       "reference": "Isaías 41:10",
-      "text": "Não temas, porque eu estou contigo; não te assombres, porque eu sou teu Deus. Eu te fortaleço, te ajudo, e te sustento com a minha mão direita de justiça."
+      "text": "Não temas, porque eu estou contigo; não te assombres, porque eu sou teu Deus. Eu te fortaleço, te ajudo, e te sustento com a minha mão direita de justiça.",
+      "html": "Não temas, porque eu estou contigo; não te assombres, porque eu sou teu <strong>Deus</strong>. Eu te fortaleço, te ajudo, e te sustento com a minha mão direita de <strong>justiça</strong>."
     },
     "284": {
       "reference": "Salmos 37:4",
-      "text": "E agrada-te no SENHOR; e ele te dará os pedidos de teu coração."
+      "text": "E agrada-te no SENHOR; e ele te dará os pedidos de teu coração.",
+      "html": "E agrada-te no <strong>SENHOR</strong>; e ele te dará os pedidos de teu <strong>coração</strong>."
     },
     "285": {
       "reference": "1 João 5:14",
@@ -1144,7 +1372,8 @@
     },
     "286": {
       "reference": "Apocalipse 21:4",
-      "text": "E Deus limpará toda lágrima dos olhos deles; e não haverá mais morte, nem pranto, nem clamor, nem mais haverá dor; porque as primeiras coisas já passaram.”"
+      "text": "E Deus limpará toda lágrima dos olhos deles; e não haverá mais morte, nem pranto, nem clamor, nem mais haverá dor; porque as primeiras coisas já passaram.”",
+      "html": "E <strong>Deus</strong> limpará toda lágrima dos olhos deles; e não haverá mais morte, nem pranto, nem clamor, nem mais haverá dor; porque as primeiras coisas já passaram.”"
     },
     "287": {
       "reference": "Gálatas 6:9",
@@ -1152,19 +1381,23 @@
     },
     "288": {
       "reference": "Lucas 10:27",
-      "text": "E respondendo ele, disse: Amarás ao Senhor teu Deus de todo teu coração, e de toda tua alma, e de todas tuas forças, e de todo teu entendimento; e amarás a teu próximo como a ti mesmo."
+      "text": "E respondendo ele, disse: Amarás ao Senhor teu Deus de todo teu coração, e de toda tua alma, e de todas tuas forças, e de todo teu entendimento; e amarás a teu próximo como a ti mesmo.",
+      "html": "E respondendo ele, disse: Amarás ao <strong>Senhor</strong> teu <strong>Deus</strong> de todo teu coração, e de toda tua alma, e de todas tuas forças, e de todo teu entendimento; e amarás a teu próximo como a ti mesmo."
     },
     "289": {
       "reference": "2 Timóteo 1:13",
-      "text": "Preserva o exemplo das sãs palavras que tens ouvido de mim, na fé e no amor que há em Cristo Jesus."
+      "text": "Preserva o exemplo das sãs palavras que tens ouvido de mim, na fé e no amor que há em Cristo Jesus.",
+      "html": "Preserva o exemplo das sãs palavras que tens ouvido de mim, na fé e no <strong>amor</strong> que há em <strong>Cristo</strong> Jesus."
     },
     "290": {
       "reference": "Colossenses 3:17",
-      "text": "E tudo quanto fizerdes, por palavras ou por obras, fazei tudo no nome do Senhor Jesus, dando por meio dele graças ao Deus e Pai."
+      "text": "E tudo quanto fizerdes, por palavras ou por obras, fazei tudo no nome do Senhor Jesus, dando por meio dele graças ao Deus e Pai.",
+      "html": "E tudo quanto fizerdes, por palavras ou por obras, fazei tudo no nome do <strong>Senhor</strong> <strong>Jesus</strong>, dando por meio dele graças ao Deus e Pai."
     },
     "291": {
       "reference": "Efésios 4:29",
-      "text": "Não saia de vossa boca palavra imoral; mas sim a boa para a edificação conforme a necessidade; para que comunique graça aos que a ouvem."
+      "text": "Não saia de vossa boca palavra imoral; mas sim a boa para a edificação conforme a necessidade; para que comunique graça aos que a ouvem.",
+      "html": "Não saia de vossa boca palavra imoral; mas sim a boa para a edificação conforme a necessidade; para que comunique <strong>graça</strong> aos que a ouvem."
     },
     "292": {
       "reference": "Atos 2:44",
@@ -1172,23 +1405,28 @@
     },
     "293": {
       "reference": "1 João 4:16",
-      "text": "E nós conhecemos e cremos no amor que Deus tem por nós. Deus é amor, e quem está no amor está em Deus, e Deus nele."
+      "text": "E nós conhecemos e cremos no amor que Deus tem por nós. Deus é amor, e quem está no amor está em Deus, e Deus nele.",
+      "html": "E nós conhecemos e cremos no <strong>amor</strong> que <strong>Deus</strong> tem por nós. Deus é amor, e quem está no amor está em Deus, e Deus nele."
     },
     "294": {
       "reference": "2 Pedro 3:18",
-      "text": "Mas crescei em graça e conhecimento de nosso Senhor e Salvador Jesus Cristo. A ele seja a glória, tanto agora como no dia da eternidade, Amém!"
+      "text": "Mas crescei em graça e conhecimento de nosso Senhor e Salvador Jesus Cristo. A ele seja a glória, tanto agora como no dia da eternidade, Amém!",
+      "html": "Mas crescei em <strong>graça</strong> e conhecimento de nosso <strong>Senhor</strong> e Salvador Jesus Cristo. A ele seja a glória, tanto agora como no dia da eternidade, Amém!"
     },
     "295": {
       "reference": "2 Coríntios 1:3",
-      "text": "Bendito seja o Deus e Pai de nosso Senhor Jesus Cristo, o Pai das misericórdias, e o Deus de toda consolação,"
+      "text": "Bendito seja o Deus e Pai de nosso Senhor Jesus Cristo, o Pai das misericórdias, e o Deus de toda consolação,",
+      "html": "<em>Bendito</em> seja o <em>Deus</em> e Pai de nosso Senhor Jesus Cristo, o Pai das misericórdias, e o Deus de toda consolação,"
     },
     "296": {
       "reference": "Atos 20:35",
-      "text": "Em tudo eu vos tenho mostrado que trabalhando assim, é necessário dar suporte aos enfermos; e lembrar-se das palavras do Senhor Jesus, que disse: Mais bem-aventurado é dar do que receber."
+      "text": "Em tudo eu vos tenho mostrado que trabalhando assim, é necessário dar suporte aos enfermos; e lembrar-se das palavras do Senhor Jesus, que disse: Mais bem-aventurado é dar do que receber.",
+      "html": "Em tudo eu vos tenho mostrado que trabalhando assim, é necessário dar suporte aos enfermos; e lembrar-se das palavras do <em>Senhor</em> <em>Jesus</em>, que disse: Mais bem-aventurado é dar do que receber."
     },
     "297": {
       "reference": "2 Coríntios 13:14",
-      "text": "A graça do Senhor Jesus Cristo, e o amor de Deus, e a comunhão do Espírito Santo seja com todos vós. Amém.A Segunda Carta aos Coríntios foi escrita de Filipos, na Macedônia, e enviada por Tito e Lucas."
+      "text": "A graça do Senhor Jesus Cristo, e o amor de Deus, e a comunhão do Espírito Santo seja com todos vós. Amém.A Segunda Carta aos Coríntios foi escrita de Filipos, na Macedônia, e enviada por Tito e Lucas.",
+      "html": "A <em>graça</em> do <em>Senhor</em> Jesus Cristo, e o amor de Deus, e a comunhão do Espírito Santo seja com todos vós. Amém.A Segunda Carta aos Coríntios foi escrita de Filipos, na Macedônia, e enviada por Tito e Lucas."
     },
     "298": {
       "reference": "Jeremias 33:3",
@@ -1196,7 +1434,8 @@
     },
     "299": {
       "reference": "2 Pedro 1:19",
-      "text": "E temos a muito confiável palavra dos profetas; a qual vós fazeis bem ao prestardes atenção, como a uma luz que ilumina em lugar escuro, até que o dia clareie e a estrela da manhã se levante em vossos corações."
+      "text": "E temos a muito confiável palavra dos profetas; a qual vós fazeis bem ao prestardes atenção, como a uma luz que ilumina em lugar escuro, até que o dia clareie e a estrela da manhã se levante em vossos corações.",
+      "html": "E temos a muito confiável palavra dos profetas; a qual vós fazeis bem ao prestardes atenção, como a uma <strong>luz</strong> que ilumina em lugar escuro, até que o dia clareie e a estrela da manhã se levante em vossos corações."
     },
     "300": {
       "reference": "Efésios 5:15",
@@ -1204,7 +1443,8 @@
     },
     "301": {
       "reference": "2 Coríntios 3:4",
-      "text": "E tal confiança temos por Cristo para com Deus."
+      "text": "E tal confiança temos por Cristo para com Deus.",
+      "html": "E tal confiança temos por <strong>Cristo</strong> para com <strong>Deus</strong>."
     },
     "302": {
       "reference": "João 8:36",
@@ -1212,11 +1452,13 @@
     },
     "303": {
       "reference": "Isaías 26:3",
-      "text": "Tu guardarás em completa paz aquele que tem firme entendimento, pois ele confia em ti."
+      "text": "Tu guardarás em completa paz aquele que tem firme entendimento, pois ele confia em ti.",
+      "html": "Tu guardarás em completa <strong>paz</strong> aquele que tem firme entendimento, pois ele <strong>confia</strong> em ti."
     },
     "304": {
       "reference": "Romanos 13:8",
-      "text": "A ninguém devais coisa alguma, a não ser o amor uns aos outros, pois quem ama o outro tem cumprido a Lei."
+      "text": "A ninguém devais coisa alguma, a não ser o amor uns aos outros, pois quem ama o outro tem cumprido a Lei.",
+      "html": "A ninguém devais coisa alguma, a não ser o <strong>amor</strong> uns aos outros, pois quem ama o outro tem cumprido a Lei."
     },
     "305": {
       "reference": "1 Timóteo 4:14",
@@ -1224,23 +1466,28 @@
     },
     "306": {
       "reference": "Atos 2:21",
-      "text": "E será que todo aquele que chamar ao nome do Senhor será salvo."
+      "text": "E será que todo aquele que chamar ao nome do Senhor será salvo.",
+      "html": "E será que todo aquele que chamar ao nome do <strong>Senhor</strong> será salvo."
     },
     "307": {
       "reference": "Lucas 6:20",
-      "text": "Ele levantou os olhos aos seus discípulos, e disse: Benditos sois vós, os pobres, porque o Reino de Deus é vosso."
+      "text": "Ele levantou os olhos aos seus discípulos, e disse: Benditos sois vós, os pobres, porque o Reino de Deus é vosso.",
+      "html": "Ele levantou os olhos aos seus discípulos, e disse: Benditos sois vós, os pobres, porque o <strong>Reino</strong> de <strong>Deus</strong> é vosso."
     },
     "308": {
       "reference": "Gálatas 6:2",
-      "text": "Levai as cargas uns dos outros, e assim cumprireis a lei de Cristo."
+      "text": "Levai as cargas uns dos outros, e assim cumprireis a lei de Cristo.",
+      "html": "Levai as cargas uns dos outros, e assim cumprireis a lei de <strong>Cristo</strong>."
     },
     "309": {
       "reference": "Provérbios 4:23",
-      "text": "Acima de tudo o que se deve guardar, guarda o teu coração; porque dele procedem as saídas da vida."
+      "text": "Acima de tudo o que se deve guardar, guarda o teu coração; porque dele procedem as saídas da vida.",
+      "html": "Acima de tudo o que se deve guardar, guarda o teu <strong>coração</strong>; porque dele procedem as saídas da <strong>vida</strong>."
     },
     "310": {
       "reference": "Hebreus 4:16",
-      "text": "Portanto, acheguemo-nos com confiança ao trono da graça, para que possamos receber misericórdia e encontrar graça para sermos socorridos no tempo adequado."
+      "text": "Portanto, acheguemo-nos com confiança ao trono da graça, para que possamos receber misericórdia e encontrar graça para sermos socorridos no tempo adequado.",
+      "html": "Portanto, acheguemo-nos com confiança ao trono da <em>graça</em>, para que possamos receber <em>misericórdia</em> e encontrar graça para sermos socorridos no tempo adequado."
     },
     "311": {
       "reference": "Tito 1:9",
@@ -1252,19 +1499,23 @@
     },
     "313": {
       "reference": "Efésios 5:19",
-      "text": "falando entre vós com salmos, hinos e cânticos espirituais; cantando e louvando ao Senhor no vosso coração;"
+      "text": "falando entre vós com salmos, hinos e cânticos espirituais; cantando e louvando ao Senhor no vosso coração;",
+      "html": "falando entre vós com salmos, hinos e cânticos espirituais; cantando e louvando ao <strong>Senhor</strong> no vosso <strong>coração</strong>;"
     },
     "314": {
       "reference": "Romanos 11:33",
-      "text": "Ó profundidade das riquezas, tanto da sabedoria como do conhecimento de Deus! Quão incompreensíveis são os seus juízos, e inimagináveis os seus caminhos!"
+      "text": "Ó profundidade das riquezas, tanto da sabedoria como do conhecimento de Deus! Quão incompreensíveis são os seus juízos, e inimagináveis os seus caminhos!",
+      "html": "Ó profundidade das riquezas, tanto da <em>sabedoria</em> como do conhecimento de <em>Deus</em>! Quão incompreensíveis são os seus juízos, e inimagináveis os seus caminhos!"
     },
     "315": {
       "reference": "1 Coríntios 2:9",
-      "text": "Porém, assim como está escrito: “As coisas que o olho não viu, e não subiram que ao coração humano, são as que Deus preparou para os que o amam”. Isaías 64:4"
+      "text": "Porém, assim como está escrito: “As coisas que o olho não viu, e não subiram que ao coração humano, são as que Deus preparou para os que o amam”. Isaías 64:4",
+      "html": "Porém, assim como está escrito: “As coisas que o olho não viu, e não subiram que ao <strong>coração</strong> humano, são as que <strong>Deus</strong> preparou para os que o amam”. Isaías 64:4"
     },
     "316": {
       "reference": "Atos 20:24",
-      "text": "Mas de nenhuma dessas coisas eu dou importância, nem tenho minha vida por preciosa, para que com alegria eu cumpra minha carreira, e o trabalho que recebi do Senhor Jesus, para dar testemunho do Evangelho da graça de Deus."
+      "text": "Mas de nenhuma dessas coisas eu dou importância, nem tenho minha vida por preciosa, para que com alegria eu cumpra minha carreira, e o trabalho que recebi do Senhor Jesus, para dar testemunho do Evangelho da graça de Deus.",
+      "html": "Mas de nenhuma dessas coisas eu dou importância, nem tenho minha <strong>vida</strong> por preciosa, para que com <strong>alegria</strong> eu cumpra minha carreira, e o trabalho que recebi do Senhor Jesus, para dar testemunho do Evangelho da graça de Deus."
     },
     "317": {
       "reference": "João 14:3",
@@ -1272,7 +1523,8 @@
     },
     "318": {
       "reference": "Mateus 10:32",
-      "text": "Portanto, todo aquele que me der reconhecimento diante das pessoas, também eu o reconhecerei diante de meu Pai, que está nos céus."
+      "text": "Portanto, todo aquele que me der reconhecimento diante das pessoas, também eu o reconhecerei diante de meu Pai, que está nos céus.",
+      "html": "Portanto, todo aquele que me der reconhecimento diante das pessoas, também eu o reconhecerei diante de meu <strong>Pai</strong>, que está nos céus."
     },
     "319": {
       "reference": "Jó 19:25",
@@ -1280,19 +1532,23 @@
     },
     "320": {
       "reference": "Salmos 46:10",
-      "text": "Ficai quietos, e sabei que eu sou Deus; eu serei exaltado entre as nações; serei exaltado sobre a terra."
+      "text": "Ficai quietos, e sabei que eu sou Deus; eu serei exaltado entre as nações; serei exaltado sobre a terra.",
+      "html": "Ficai quietos, e sabei que eu sou <strong>Deus</strong>; eu serei exaltado entre as nações; serei exaltado sobre a terra."
     },
     "321": {
       "reference": "1 Tessalonicenses 5:23",
-      "text": "E o próprio Deus da paz vos santifique em tudo; e que todo o vosso espírito, alma e corpo sejam preservados irrepreensíveis na vinda do nosso Senhor Jesus Cristo."
+      "text": "E o próprio Deus da paz vos santifique em tudo; e que todo o vosso espírito, alma e corpo sejam preservados irrepreensíveis na vinda do nosso Senhor Jesus Cristo.",
+      "html": "E o próprio <strong>Deus</strong> da <strong>paz</strong> vos santifique em tudo; e que todo o vosso espírito, alma e corpo sejam preservados irrepreensíveis na vinda do nosso Senhor Jesus Cristo."
     },
     "322": {
       "reference": "Romanos 5:5",
-      "text": "E a esperança não frustra, porque o amor de Deus está derramado em nossos corações pelo Espírito Santo que nos foi dado."
+      "text": "E a esperança não frustra, porque o amor de Deus está derramado em nossos corações pelo Espírito Santo que nos foi dado.",
+      "html": "E a <strong>esperança</strong> não frustra, porque o <strong>amor</strong> de Deus está derramado em nossos corações pelo Espírito Santo que nos foi dado."
     },
     "323": {
       "reference": "Atos 2:46",
-      "text": "E perseverando a cada dia em concordância no Templo, e partindo o pão de casa em casa, comiam juntos com alegria e sinceridade de coração."
+      "text": "E perseverando a cada dia em concordância no Templo, e partindo o pão de casa em casa, comiam juntos com alegria e sinceridade de coração.",
+      "html": "E perseverando a cada dia em concordância no Templo, e partindo o pão de casa em casa, comiam juntos com <strong>alegria</strong> e sinceridade de <strong>coração</strong>."
     },
     "324": {
       "reference": "João 12:32",
@@ -1300,7 +1556,8 @@
     },
     "325": {
       "reference": "João 5:20",
-      "text": "Porque o Pai ama ao Filho, e todas as coisas que faz lhe mostra; e maiores obras que estas lhe mostrará, para que vós vos maravilheis."
+      "text": "Porque o Pai ama ao Filho, e todas as coisas que faz lhe mostra; e maiores obras que estas lhe mostrará, para que vós vos maravilheis.",
+      "html": "Porque o <strong>Pai</strong> ama ao Filho, e todas as coisas que faz lhe mostra; e maiores obras que estas lhe mostrará, para que vós vos maravilheis."
     },
     "326": {
       "reference": "Apocalipse 2:3",
@@ -1308,19 +1565,23 @@
     },
     "327": {
       "reference": "Filipenses 2:13",
-      "text": "pois é Deus quem opera em vós tanto o querer como o agir, conforme a sua boa vontade."
+      "text": "pois é Deus quem opera em vós tanto o querer como o agir, conforme a sua boa vontade.",
+      "html": "pois é <strong>Deus</strong> quem opera em vós tanto o querer como o agir, conforme a sua boa vontade."
     },
     "328": {
       "reference": "1 Pedro 1:13",
-      "text": "Portanto, preparai as vossas mentes, sede sóbrios, e esperai completamente na graça que vos será trazida na revelação de Jesus Cristo."
+      "text": "Portanto, preparai as vossas mentes, sede sóbrios, e esperai completamente na graça que vos será trazida na revelação de Jesus Cristo.",
+      "html": "Portanto, preparai as vossas mentes, sede sóbrios, e esperai completamente na <strong>graça</strong> que vos será trazida na revelação de <strong>Jesus</strong> Cristo."
     },
     "329": {
       "reference": "Hebreus 13:1",
-      "text": "Permaneça o amor fraternal."
+      "text": "Permaneça o amor fraternal.",
+      "html": "Permaneça o <strong>amor</strong> fraternal."
     },
     "330": {
       "reference": "Colossenses 2:6",
-      "text": "Portanto, assim como recebestes Cristo Jesus, o Senhor, assim também andai nele;"
+      "text": "Portanto, assim como recebestes Cristo Jesus, o Senhor, assim também andai nele;",
+      "html": "Portanto, assim como recebestes <strong>Cristo</strong> <strong>Jesus</strong>, o Senhor, assim também andai nele;"
     },
     "331": {
       "reference": "Romanos 12:15",
@@ -1328,35 +1589,43 @@
     },
     "332": {
       "reference": "Mateus 6:14",
-      "text": "Porque se perdoardes às pessoas suas ofensas, vosso Pai celestial também vos perdoará;"
+      "text": "Porque se perdoardes às pessoas suas ofensas, vosso Pai celestial também vos perdoará;",
+      "html": "Porque se perdoardes às pessoas suas ofensas, vosso <em>Pai</em> celestial também vos perdoará;"
     },
     "333": {
       "reference": "Lucas 4:14",
-      "text": "Então Jesus, no poder do Espírito, voltou para a Galileia, e sua fama se espalhou por toda a região ao redor."
+      "text": "Então Jesus, no poder do Espírito, voltou para a Galileia, e sua fama se espalhou por toda a região ao redor.",
+      "html": "Então <em>Jesus</em>, no <em>poder</em> do Espírito, voltou para a Galileia, e sua fama se espalhou por toda a região ao redor."
     },
     "334": {
       "reference": "Salmos 46:1",
-      "text": "Deus é nosso refúgio e força; socorro oportuno nas angústias."
+      "text": "Deus é nosso refúgio e força; socorro oportuno nas angústias.",
+      "html": "<em>Deus</em> é nosso <em>refúgio</em> e força; socorro oportuno nas angústias."
     },
     "335": {
       "reference": "3 João 1:3",
-      "text": "Pois muito me alegrei quando irmãos chegaram, e testemunharam da tua verdade, como tu andas na verdade."
+      "text": "Pois muito me alegrei quando irmãos chegaram, e testemunharam da tua verdade, como tu andas na verdade.",
+      "html": "Pois muito me alegrei quando irmãos chegaram, e testemunharam da tua <strong>verdade</strong>, como tu andas na <strong>verdade</strong>."
     },
     "336": {
       "reference": "João 14:13",
-      "text": "E tudo quanto pedirdes em meu nome, eu o farei; para que o Pai seja glorificado no Filho."
+      "text": "E tudo quanto pedirdes em meu nome, eu o farei; para que o Pai seja glorificado no Filho.",
+      "html": "E tudo quanto pedirdes em meu nome, eu o farei; para que o <em>Pai</em> seja glorificado no Filho."
     },
     "337": {
       "reference": "Hebreus 6:1",
-      "text": "Portanto deixemos os tópicos elementares da doutrina de Cristo, e prossigamos adiante até a maturidade, sem lançarmos de novo o fundamento da conversão de obras mortas, e da fé em Deus,"
+      "text": "Portanto deixemos os tópicos elementares da doutrina de Cristo, e prossigamos adiante até a maturidade, sem lançarmos de novo o fundamento da conversão de obras mortas, e da fé em Deus,",
+      "html": "Portanto deixemos os tópicos elementares da doutrina de <strong>Cristo</strong>, e prossigamos adiante até a maturidade, sem lançarmos de novo o fundamento da conversão de obras mortas, e da fé em <strong>Deus</strong>,"
     },
     "338": {
       "reference": "1 João 4:4",
-      "text": "Filhinhos, vós sois de Deus, e tendes vencido esses; pois maior é o que está em vós do que o que está no mundo."
+      "text": "Filhinhos, vós sois de Deus, e tendes vencido esses; pois maior é o que está em vós do que o que está no mundo.",
+      "html": "Filhinhos, vós sois de <strong>Deus</strong>, e tendes vencido esses; pois maior é o que está em vós do que o que está no mundo."
     },
     "339": {
       "reference": "Salmos 139:1",
-      "text": "SENHOR, tu me examinas e me conheces."
+      "text": "SENHOR, tu me examinas e me conheces.",
+      "html": "<strong>SENHOR</strong>, tu me examinas e me conheces."
     },
     "340": {
       "reference": "1 João 2:3",
@@ -1364,7 +1633,8 @@
     },
     "341": {
       "reference": "2 Timóteo 2:2",
-      "text": "E o que de mim ouviste entre muitas testemunhas, confia-o a pessoas fiéis, que sejam competentes para ensinar também a outros."
+      "text": "E o que de mim ouviste entre muitas testemunhas, confia-o a pessoas fiéis, que sejam competentes para ensinar também a outros.",
+      "html": "E o que de mim ouviste entre muitas testemunhas, <strong>confia</strong>-o a pessoas fiéis, que sejam competentes para ensinar também a outros."
     },
     "342": {
       "reference": "João 10:9",
@@ -1372,7 +1642,8 @@
     },
     "343": {
       "reference": "Apocalipse 4:11",
-      "text": "“Digno és tu, Senhor, de receberes glória, honra e poder; porque tu criaste todas as coisas, e por causa da tua vontade elas são e foram criadas!”"
+      "text": "“Digno és tu, Senhor, de receberes glória, honra e poder; porque tu criaste todas as coisas, e por causa da tua vontade elas são e foram criadas!”",
+      "html": "“Digno és tu, <strong>Senhor</strong>, de receberes <strong>glória</strong>, honra e poder; porque tu criaste todas as coisas, e por causa da tua vontade elas são e foram criadas!”"
     },
     "344": {
       "reference": "Apocalipse 22:12",
@@ -1384,27 +1655,33 @@
     },
     "346": {
       "reference": "Lucas 1:32",
-      "text": "Ele será grande, e será chamado Filho do Altíssimo; e o Senhor Deus lhe dará o trono de Davi, seu ancestral."
+      "text": "Ele será grande, e será chamado Filho do Altíssimo; e o Senhor Deus lhe dará o trono de Davi, seu ancestral.",
+      "html": "Ele será grande, e será chamado Filho do Altíssimo; e o <strong>Senhor</strong> <strong>Deus</strong> lhe dará o trono de Davi, seu ancestral."
     },
     "347": {
       "reference": "Mateus 25:34",
-      "text": "Então o Rei dirá o rei aos que estiverem à sua direita: “Vinde, benditos de meu Pai! Herdai o Reino que está preparado para vós desde a fundação do mundo."
+      "text": "Então o Rei dirá o rei aos que estiverem à sua direita: “Vinde, benditos de meu Pai! Herdai o Reino que está preparado para vós desde a fundação do mundo.",
+      "html": "Então o Rei dirá o rei aos que estiverem à sua direita: “Vinde, benditos de meu <strong>Pai</strong>! Herdai o <strong>Reino</strong> que está preparado para vós desde a fundação do mundo."
     },
     "348": {
       "reference": "Salmos 23:1",
-      "text": "O SENHOR é meu pastor, nada me faltará."
+      "text": "O SENHOR é meu pastor, nada me faltará.",
+      "html": "O <strong>SENHOR</strong> é meu <strong>pastor</strong>, nada me faltará."
     },
     "349": {
       "reference": "1 Coríntios 1:10",
-      "text": "Mas eu vos rogo, irmãos, pelo nome do nosso Senhor Jesus Cristo, que todos faleis uma mesma coisa, e não haja divisões entre vós; antes estejais juntos com o mesmo entendimento, e com a mesma opinião."
+      "text": "Mas eu vos rogo, irmãos, pelo nome do nosso Senhor Jesus Cristo, que todos faleis uma mesma coisa, e não haja divisões entre vós; antes estejais juntos com o mesmo entendimento, e com a mesma opinião.",
+      "html": "Mas eu vos rogo, irmãos, pelo nome do nosso <em>Senhor</em> <em>Jesus</em> Cristo, que todos faleis uma mesma coisa, e não haja divisões entre vós; antes estejais juntos com o mesmo entendimento, e com a mesma opinião."
     },
     "350": {
       "reference": "Isaías 9:6",
-      "text": "Porque um menino nos nasceu, um filho nos foi dado; e o governo está sobre seus ombros; e seu nome se chama Maravilhoso, Conselheiro, Deus Forte, Pai da Eternidade, Príncipe da Paz."
+      "text": "Porque um menino nos nasceu, um filho nos foi dado; e o governo está sobre seus ombros; e seu nome se chama Maravilhoso, Conselheiro, Deus Forte, Pai da Eternidade, Príncipe da Paz.",
+      "html": "Porque um menino nos nasceu, um filho nos foi dado; e o governo está sobre seus ombros; e seu nome se chama Maravilhoso, Conselheiro, <strong>Deus</strong> Forte, <strong>Pai</strong> da Eternidade, Príncipe da Paz."
     },
     "351": {
       "reference": "Isaías 7:14",
-      "text": "Por isso o Senhor, ele mesmo, vos dará um sinal: eis que a virgem conceberá, e fará nascer um filho, e ela chamará seu nome Emanuel."
+      "text": "Por isso o Senhor, ele mesmo, vos dará um sinal: eis que a virgem conceberá, e fará nascer um filho, e ela chamará seu nome Emanuel.",
+      "html": "Por isso o <em>Senhor</em>, ele mesmo, vos dará um sinal: eis que a virgem conceberá, e fará nascer um filho, e ela chamará seu nome Emanuel."
     },
     "352": {
       "reference": "Miqueias 5:2",
@@ -1416,23 +1693,28 @@
     },
     "354": {
       "reference": "João 1:9",
-      "text": "Esta era a luz verdadeira, que ilumina a todo ser humano que vem ao mundo."
+      "text": "Esta era a luz verdadeira, que ilumina a todo ser humano que vem ao mundo.",
+      "html": "Esta era a <strong>luz</strong> verdadeira, que ilumina a todo ser humano que vem ao mundo."
     },
     "355": {
       "reference": "Mateus 1:18",
-      "text": "E o nascimento de Jesus Cristo foi assim: estando sua mãe Maria desposada com José, antes que se ajuntassem, ela foi achada grávida do Espírito Santo."
+      "text": "E o nascimento de Jesus Cristo foi assim: estando sua mãe Maria desposada com José, antes que se ajuntassem, ela foi achada grávida do Espírito Santo.",
+      "html": "E o nascimento de <strong>Jesus</strong> <strong>Cristo</strong> foi assim: estando sua mãe Maria desposada com José, antes que se ajuntassem, ela foi achada grávida do Espírito Santo."
     },
     "356": {
       "reference": "Lucas 1:35",
-      "text": "O anjo lhe respondeu: O Espírito Santo virá sobre ti, e o poder do Altíssimo te cobrirá com a sua sombra. Por isso o Santo que nascerá de ti será chamado Filho de Deus."
+      "text": "O anjo lhe respondeu: O Espírito Santo virá sobre ti, e o poder do Altíssimo te cobrirá com a sua sombra. Por isso o Santo que nascerá de ti será chamado Filho de Deus.",
+      "html": "O anjo lhe respondeu: O <strong>Espírito</strong> <strong>Santo</strong> virá sobre ti, e o poder do Altíssimo te cobrirá com a sua sombra. Por isso o Santo que nascerá de ti será chamado Filho de Deus."
     },
     "357": {
       "reference": "Mateus 1:21",
-      "text": "E ela dará à luz um filho, e tu chamarás seu nome Jesus; porque ele salvará seu povo de seus pecados."
+      "text": "E ela dará à luz um filho, e tu chamarás seu nome Jesus; porque ele salvará seu povo de seus pecados.",
+      "html": "E ela dará à <strong>luz</strong> um filho, e tu chamarás seu nome <strong>Jesus</strong>; porque ele salvará seu povo de seus pecados."
     },
     "358": {
       "reference": "Gálatas 4:4",
-      "text": "Mas quando o tempo se completou, Deus enviou o seu Filho, nascido de mulher, nascido sob a Lei,"
+      "text": "Mas quando o tempo se completou, Deus enviou o seu Filho, nascido de mulher, nascido sob a Lei,",
+      "html": "Mas quando o tempo se completou, <strong>Deus</strong> enviou o seu Filho, nascido de mulher, nascido sob a Lei,"
     },
     "359": {
       "reference": "Colossenses 2:9",
@@ -1440,7 +1722,8 @@
     },
     "360": {
       "reference": "Lucas 1:46",
-      "text": "Então Maria disse: A minha alma engrandece ao Senhor,"
+      "text": "Então Maria disse: A minha alma engrandece ao Senhor,",
+      "html": "Então Maria disse: A minha alma engrandece ao <strong>Senhor</strong>,"
     },
     "361": {
       "reference": "Hebreus 1:2",
@@ -1448,15 +1731,18 @@
     },
     "362": {
       "reference": "Lucas 12:15",
-      "text": "E disse-lhes: Olhai, e tomai cuidado com a ganância; porque a vida de alguém não consiste na abundância dos bens que possui."
+      "text": "E disse-lhes: Olhai, e tomai cuidado com a ganância; porque a vida de alguém não consiste na abundância dos bens que possui.",
+      "html": "E disse-lhes: Olhai, e tomai cuidado com a ganância; porque a <strong>vida</strong> de alguém não consiste na abundância dos bens que possui."
     },
     "363": {
       "reference": "Marcos 13:32",
-      "text": "Porém daquele dia e hora ninguém sabe, nem os anjos que estão no céu, nem o Filho, a não ser somente o Pai."
+      "text": "Porém daquele dia e hora ninguém sabe, nem os anjos que estão no céu, nem o Filho, a não ser somente o Pai.",
+      "html": "Porém daquele dia e hora ninguém sabe, nem os anjos que estão no céu, nem o Filho, a não ser somente o <strong>Pai</strong>."
     },
     "364": {
       "reference": "Apocalipse 1:8",
-      "text": "“Eu sou o Alfa e o Ômega, o princípio e o fim”,diz o Senhor, que é, e que era, e que virá, o Todo-Poderoso."
+      "text": "“Eu sou o Alfa e o Ômega, o princípio e o fim”,diz o Senhor, que é, e que era, e que virá, o Todo-Poderoso.",
+      "html": "“Eu sou o Alfa e o Ômega, o princípio e o fim”,diz o <strong>Senhor</strong>, que é, e que era, e que virá, o Todo-Poderoso."
     },
     "365": {
       "reference": "Gênesis 2:1",
@@ -1464,7 +1750,8 @@
     },
     "366": {
       "reference": "João 11:35",
-      "text": "Jesus chorou."
+      "text": "Jesus chorou.",
+      "html": "<em>Jesus</em> chorou."
     }
   }
 }

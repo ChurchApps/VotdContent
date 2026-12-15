@@ -99,6 +99,7 @@ export async function getVotd({ day, lang, translation, text, reference, baseUrl
     abbreviation: text ? "" : file?.abbreviation || res.translation.toUpperCase(),
     reference: reference ?? verse?.reference ?? "",
     text: text ?? verse?.text ?? "",
+    html: text ? "" : verse?.html || "",
     imageBaseUrl,
     imageConfig,
     data,
@@ -168,9 +169,19 @@ function parseCss(css) {
   return out;
 }
 
+const RESERVED_KEYS = new Set(["style", "x", "y", "width", "height"]);
+
 function mergeTextCfg(defaults, base = {}, aspect = {}) {
   const css = { ...parseCss(defaults.style), ...parseCss(base.style), ...parseCss(aspect.style) };
   const pad = css["padding"];
+  const tags = {};
+  for (const src of [base, aspect]) {
+    for (const [k, v] of Object.entries(src || {})) {
+      if (!RESERVED_KEYS.has(k) && typeof v === "string" && v.trim()) {
+        tags[k.toLowerCase()] = { ...tags[k.toLowerCase()], ...parseCss(v) };
+      }
+    }
+  }
   return {
     x: aspect.x ?? defaults.x,
     y: aspect.y ?? defaults.y,
@@ -188,7 +199,169 @@ function mergeTextCfg(defaults, base = {}, aspect = {}) {
     textShadow: css["text-shadow"] || "",
     opacity: css["opacity"] !== undefined ? parseFloat(css["opacity"]) : undefined,
     padding: pad ? (pad.endsWith("%") ? parseFloat(pad) / 100 : parseFloat(pad)) : 0,
+    tags,
   };
+}
+
+function quoteFontFamily(font) {
+  return String(font || "Georgia, serif")
+    .split(",")
+    .map((p) => {
+      const t = p.trim().replace(/^["']|["']$/g, "");
+      return /^(serif|sans-serif|monospace|cursive|fantasy|system-ui)$/i.test(t) ? t : `"${t}"`;
+    })
+    .join(", ");
+}
+
+function applyTextTransform(str, transform) {
+  if (transform === "uppercase") return str.toUpperCase();
+  if (transform === "lowercase") return str.toLowerCase();
+  if (transform === "capitalize") return str.replace(/\b\w/g, (c) => c.toUpperCase());
+  return str;
+}
+
+function parseRichTokens(html, baseCfg) {
+  const tokens = [];
+  const stack = [];
+  const parts = html.split(/(<\/?[a-zA-Z][a-zA-Z0-9-]*>)/g);
+
+  for (const part of parts) {
+    if (!part) continue;
+    const open = part.match(/^<([a-zA-Z][a-zA-Z0-9-]*)>$/);
+    if (open) { stack.push(open[1].toLowerCase()); continue; }
+    const close = part.match(/^<\/([a-zA-Z][a-zA-Z0-9-]*)>$/);
+    if (close) {
+      const idx = stack.lastIndexOf(close[1].toLowerCase());
+      if (idx !== -1) stack.splice(idx, 1);
+      continue;
+    }
+
+    const activeCss = {};
+    for (const t of stack) Object.assign(activeCss, baseCfg.tags?.[t] || {});
+    const fsRaw = activeCss["font-size"] || "";
+    const sizeScale = fsRaw.endsWith("em") ? parseFloat(fsRaw) || 1 : fsRaw.endsWith("%") ? (parseFloat(fsRaw) || 100) / 100 : 1;
+
+    const tokCfg = {
+      font: activeCss["font-family"] || baseCfg.font,
+      weight: activeCss["font-weight"] || baseCfg.weight,
+      fontStyle: activeCss["font-style"] ?? baseCfg.fontStyle,
+      color: activeCss["color"] || baseCfg.color,
+      background: activeCss["background"] || activeCss["background-color"] || "",
+      textTransform: activeCss["text-transform"] ?? baseCfg.textTransform,
+      textShadow: activeCss["text-shadow"] ?? baseCfg.textShadow,
+      sizeScale,
+    };
+
+    for (const word of part.trim().split(/\s+/).filter(Boolean)) {
+      tokens.push({ word: applyTextTransform(word, tokCfg.textTransform), cfg: tokCfg });
+    }
+  }
+  return tokens;
+}
+
+function drawRichTextBox(ctx, html, cfg, w, h) {
+  const tokens = parseRichTokens(html, cfg);
+  if (!tokens.length) return;
+
+  const bx = cfg.x * w, by = cfg.y * h, bw = cfg.width * w, bh = cfg.height * h;
+  const pad = (cfg.padding || 0) * Math.min(w, h);
+  const innerW = Math.max(10, bw - pad * 2);
+  const innerH = Math.max(10, bh - pad * 2);
+
+  if (cfg.background && cfg.background !== "none" && cfg.background !== "transparent") {
+    ctx.save();
+    ctx.fillStyle = cfg.background;
+    ctx.fillRect(bx, by, bw, bh);
+    ctx.restore();
+  }
+
+  const fontFor = (t, baseSize) => {
+    const s = Math.round(baseSize * t.cfg.sizeScale);
+    const st = t.cfg.fontStyle ? `${t.cfg.fontStyle} ` : "";
+    return `${st}${t.cfg.weight || 600} ${s}px ${quoteFontFamily(t.cfg.font)}`;
+  };
+
+  const lineHeightRatio = cfg.lineHeight || 1.35;
+
+  const layout = (baseSize) => {
+    const lines = [];
+    let cur = [], curW = 0, curMaxS = baseSize;
+    for (const tok of tokens) {
+      ctx.font = fontFor(tok, baseSize);
+      const ww = ctx.measureText(tok.word).width;
+      const spaceW = cur.length ? ctx.measureText(" ").width : 0;
+      const tokS = baseSize * tok.cfg.sizeScale;
+      if (ww > innerW) return null;
+      if (cur.length && curW + spaceW + ww > innerW) {
+        lines.push({ items: cur, width: curW, height: curMaxS * lineHeightRatio, maxSize: curMaxS });
+        cur = [{ tok, w: ww, space: 0 }];
+        curW = ww;
+        curMaxS = tokS;
+      } else {
+        cur.push({ tok, w: ww, space: spaceW });
+        curW += spaceW + ww;
+        curMaxS = Math.max(curMaxS, tokS);
+      }
+    }
+    if (cur.length) lines.push({ items: cur, width: curW, height: curMaxS * lineHeightRatio, maxSize: curMaxS });
+    const totalH = lines.reduce((acc, l) => acc + l.height, 0);
+    return totalH <= innerH ? { lines, totalH } : null;
+  };
+
+  const minSize = Math.round(Math.min(w, h) * 0.02);
+  let lo = minSize, hi = Math.round(innerH), bestSize = lo, best = null;
+  while (lo <= hi) {
+    const mid = (lo + hi) >> 1;
+    const res = layout(mid);
+    if (res) { bestSize = mid; best = res; lo = mid + 1; }
+    else hi = mid - 1;
+  }
+  if (!best) best = layout(minSize) || { lines: [], totalH: 0 };
+
+  const align = cfg.align || "center";
+  let y = by + pad + (innerH - best.totalH) / 2;
+
+  ctx.save();
+  if (typeof cfg.opacity === "number" && !Number.isNaN(cfg.opacity)) ctx.globalAlpha = cfg.opacity;
+  ctx.textAlign = "left";
+
+  for (const line of best.lines) {
+    let x = align === "left" ? bx + pad : align === "right" ? bx + bw - pad - line.width : bx + (bw - line.width) / 2;
+    const baseline = y + line.maxSize * 0.85;
+
+    for (const item of line.items) {
+      x += item.space;
+      const t = item.tok;
+      const s = Math.round(bestSize * t.cfg.sizeScale);
+      ctx.font = fontFor(t, bestSize);
+
+      if (t.cfg.background && t.cfg.background !== "none" && t.cfg.background !== "transparent") {
+        ctx.save();
+        ctx.shadowColor = "transparent";
+        ctx.fillStyle = t.cfg.background;
+        const padX = s * 0.16;
+        const padY = s * 0.12;
+        ctx.fillRect(x - padX, baseline - s * 0.85 - padY, item.w + padX * 2, s * 1.05 + padY * 2);
+        ctx.restore();
+      }
+
+      ctx.save();
+      ctx.fillStyle = t.cfg.color || "#ffffff";
+      const sh = parseShadow(t.cfg.textShadow, s * 0.25);
+      if (sh) {
+        ctx.shadowOffsetX = sh.offsetX;
+        ctx.shadowOffsetY = sh.offsetY;
+        ctx.shadowBlur = sh.blur;
+        ctx.shadowColor = sh.color;
+      }
+      ctx.fillText(t.word, x, baseline);
+      ctx.restore();
+
+      x += item.w;
+    }
+    y += line.height;
+  }
+  ctx.restore();
 }
 
 function parseShadow(str, fallbackBlur) {
@@ -356,9 +529,16 @@ export async function renderVotd(
   const refCfg = mergeTextCfg(DEFAULT_REF, cfg.reference, aspectCfg.reference);
 
   const base = votd.imageBaseUrl ? new URL("../../", votd.imageBaseUrl).href : BASE_URL;
-  await Promise.all([ensureCustomFont(verseCfg.font, base), ensureCustomFont(refCfg.font, base)]);
+  const tagFonts = Object.values(verseCfg.tags || {}).map((t) => t["font-family"]).filter(Boolean);
+  await Promise.all([
+    ensureCustomFont(verseCfg.font, base),
+    ensureCustomFont(refCfg.font, base),
+    ...tagFonts.map((f) => ensureCustomFont(f, base)),
+  ]);
 
-  if (votd.text) drawTextBox(ctx, votd.text, verseCfg, w, h);
+  const hasRichTags = votd.html && Object.keys(verseCfg.tags || {}).length > 0;
+  if (hasRichTags) drawRichTextBox(ctx, votd.html, verseCfg, w, h);
+  else if (votd.text) drawTextBox(ctx, votd.text, verseCfg, w, h);
   if (votd.reference) {
     const refLabel = votd.abbreviation ? `${votd.reference} (${votd.abbreviation})` : votd.reference;
     drawTextBox(ctx, refLabel, refCfg, w, h);
