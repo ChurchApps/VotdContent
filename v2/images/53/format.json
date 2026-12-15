@@ -1,69 +1,10 @@
 {
   "style": "",
-  "verse": {
-    "style": "font-family: Atmospheric; font-weight: 600; text-align: right; color: #111827; text-transform: uppercase; line-height: 1.32; text-shadow: none; padding: 2%;",
-    "strong": "color: #ffffff; background: #111827; text-shadow: none;"
-  },
-  "reference": {
-    "style": "font-family: Alegreya; font-weight: 600; text-align: right; color: #111827; text-shadow: none; padding: 1%;"
-  },
+  "verse": { "style": "font-family: Atmospheric; font-weight: 600; text-align: right; color: #111827; text-transform: uppercase; line-height: 1.32; text-shadow: none; padding: 2%;", "strong": "color: #ffffff; background: #111827; text-shadow: none;" },
+  "reference": { "style": "font-family: Alegreya; font-weight: 600; text-align: right; color: #111827; text-shadow: none; padding: 1%;" },
   "aspects": {
-    "16x9": {
-      "crop": {
-        "x": 0.5,
-        "y": 0.5,
-        "zoom": 1
-      },
-      "verse": {
-        "x": 0.042,
-        "y": 0.04,
-        "width": 0.928,
-        "height": 0.739
-      },
-      "reference": {
-        "x": 0.042,
-        "y": 0.799,
-        "width": 0.928,
-        "height": 0.075
-      }
-    },
-    "9x16": {
-      "crop": {
-        "x": 0.5,
-        "y": 0.5,
-        "zoom": 1
-      },
-      "verse": {
-        "y": 0.18,
-        "width": 0.86,
-        "height": 0.5,
-        "x": 0.07
-      },
-      "reference": {
-        "y": 0.71,
-        "width": 0.55,
-        "height": 0.05,
-        "x": 0.38
-      }
-    },
-    "1x1": {
-      "crop": {
-        "x": 0.5,
-        "y": 0.5,
-        "zoom": 1
-      },
-      "verse": {
-        "x": 0.04,
-        "y": 0.04,
-        "width": 0.93,
-        "height": 0.772
-      },
-      "reference": {
-        "x": 0.04,
-        "y": 0.832,
-        "width": 0.93,
-        "height": 0.065
-      }
-    }
+    "16x9": { "crop": { "x": 0.5, "y": 0.5, "zoom": 1 }, "verse": { "x": 0.042, "y": 0.04, "width": 0.928, "height": 0.739 }, "reference": { "x": 0.042, "y": 0.799, "width": 0.928, "height": 0.075 } },
+    "9x16": { "crop": { "x": 0.5, "y": 0.5, "zoom": 1 }, "verse": { "y": 0.18, "width": 0.86, "height": 0.5, "x": 0.07 }, "reference": { "y": 0.71, "width": 0.55, "height": 0.05, "x": 0.38 } },
+    "1x1": { "crop": { "x": 0.5, "y": 0.5, "zoom": 1 }, "verse": { "x": 0.04, "y": 0.04, "width": 0.93, "height": 0.772 }, "reference": { "x": 0.04, "y": 0.832, "width": 0.93, "height": 0.065 } }
   }
 }

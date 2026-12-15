@@ -686,8 +686,31 @@
       $(id).onchange = () => { applyStyleInputs(); scheduleDraw(); };
     }
 
+    function inlineJson(val) {
+      if (val === null || typeof val !== "object") return JSON.stringify(val);
+      if (Array.isArray(val)) return `[${val.map(inlineJson).join(", ")}]`;
+      const entries = Object.entries(val);
+      if (!entries.length) return "{}";
+      return `{ ${entries.map(([k, v]) => `${JSON.stringify(k)}: ${inlineJson(v)}`).join(", ")} }`;
+    }
+
+    function compactFormatJson(cfg) {
+      const lines = ["{"];
+      if (cfg.style !== undefined) lines.push(`  "style": ${JSON.stringify(cfg.style)},`);
+      if (cfg.verse) lines.push(`  "verse": ${inlineJson(cfg.verse)},`);
+      if (cfg.reference) lines.push(`  "reference": ${inlineJson(cfg.reference)},`);
+      lines.push('  "aspects": {');
+      const entries = Object.entries(cfg.aspects || {});
+      entries.forEach(([k, v], i) => {
+        lines.push(`    ${JSON.stringify(k)}: ${inlineJson(v)}${i < entries.length - 1 ? "," : ""}`);
+      });
+      lines.push("  }");
+      lines.push("}");
+      return lines.join("\n") + "\n";
+    }
+
     $("copyBtn").onclick = async () => {
-      await navigator.clipboard.writeText(JSON.stringify(config, null, 2));
+      await navigator.clipboard.writeText(compactFormatJson(config));
       $("copyBtn").textContent = "Copied!";
       setTimeout(() => ($("copyBtn").textContent = "Copy JSON"), 1500);
     };
