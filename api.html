@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="API & URL query reference for Verse of the Day v2 — daily Bible verses, translations, and on-the-fly image generation.">
+  <title>API - Verse of the Day</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="css/all.css" />
+  <style>
+    pre {
+      background: #161b22;
+      color: #e6edf3;
+      padding: 1rem 1.25rem;
+      border-radius: 8px;
+      font-size: 0.88rem;
+      overflow-x: auto;
+    }
+    code {
+      color: #0d6efd;
+    }
+    pre code {
+      color: inherit;
+    }
+    .api-card {
+      background: #fff;
+      border: 1px solid #e5e7eb;
+      border-radius: 12px;
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+    .url-box {
+      background: #f8f9fa;
+      border: 1px solid #dee2e6;
+      border-radius: 8px;
+      padding: 0.75rem 1rem;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.88rem;
+      word-break: break-all;
+    }
+  </style>
+</head>
+
+<body>
+  <nav id="navbar" class="fixed-top">
+    <div class="container">
+      <div class="row align-items-center h-100">
+        <div class="col-6 col-lg-2-5">
+          <a class="navbar-brand d-flex align-items-center" href="index.html">
+            <img src="images/logo.png" alt="Verse of the Day" class="logo">
+          </a>
+        </div>
+        <div class="col-6 col-lg-9-5 text-end d-flex justify-content-end align-items-center gap-2">
+          <a href="index.html" class="btn btn-outline-secondary">Today's Verse</a>
+          <a href="preview.html" class="btn btn-outline-primary">View All Days</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+  <div id="navSpacer"></div>
+
+  <main>
+    <div class="homeSection">
+      <div class="container">
+        <div class="row">
+          <div class="col-xl-10 offset-xl-1">
+            <h1 class="mb-2">Verse of the Day API (v2)</h1>
+            <p class="lead text-muted mb-4">
+              Query daily verses, switch languages and translations, embed frameless images, or trigger direct downloads — all from static URLs or our public JavaScript module.
+            </p>
+
+            <!-- Interactive URL Builder -->
+            <div class="api-card">
+              <h3 class="mb-3"><i class="bi bi-sliders"></i> Interactive URL Builder</h3>
+              <div class="row g-3 mb-3">
+                <div class="col-6 col-md-2">
+                  <label class="form-label small text-muted">Day (blank = today)</label>
+                  <input id="qDay" type="number" min="0" max="366" class="form-control form-control-sm" placeholder="today" />
+                </div>
+                <div class="col-6 col-md-3">
+                  <label class="form-label small text-muted">Language / Translation</label>
+                  <select id="qTrans" class="form-select form-select-sm"></select>
+                </div>
+                <div class="col-6 col-md-2">
+                  <label class="form-label small text-muted">Aspect</label>
+                  <select id="qAspect" class="form-select form-select-sm">
+                    <option value="16x9">16x9</option>
+                    <option value="9x16">9x16</option>
+                    <option value="1x1">1x1</option>
+                  </select>
+                </div>
+                <div class="col-6 col-md-2">
+                  <label class="form-label small text-muted">Resolution</label>
+                  <select id="qRes" class="form-select form-select-sm">
+                    <option value="1080p">1080p (HD)</option>
+                    <option value="4k">4k</option>
+                    <option value="720p">720p</option>
+                    <option value="thumb">thumb</option>
+                  </select>
+                </div>
+                <div class="col-12 col-md-3 d-flex align-items-end">
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="qDownload" />
+                    <label class="form-check-label small" for="qDownload">Auto-Download</label>
+                  </div>
+                </div>
+              </div>
+
+              <div class="url-box mb-3" id="builtUrl"></div>
+              <div class="d-flex flex-wrap gap-2">
+                <a id="openUrlBtn" href="v2/" target="_blank" class="btn btn-sm btn-primary">
+                  <i class="bi bi-box-arrow-up-right"></i> Open URL
+                </a>
+                <button id="copyUrlBtn" type="button" class="btn btn-sm btn-outline-secondary">
+                  <i class="bi bi-clipboard"></i> Copy URL
+                </button>
+              </div>
+            </div>
+
+            <!-- Query Parameters -->
+            <div class="api-card">
+              <h3 class="mb-3"><i class="bi bi-question-circle"></i> Viewer &amp; Download Query Parameters</h3>
+              <p class="text-muted">Base URL: <code>https://churchapps.github.io/VotdContent/v2/</code></p>
+              <div class="table-responsive">
+                <table class="table table-sm align-middle mb-0">
+                  <thead>
+                    <tr>
+                      <th>Parameter</th>
+                      <th>Values</th>
+                      <th>Default</th>
+                      <th>Description</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><code>day</code></td>
+                      <td><code>1</code>–<code>366</code></td>
+                      <td>Today's day of year</td>
+                      <td>Select a specific day of the year.</td>
+                    </tr>
+                    <tr>
+                      <td><code>lang</code></td>
+                      <td><code>en</code>, …</td>
+                      <td>Browser language (fallback <code>en</code>)</td>
+                      <td>Language code or alias from <code>v2/data.json</code>.</td>
+                    </tr>
+                    <tr>
+                      <td><code>translation</code></td>
+                      <td><code>net</code>, …</td>
+                      <td>First translation for <code>lang</code></td>
+                      <td>Specific Bible translation within the language.</td>
+                    </tr>
+                    <tr>
+                      <td><code>aspect</code></td>
+                      <td><code>16x9</code>, <code>9x16</code>, <code>1x1</code></td>
+                      <td><code>16x9</code></td>
+                      <td>Output aspect ratio.</td>
+                    </tr>
+                    <tr>
+                      <td><code>resolution</code></td>
+                      <td><code>4k</code>, <code>1080p</code>, <code>720p</code>, <code>thumb</code></td>
+                      <td><code>1080p</code></td>
+                      <td>Output image resolution.</td>
+                    </tr>
+                    <tr>
+                      <td><code>text</code></td>
+                      <td>Any string</td>
+                      <td>Day's verse text</td>
+                      <td>Custom verse text to render on the image.</td>
+                    </tr>
+                    <tr>
+                      <td><code>reference</code></td>
+                      <td>Any string</td>
+                      <td>Day's reference</td>
+                      <td>Custom reference label (e.g. <code>John 3:16</code>).</td>
+                    </tr>
+                    <tr>
+                      <td><code>download</code></td>
+                      <td><code>1</code></td>
+                      <td>off</td>
+                      <td>Immediately renders and triggers a <code>.png</code> download.</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <!-- Public JS Module -->
+            <div class="api-card">
+              <h3 class="mb-3"><i class="bi bi-code-slash"></i> Public JavaScript Module</h3>
+              <p class="text-muted">Import <code>v2/votd.js</code> directly in any browser app to fetch verses and render images on the fly:</p>
+<pre><code>import { getDay, getVotd, renderVotd } from "https://churchapps.github.io/VotdContent/v2/votd.js";
+
+// 1. Get today's verse (or pass { day: 1, lang: "en", translation: "net" })
+const votd = await getVotd();
+console.log(votd.reference, votd.text, votd.abbreviation);
+
+// 2. Render to an HTMLCanvasElement (aspect: "16x9" | "9x16" | "1x1", resolution: "4k" | "1080p" | "720p" | "thumb")
+const canvas = await renderVotd(votd, { aspect: "16x9", resolution: "1080p" });
+document.body.appendChild(canvas);</code></pre>
+            </div>
+
+            <!-- Static JSON & Image URLs -->
+            <div class="api-card">
+              <h3 class="mb-3"><i class="bi bi-folder2-open"></i> Direct Static Files</h3>
+              <div class="table-responsive">
+                <table class="table table-sm align-middle mb-0">
+                  <thead>
+                    <tr>
+                      <th>Endpoint</th>
+                      <th>Description</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><a href="v2/data.json" target="_blank"><code>v2/data.json</code></a></td>
+                      <td>Available locales, aliases, and translations.</td>
+                    </tr>
+                    <tr>
+                      <td><a href="v2/verses/en/net.json" target="_blank"><code>v2/verses/{lang}/{translation}.json</code></a></td>
+                      <td>Verse text &amp; references keyed by day (<code>"1"</code>–<code>"366"</code>).</td>
+                    </tr>
+                    <tr>
+                      <td><a href="v2/images/1/format.json" target="_blank"><code>v2/images/{day}/format.json</code></a></td>
+                      <td>Per-day cover crop, text areas, and CSS styles.</td>
+                    </tr>
+                    <tr>
+                      <td><code>v2/images/{day}/4k.webp</code></td>
+                      <td>4K background image.</td>
+                    </tr>
+                    <tr>
+                      <td><code>v2/images/{day}/hd.webp</code></td>
+                      <td>HD background image.</td>
+                    </tr>
+                    <tr>
+                      <td><code>v2/images/{day}/thumb.webp</code></td>
+                      <td>Thumbnail background image.</td>
+                    </tr>
+                    <tr>
+                      <td><a href="v1/verses.json" target="_blank"><code>v1/verses.json</code></a></td>
+                      <td>Legacy v1 verses list &amp; pre-rendered <code>v1/{day}/{aspect}.jpg</code>.</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script type="module">
+    const base = new URL("./v2/", window.location.href).href;
+    const els = {
+      day: document.getElementById("qDay"),
+      trans: document.getElementById("qTrans"),
+      aspect: document.getElementById("qAspect"),
+      res: document.getElementById("qRes"),
+      download: document.getElementById("qDownload"),
+      out: document.getElementById("builtUrl"),
+      open: document.getElementById("openUrlBtn"),
+      copy: document.getElementById("copyUrlBtn"),
+    };
+
+    function updateUrl() {
+      if (els.day.value === "0") els.day.value = "";
+      const p = new URLSearchParams();
+      if (els.day.value) p.set("day", els.day.value);
+      if (els.trans.value) {
+        const [lang, translation] = els.trans.value.split("/");
+        p.set("lang", lang);
+        p.set("translation", translation);
+      }
+      if (els.aspect.value !== "16x9") p.set("aspect", els.aspect.value);
+      if (els.res.value !== "1080p") p.set("resolution", els.res.value);
+      if (els.download.checked) p.set("download", "1");
+
+      const qs = p.toString();
+      const url = qs ? `${base}?${qs}` : base;
+      els.out.textContent = url;
+      els.open.href = url;
+    }
+
+    fetch("v2/data.json")
+      .then((r) => r.json())
+      .then((data) => {
+        const opts = ['<option value="">Auto (Browser)</option>'];
+        for (const [lCode, lInfo] of Object.entries(data.locales || {})) {
+          for (const [tCode, tName] of Object.entries(lInfo.translations || {})) {
+            opts.push(`<option value="${lCode}/${tCode}">${lInfo.name || lCode} — ${tName} (${tCode.toUpperCase()})</option>`);
+          }
+        }
+        els.trans.innerHTML = opts.join("");
+        updateUrl();
+      });
+
+    for (const el of [els.day, els.trans, els.aspect, els.res, els.download]) {
+      el.addEventListener("input", updateUrl);
+      el.addEventListener("change", updateUrl);
+    }
+
+    els.copy.addEventListener("click", async () => {
+      await navigator.clipboard.writeText(els.out.textContent);
+      els.copy.innerHTML = '<i class="bi bi-check2"></i> Copied!';
+      setTimeout(() => (els.copy.innerHTML = '<i class="bi bi-clipboard"></i> Copy URL'), 1500);
+    });
+  </script>
+</body>
+
+</html>

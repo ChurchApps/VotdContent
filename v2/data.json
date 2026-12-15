@@ -1,0 +1,84 @@
+{
+  "default": "en",
+  "locales": {
+    "en": {
+      "name": "English",
+      "translations": {
+        "net": "New English Translation"
+      }
+    },
+    "no": {
+      "name": "Norsk",
+      "aliases": ["nb", "nn"],
+      "translations": {
+        "dnb": "Det Norske Bibelselskap 1930"
+      }
+    },
+    "es": {
+      "name": "Español",
+      "translations": {
+        "vbl": "Versión Biblia Libre"
+      }
+    },
+    "pt": {
+      "name": "Português",
+      "translations": {
+        "blj": "Bíblia Livre"
+      }
+    },
+    "fr": {
+      "name": "Français",
+      "translations": {
+        "lsg": "Louis Segond 1910"
+      }
+    },
+    "de": {
+      "name": "Deutsch",
+      "translations": {
+        "l12": "Lutherbibel 1912"
+      }
+    },
+    "nl": {
+      "name": "Nederlands",
+      "translations": {
+        "nbg": "NBG-vertaling 1951"
+      }
+    },
+    "sv": {
+      "name": "Svenska",
+      "translations": {
+        "sfb": "Svenska Folkbibeln"
+      }
+    },
+    "da": {
+      "name": "Dansk",
+      "translations": {
+        "det": "Hellig Bibel"
+      }
+    },
+    "it": {
+      "name": "Italiano",
+      "translations": {
+        "riv": "Riveduta Bibbia 1927"
+      }
+    },
+    "ru": {
+      "name": "Русский",
+      "translations": {
+        "syn": "Синодальный перевод"
+      }
+    },
+    "ko": {
+      "name": "한국어",
+      "translations": {
+        "krv": "한국어 성경"
+      }
+    },
+    "zh": {
+      "name": "中文",
+      "translations": {
+        "cbs": "圣经当代译本"
+      }
+    }
+  }
+}

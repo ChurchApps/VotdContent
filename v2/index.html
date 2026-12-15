@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Verse of the Day</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      background: #000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    canvas {
+      max-width: 100vw;
+      max-height: 100vh;
+      width: auto;
+      height: auto;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="canvas"></canvas>
+
+  <script type="module">
+    import { getDay, getVotd, renderVotd } from "./votd.js";
+
+    const params = new URLSearchParams(location.search);
+    const canvas = document.getElementById("canvas");
+
+    const day = getDay(params.get("day"));
+    const lang = params.get("lang") || undefined;
+    const translation = params.get("translation") || undefined;
+    const text = params.get("text") || undefined;
+    const reference = params.get("reference") || undefined;
+    const aspect = params.get("aspect") || "16x9";
+    const resolution = params.get("resolution") || "1080p";
+
+    const votd = await getVotd({ day, lang, translation, text, reference });
+    await renderVotd(votd, { aspect, resolution, canvas });
+
+    if (params.get("download") === "1") {
+      const a = document.createElement("a");
+      a.href = canvas.toDataURL("image/png");
+      a.download = `votd-${votd.day}-${votd.lang}-${votd.translation}-${aspect}.png`;
+      a.click();
+    }
+  </script>
+</body>
+</html>
