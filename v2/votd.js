@@ -225,8 +225,15 @@ function drawTextBox(ctx, text, cfg, w, h) {
     ctx.restore();
   }
 
+  const quotedFont = String(cfg.font || "Georgia, serif")
+    .split(",")
+    .map((p) => {
+      const t = p.trim().replace(/^["']|["']$/g, "");
+      return /^(serif|sans-serif|monospace|cursive|fantasy|system-ui)$/i.test(t) ? t : `"${t}"`;
+    })
+    .join(", ");
   const fontStyle = cfg.fontStyle ? `${cfg.fontStyle} ` : "";
-  const makeFont = (s) => `${fontStyle}${cfg.weight || 600} ${s}px ${cfg.font || "Georgia, serif"}`;
+  const makeFont = (s) => `${fontStyle}${cfg.weight || 600} ${s}px ${quotedFont}`;
 
   const lineHeightRatio = cfg.lineHeight || 1.35;
   const minSize = Math.round(Math.min(w, h) * 0.02);
