@@ -8,7 +8,8 @@
     },
     "2": {
       "reference": "1 John 3:16",
-      "text": "We have come to know love by this: that Jesus laid down his life for us; thus we ought to lay down our lives for our fellow Christians."
+      "text": "We have come to know love by this: that Jesus laid down his life for us; thus we ought to lay down our lives for our fellow Christians.",
+      "html": "We have come to know love by this:<br/>that Jesus laid down his life for us<split/>thus we ought to lay down our lives for our fellow Christians.<split/>"
     },
     "3": {
       "reference": "Isaiah 40:29",
@@ -51,7 +52,7 @@
     "11": {
       "reference": "Matthew 6:33",
       "text": "But above all pursue his kingdom and righteousness, and all these things will be given to you as well.",
-      "html": "But above all pursue his <em>kingdom</em> and <em>righteousness</em>, and all these things will be given to you as well."
+      "html": "But above all pursue <br/><indent/><em><strong>His kingdom </strong><br/><right/>and righteousness, </em><br/>and all these things <br/><right/><em>will be given </em><br/><right/>to you as well."
     },
     "12": {
       "reference": "Mark 16:15",

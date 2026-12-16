@@ -8,7 +8,8 @@
     },
     "2": {
       "reference": "1 Johannes 3:16",
-      "text": "På det kjenner vi kjærligheten at han satte sitt liv til for oss; også vi er skyldige å sette livet til for brødrene."
+      "text": "På det kjenner vi kjærligheten at han satte sitt liv til for oss; også vi er skyldige å sette livet til for brødrene.",
+      "html": "På det kjenner vi kjærligheten<br/>at han satte sitt liv til for oss<split/>også vi er skyldige å sette livet til for brødrene.<split/>"
     },
     "3": {
       "reference": "Esaias 40:29",
@@ -51,7 +52,7 @@
     "11": {
       "reference": "Matteus 6:33",
       "text": "Men søk først Guds rike og hans rettferdighet, så skal I få alt dette i tilgift!",
-      "html": "Men søk først Guds <em>rike</em> og hans <em>rettferdighet</em>, så skal I få alt dette i tilgift!"
+      "html": "Men søk først <br/><indent/><em><strong>Guds rike </strong><br/><right/>og hans rettferdighet, </em><br/>så skal I få <br/><right/><em>alt dette </em><br/><right/>i tilgift!"
     },
     "12": {
       "reference": "Markus 16:15",

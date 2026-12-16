@@ -192,10 +192,12 @@ function mergeTextCfg(defaults, base = {}, aspect = {}) {
     fontStyle: css["font-style"] || "",
     color: css["color"] || "#ffffff",
     align: css["text-align"] || "center",
+    valign: css["vertical-align"] || "center",
     lineHeight: parseFloat(css["line-height"]) || 1.35,
     textTransform: css["text-transform"] || "",
     letterSpacing: css["letter-spacing"] || "0px",
     background: css["background"] || css["background-color"] || "",
+    border: css["border"] || "",
     textShadow: css["text-shadow"] || "",
     opacity: css["opacity"] !== undefined ? parseFloat(css["opacity"]) : undefined,
     padding: pad ? (pad.endsWith("%") ? parseFloat(pad) / 100 : parseFloat(pad)) : 0,
@@ -220,13 +222,28 @@ function applyTextTransform(str, transform) {
   return str;
 }
 
+const STRUCTURAL_TAG_RE = /<(?:br|indent|right)\s*\/?>/i;
+
 function parseRichTokens(html, baseCfg) {
   const tokens = [];
   const stack = [];
-  const parts = html.split(/(<\/?[a-zA-Z][a-zA-Z0-9-]*>)/g);
+  const isCentered = (baseCfg.align || "center") === "center";
+  const parts = html.split(/(<\/?[a-zA-Z][a-zA-Z0-9-]*\s*\/?>)/g);
 
-  for (const part of parts) {
+  for (let i = 0; i < parts.length; i++) {
+    const part = parts[i];
     if (!part) continue;
+    if (/^<br\s*\/?>$/i.test(part)) { tokens.push({ br: true }); continue; }
+    if (/^<right\s*\/?>$/i.test(part)) { if (!isCentered) tokens.push({ indent: true, flex: true, indentScale: 1e6 }); continue; }
+    if (/^<indent\s*\/?>$/i.test(part)) {
+      if (!isCentered) {
+        const indentCss = baseCfg.tags?.indent || {};
+        const raw = indentCss["width"] || indentCss["padding-left"] || indentCss["margin-left"] || "2em";
+        const indentScale = raw.endsWith("em") ? parseFloat(raw) || 2 : raw.endsWith("%") ? (parseFloat(raw) || 200) / 100 : 2;
+        tokens.push({ indent: true, indentScale });
+      }
+      continue;
+    }
     const open = part.match(/^<([a-zA-Z][a-zA-Z0-9-]*)>$/);
     if (open) { stack.push(open[1].toLowerCase()); continue; }
     const close = part.match(/^<\/([a-zA-Z][a-zA-Z0-9-]*)>$/);
@@ -249,17 +266,64 @@ function parseRichTokens(html, baseCfg) {
       background: activeCss["background"] || activeCss["background-color"] || "",
       textTransform: activeCss["text-transform"] ?? baseCfg.textTransform,
       textShadow: activeCss["text-shadow"] ?? baseCfg.textShadow,
+      letterSpacing: activeCss["letter-spacing"] ?? baseCfg.letterSpacing,
       sizeScale,
     };
 
-    for (const word of part.trim().split(/\s+/).filter(Boolean)) {
-      tokens.push({ word: applyTextTransform(word, tokCfg.textTransform), cfg: tokCfg });
+    const cleaned = part.trim().replace(/\s+/g, " ");
+    if (cleaned) {
+      const chunks = stack.length ? [cleaned] : cleaned.split(" ");
+      for (const word of chunks) {
+        tokens.push({ word: applyTextTransform(word, tokCfg.textTransform), cfg: tokCfg });
+      }
+    }
+    const trailing = !isCentered && part.match(/ +$/);
+    if (trailing) {
+      let nextIdx = i + 1;
+      while (nextIdx < parts.length && (!parts[nextIdx] || /^<\/[a-zA-Z][a-zA-Z0-9-]*>$/.test(parts[nextIdx]))) nextIdx++;
+      if (nextIdx >= parts.length || /^<br\s*\/?>$/i.test(parts[nextIdx])) {
+        tokens.push({ indent: true, spaceCount: trailing[0].length, cfg: tokCfg });
+      }
     }
   }
   return tokens;
 }
 
+function scaleLetterSpacing(ls, w, h) {
+  if (!ls || ls === "0px" || ls === "0") return "0px";
+  const m = String(ls).trim().match(/^(-?[\d.]+)px$/i);
+  if (!m) return ls;
+  return `${parseFloat(m[1]) * (Math.min(w, h) / 1080)}px`;
+}
+
+function drawBoxDecoration(ctx, cfg, w, h) {
+  const bx = cfg.x * w, by = cfg.y * h, bw = cfg.width * w, bh = cfg.height * h;
+  if (cfg.background && cfg.background !== "none" && cfg.background !== "transparent") {
+    ctx.save();
+    if (typeof cfg.opacity === "number" && !Number.isNaN(cfg.opacity)) ctx.globalAlpha = cfg.opacity;
+    ctx.fillStyle = cfg.background;
+    ctx.fillRect(bx, by, bw, bh);
+    ctx.restore();
+  }
+  if (cfg.border && cfg.border !== "none") {
+    const m = cfg.border.match(/([\d.]+)\s*px(?:\s+(?:solid|dashed|dotted))?\s+(.+)$/i);
+    const width = m ? parseFloat(m[1]) : 0;
+    const color = m ? m[2].trim() : "";
+    if (width > 0 && color && color !== "none" && color !== "transparent") {
+      ctx.save();
+      if (typeof cfg.opacity === "number" && !Number.isNaN(cfg.opacity)) ctx.globalAlpha = cfg.opacity;
+      ctx.strokeStyle = color;
+      ctx.lineWidth = width * (Math.min(w, h) / 1080);
+      if (/\bdashed\b/i.test(cfg.border)) ctx.setLineDash([ctx.lineWidth * 3, ctx.lineWidth * 2]);
+      else if (/\bdotted\b/i.test(cfg.border)) ctx.setLineDash([ctx.lineWidth, ctx.lineWidth * 1.5]);
+      ctx.strokeRect(bx, by, bw, bh);
+      ctx.restore();
+    }
+  }
+}
+
 function drawRichTextBox(ctx, html, cfg, w, h) {
+  drawBoxDecoration(ctx, cfg, w, h);
   const tokens = parseRichTokens(html, cfg);
   if (!tokens.length) return;
 
@@ -267,13 +331,6 @@ function drawRichTextBox(ctx, html, cfg, w, h) {
   const pad = (cfg.padding || 0) * Math.min(w, h);
   const innerW = Math.max(10, bw - pad * 2);
   const innerH = Math.max(10, bh - pad * 2);
-
-  if (cfg.background && cfg.background !== "none" && cfg.background !== "transparent") {
-    ctx.save();
-    ctx.fillStyle = cfg.background;
-    ctx.fillRect(bx, by, bw, bh);
-    ctx.restore();
-  }
 
   const fontFor = (t, baseSize) => {
     const s = Math.round(baseSize * t.cfg.sizeScale);
@@ -286,17 +343,63 @@ function drawRichTextBox(ctx, html, cfg, w, h) {
   const layout = (baseSize) => {
     const lines = [];
     let cur = [], curW = 0, curMaxS = baseSize;
+    const trimIndent = (amount, flexOnly = false) => {
+      let rem = amount;
+      for (const it of cur) {
+        if (!it.tok.indent || (flexOnly && !it.tok.flex) || rem <= 0) continue;
+        const cut = Math.min(it.w, rem);
+        it.w -= cut;
+        curW -= cut;
+        rem -= cut;
+      }
+    };
     for (const tok of tokens) {
+      if (tok.br) {
+        lines.push({ items: cur, width: curW, height: curMaxS * lineHeightRatio, maxSize: curMaxS });
+        cur = [];
+        curW = 0;
+        curMaxS = baseSize;
+        continue;
+      }
+      if (tok.indent) {
+        let want;
+        if (tok.spaceCount) {
+          ctx.font = fontFor(tok, baseSize);
+          want = ctx.measureText(" ".repeat(tok.spaceCount)).width;
+        } else {
+          want = baseSize * (tok.indentScale || 2);
+        }
+        const avail = Math.max(0, innerW - curW);
+        if (!tok.flex && want > avail) {
+          const flexW = cur.reduce((acc, it) => acc + (it.tok.flex ? it.w : 0), 0);
+          const cut = Math.min(want - avail, flexW);
+          if (cut > 0) trimIndent(cut, true);
+        }
+        const iw = Math.min(want, Math.max(0, innerW - curW));
+        cur.push({ tok, w: iw, space: 0 });
+        curW += iw;
+        continue;
+      }
       ctx.font = fontFor(tok, baseSize);
+      if ("letterSpacing" in ctx) ctx.letterSpacing = scaleLetterSpacing(tok.cfg.letterSpacing, w, h);
       const ww = ctx.measureText(tok.word).width;
-      const spaceW = cur.length ? ctx.measureText(" ").width : 0;
+      const spaceW = cur.length && !cur[cur.length - 1].tok.indent ? ctx.measureText(" ").width : 0;
       const tokS = baseSize * tok.cfg.sizeScale;
       if (ww > innerW) return null;
       if (cur.length && curW + spaceW + ww > innerW) {
-        lines.push({ items: cur, width: curW, height: curMaxS * lineHeightRatio, maxSize: curMaxS });
-        cur = [{ tok, w: ww, space: 0 }];
-        curW = ww;
-        curMaxS = tokS;
+        const indentW = cur.reduce((acc, it) => acc + (it.tok.indent ? it.w : 0), 0);
+        const overflow = curW + spaceW + ww - innerW;
+        if (indentW >= overflow) {
+          trimIndent(overflow);
+          cur.push({ tok, w: ww, space: spaceW });
+          curW += spaceW + ww;
+          curMaxS = Math.max(curMaxS, tokS);
+        } else {
+          lines.push({ items: cur, width: curW, height: curMaxS * lineHeightRatio, maxSize: curMaxS });
+          cur = [{ tok, w: ww, space: 0 }];
+          curW = ww;
+          curMaxS = tokS;
+        }
       } else {
         cur.push({ tok, w: ww, space: spaceW });
         curW += spaceW + ww;
@@ -319,7 +422,11 @@ function drawRichTextBox(ctx, html, cfg, w, h) {
   if (!best) best = layout(minSize) || { lines: [], totalH: 0 };
 
   const align = cfg.align || "center";
-  let y = by + pad + (innerH - best.totalH) / 2;
+  let y = cfg.valign === "top"
+    ? by + pad
+    : cfg.valign === "bottom"
+      ? by + bh - pad - best.totalH
+      : by + pad + (innerH - best.totalH) / 2;
 
   ctx.save();
   if (typeof cfg.opacity === "number" && !Number.isNaN(cfg.opacity)) ctx.globalAlpha = cfg.opacity;
@@ -332,8 +439,10 @@ function drawRichTextBox(ctx, html, cfg, w, h) {
     for (const item of line.items) {
       x += item.space;
       const t = item.tok;
+      if (t.indent) { x += item.w; continue; }
       const s = Math.round(bestSize * t.cfg.sizeScale);
       ctx.font = fontFor(t, bestSize);
+      if ("letterSpacing" in ctx) ctx.letterSpacing = scaleLetterSpacing(t.cfg.letterSpacing, w, h);
 
       if (t.cfg.background && t.cfg.background !== "none" && t.cfg.background !== "transparent") {
         ctx.save();
@@ -347,7 +456,7 @@ function drawRichTextBox(ctx, html, cfg, w, h) {
 
       ctx.save();
       ctx.fillStyle = t.cfg.color || "#ffffff";
-      const sh = parseShadow(t.cfg.textShadow, s * 0.25);
+      const sh = parseShadow(t.cfg.textShadow, s * 0.25, Math.min(w, h) / 1080);
       if (sh) {
         ctx.shadowOffsetX = sh.offsetX;
         ctx.shadowOffsetY = sh.offsetY;
@@ -364,16 +473,16 @@ function drawRichTextBox(ctx, html, cfg, w, h) {
   ctx.restore();
 }
 
-function parseShadow(str, fallbackBlur) {
+function parseShadow(str, fallbackBlur, scale = 1) {
   if (!str || str === "none") return null;
   // Match optional offsetX offsetY blur color, or just color
   const colorMatch = str.match(/(rgba?\([^)]+\)|#[0-9a-fA-F]{3,8}|[a-zA-Z]+)$/);
   const color = colorMatch ? colorMatch[0] : str;
   const nums = str.slice(0, colorMatch ? colorMatch.index : 0).trim().split(/\s+/).map(parseFloat).filter(Number.isFinite);
   return {
-    offsetX: nums[0] || 0,
-    offsetY: nums[1] || 0,
-    blur: nums[2] ?? fallbackBlur,
+    offsetX: (nums[0] || 0) * scale,
+    offsetY: (nums[1] || 0) * scale,
+    blur: nums[2] !== undefined ? nums[2] * scale : fallbackBlur,
     color,
   };
 }
@@ -391,12 +500,8 @@ function drawTextBox(ctx, text, cfg, w, h) {
   const innerW = Math.max(10, bw - pad * 2);
   const innerH = Math.max(10, bh - pad * 2);
 
-  if (cfg.background && cfg.background !== "none" && cfg.background !== "transparent") {
-    ctx.save();
-    ctx.fillStyle = cfg.background;
-    ctx.fillRect(bx, by, bw, bh);
-    ctx.restore();
-  }
+  drawBoxDecoration(ctx, cfg, w, h);
+  if (!text || !text.trim()) return;
 
   const quotedFont = String(cfg.font || "Georgia, serif")
     .split(",")
@@ -415,9 +520,10 @@ function drawTextBox(ctx, text, cfg, w, h) {
   let size = lo;
   let lines = [];
 
+  const scaledLs = scaleLetterSpacing(cfg.letterSpacing, w, h);
   const fits = (s) => {
     ctx.font = makeFont(s);
-    if ("letterSpacing" in ctx) ctx.letterSpacing = cfg.letterSpacing || "0px";
+    if ("letterSpacing" in ctx) ctx.letterSpacing = scaledLs;
     const wrapped = wrapText(ctx, text, innerW);
     const ok =
       wrapped.length * s * lineHeightRatio <= innerH &&
@@ -438,7 +544,7 @@ function drawTextBox(ctx, text, cfg, w, h) {
   }
   if (!lines.length) {
     ctx.font = makeFont(size);
-    if ("letterSpacing" in ctx) ctx.letterSpacing = cfg.letterSpacing || "0px";
+    if ("letterSpacing" in ctx) ctx.letterSpacing = scaledLs;
     lines = wrapText(ctx, text, innerW);
   }
 
@@ -446,15 +552,19 @@ function drawTextBox(ctx, text, cfg, w, h) {
   const totalH = lines.length * lineH;
   const align = cfg.align || "center";
   const tx = align === "left" ? bx + pad : align === "right" ? bx + bw - pad : bx + bw / 2;
-  let ty = by + pad + (innerH - totalH) / 2 + size * 0.82;
+  let ty = (cfg.valign === "top"
+    ? by + pad
+    : cfg.valign === "bottom"
+      ? by + bh - pad - totalH
+      : by + pad + (innerH - totalH) / 2) + size * 0.82;
 
   ctx.save();
   if (typeof cfg.opacity === "number" && !Number.isNaN(cfg.opacity)) ctx.globalAlpha = cfg.opacity;
   ctx.fillStyle = cfg.color || "#ffffff";
   ctx.textAlign = align;
   ctx.font = makeFont(size);
-  if ("letterSpacing" in ctx) ctx.letterSpacing = cfg.letterSpacing || "0px";
-  const sh = parseShadow(cfg.textShadow, size * 0.25);
+  if ("letterSpacing" in ctx) ctx.letterSpacing = scaledLs;
+  const sh = parseShadow(cfg.textShadow, size * 0.25, Math.min(w, h) / 1080);
   if (sh) {
     ctx.shadowOffsetX = sh.offsetX;
     ctx.shadowOffsetY = sh.offsetY;
@@ -466,6 +576,14 @@ function drawTextBox(ctx, text, cfg, w, h) {
     ty += lineH;
   }
   ctx.restore();
+}
+
+const SPLIT_RE = /<split\s*\/?>/i;
+
+function getVerseParts(html) {
+  if (!html || !SPLIT_RE.test(html)) return null;
+  const parts = html.split(/<split\s*\/?>/gi).map((p) => p.trim());
+  return parts.length > 1 ? parts : null;
 }
 
 export async function renderVotd(
@@ -537,20 +655,52 @@ export async function renderVotd(
   if (!votd.text && !votd.reference) return c;
 
   // 2. Merge top-level & per-aspect verse/reference areas and styles
-  const verseCfg = mergeTextCfg(DEFAULT_VERSE, cfg.verse, aspectCfg.verse);
+  const splitParts = getVerseParts(votd.html);
   const refCfg = mergeTextCfg(DEFAULT_REF, cfg.reference, aspectCfg.reference);
-
   const base = votd.imageBaseUrl ? new URL("../../", votd.imageBaseUrl).href : BASE_URL;
-  const tagFonts = Object.values(verseCfg.tags || {}).map((t) => t["font-family"]).filter(Boolean);
-  await Promise.all([
-    ensureCustomFont(verseCfg.font, base),
-    ensureCustomFont(refCfg.font, base),
-    ...tagFonts.map((f) => ensureCustomFont(f, base)),
-  ]);
 
-  const hasRichTags = votd.html && Object.keys(verseCfg.tags || {}).length > 0;
-  if (hasRichTags) drawRichTextBox(ctx, votd.html, verseCfg, w, h);
-  else if (votd.text) drawTextBox(ctx, votd.text, verseCfg, w, h);
+  if (splitParts) {
+    const gap = 0.02;
+    const partH = (DEFAULT_VERSE.height - gap * (splitParts.length - 1)) / splitParts.length;
+    const partCfgs = splitParts.map((_, i) => {
+      const boxKey = i === 0 ? "box" : `box${i + 1}`;
+      const verseKey = i === 0 ? "verse" : `verse${i + 1}`;
+      const def = { ...DEFAULT_VERSE, y: DEFAULT_VERSE.y + i * (partH + gap), height: partH };
+      return mergeTextCfg(def, cfg[boxKey] || cfg[verseKey] || cfg.box || cfg.verse, aspectCfg[boxKey] || aspectCfg[verseKey]);
+    });
+
+    const fontsToLoad = [refCfg.font];
+    for (const pc of partCfgs) {
+      fontsToLoad.push(pc.font);
+      for (const t of Object.values(pc.tags || {})) {
+        if (t["font-family"]) fontsToLoad.push(t["font-family"]);
+      }
+    }
+    await Promise.all(fontsToLoad.map((f) => ensureCustomFont(f, base)));
+
+    splitParts.forEach((partHtml, i) => {
+      const pc = partCfgs[i];
+      const hasRich = STRUCTURAL_TAG_RE.test(partHtml) || (Object.keys(pc.tags || {}).length > 0 && /<[a-zA-Z]/.test(partHtml));
+      if (hasRich) drawRichTextBox(ctx, partHtml, pc, w, h);
+      else {
+        const plain = partHtml.replace(/<[^>]+>/g, "").trim();
+        drawTextBox(ctx, plain, pc, w, h);
+      }
+    });
+  } else {
+    const verseCfg = mergeTextCfg(DEFAULT_VERSE, cfg.box || cfg.verse, aspectCfg.box || aspectCfg.verse);
+    const tagFonts = Object.values(verseCfg.tags || {}).map((t) => t["font-family"]).filter(Boolean);
+    await Promise.all([
+      ensureCustomFont(verseCfg.font, base),
+      ensureCustomFont(refCfg.font, base),
+      ...tagFonts.map((f) => ensureCustomFont(f, base)),
+    ]);
+
+    const hasRichTags = votd.html && (STRUCTURAL_TAG_RE.test(votd.html) || Object.keys(verseCfg.tags || {}).length > 0);
+    if (hasRichTags) drawRichTextBox(ctx, votd.html, verseCfg, w, h);
+    else if (votd.text) drawTextBox(ctx, votd.text, verseCfg, w, h);
+  }
+
   if (votd.reference) {
     const refLabel = votd.abbreviation ? `${votd.reference} (${votd.abbreviation})` : votd.reference;
     drawTextBox(ctx, refLabel, refCfg, w, h);
