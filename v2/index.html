@@ -38,8 +38,8 @@
     const day = getDay(params.get("day"));
     const lang = params.get("lang") || undefined;
     const translation = params.get("translation") || undefined;
-    const text = params.get("text") || undefined;
-    const reference = params.get("reference") || undefined;
+    const text = params.has("text") ? params.get("text") : undefined;
+    const reference = params.has("reference") ? params.get("reference") : (text === "" ? "" : undefined);
     const aspect = params.get("aspect") || "16x9";
     const resolution = params.get("resolution") || "1080p";
 

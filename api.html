@@ -69,7 +69,7 @@
           <div class="col-xl-10 offset-xl-1">
             <h1 class="mb-2">Verse of the Day API (v2)</h1>
             <p class="lead text-muted mb-4">
-              Query daily verses, switch languages and translations, embed frameless images, or trigger direct downloads — all from static URLs or our public JavaScript module.
+              Query daily verses, switch translations, embed images, or trigger direct downloads — all from static URLs or our public JavaScript module.
             </p>
 
             <!-- Interactive URL Builder -->
@@ -77,7 +77,7 @@
               <h3 class="mb-3"><i class="bi bi-sliders"></i> Interactive URL Builder</h3>
               <div class="row g-3 mb-3">
                 <div class="col-6 col-md-2">
-                  <label class="form-label small text-muted">Day (blank = today)</label>
+                  <label class="form-label small text-muted">Day</label>
                   <input id="qDay" type="number" min="0" max="366" class="form-control form-control-sm" placeholder="today" />
                 </div>
                 <div class="col-6 col-md-3">
@@ -90,14 +90,15 @@
                     <option value="16x9">16x9</option>
                     <option value="9x16">9x16</option>
                     <option value="1x1">1x1</option>
+                    <option value="original">original</option>
                   </select>
                 </div>
                 <div class="col-6 col-md-2">
                   <label class="form-label small text-muted">Resolution</label>
                   <select id="qRes" class="form-select form-select-sm">
-                    <option value="1080p">1080p (HD)</option>
-                    <option value="4k">4k</option>
+                    <option value="1080p">1080p</option>
                     <option value="720p">720p</option>
+                    <option value="4k">4k</option>
                     <option value="thumb">thumb</option>
                   </select>
                 </div>
@@ -155,9 +156,9 @@
                     </tr>
                     <tr>
                       <td><code>aspect</code></td>
-                      <td><code>16x9</code>, <code>9x16</code>, <code>1x1</code></td>
+                      <td><code>16x9</code>, <code>9x16</code>, <code>1x1</code>, <code>original</code></td>
                       <td><code>16x9</code></td>
-                      <td>Output aspect ratio.</td>
+                      <td>Output aspect ratio (<code>original</code> = uncropped).</td>
                     </tr>
                     <tr>
                       <td><code>resolution</code></td>
@@ -169,7 +170,7 @@
                       <td><code>text</code></td>
                       <td>Any string</td>
                       <td>Day's verse text</td>
-                      <td>Custom verse text to render on the image.</td>
+                      <td>Custom verse text, or pass empty (<code>text=</code>) to hide all text.</td>
                     </tr>
                     <tr>
                       <td><code>reference</code></td>
@@ -233,7 +234,7 @@ document.body.appendChild(canvas);</code></pre>
                     </tr>
                     <tr>
                       <td><code>v2/images/{day}/hd.webp</code></td>
-                      <td>HD background image.</td>
+                      <td>Full HD (1080p) background image.</td>
                     </tr>
                     <tr>
                       <td><code>v2/images/{day}/thumb.webp</code></td>
@@ -289,7 +290,7 @@ document.body.appendChild(canvas);</code></pre>
     fetch("v2/data.json")
       .then((r) => r.json())
       .then((data) => {
-        const opts = ['<option value="">Auto (Browser)</option>'];
+        const opts = ['<option value="">Auto</option>'];
         for (const [lCode, lInfo] of Object.entries(data.locales || {})) {
           for (const [tCode, tName] of Object.entries(lInfo.translations || {})) {
             opts.push(`<option value="${lCode}/${tCode}">${lInfo.name || lCode} — ${tName} (${tCode.toUpperCase()})</option>`);

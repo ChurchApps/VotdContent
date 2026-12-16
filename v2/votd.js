@@ -75,7 +75,7 @@ export async function getVotd({ day, lang, translation, text, reference, baseUrl
   let file = null;
   let verse = null;
 
-  if (!text || !reference) {
+  if (text === undefined || reference === undefined) {
     file = await fetchJson(`${base}verses/${res.lang}/${res.translation}.json`);
     verse = file.verses?.[String(resolvedDay)];
 
@@ -85,7 +85,7 @@ export async function getVotd({ day, lang, translation, text, reference, baseUrl
       file = await fetchJson(`${base}verses/${res.lang}/${res.translation}.json`);
       verse = file.verses?.[String(resolvedDay)];
     }
-    if (!verse && !text) throw new Error(`Verse not found for day ${resolvedDay}`);
+    if (!verse && text === undefined) throw new Error(`Verse not found for day ${resolvedDay}`);
   }
 
   const imageBaseUrl = `${base}images/${resolvedDay}/`;
@@ -476,8 +476,6 @@ export async function renderVotd(
   const aspectCfg = cfg.aspects?.[aspect] || {};
   const table = RESOLUTIONS[resolution] || RESOLUTIONS["1080p"];
   const [dw, dh] = table[aspect] || table["16x9"];
-  const w = width || dw;
-  const h = height || dh;
 
   const c = canvas || document.createElement("canvas");
 
@@ -496,24 +494,36 @@ export async function renderVotd(
     }
   }
 
+  let w = width || dw;
+  let h = height || dh;
+  if (aspect === "original" && img && !width && !height) {
+    const maxDim = Math.max(dw, dh);
+    const scale = Math.min(1, maxDim / Math.max(img.width, img.height));
+    w = Math.round(img.width * scale);
+    h = Math.round(img.height * scale);
+  }
+
   c._imgSize = img ? [img.width, img.height] : null;
   if (c.width !== w) c.width = w;
   if (c.height !== h) c.height = h;
   const ctx = c.getContext("2d");
 
-  // 1. Background image (cover crop) or gradient fallback
-
+  // 1. Background image (cover crop, or uncropped when aspect === "original") or gradient fallback
   if (img) {
-    const crop = aspectCfg.crop || {};
     const bgCss = { ...parseCss(cfg.style), ...parseCss(aspectCfg.style) };
-    const scale = Math.max(w / img.width, h / img.height) * Math.max(1, crop.zoom || 1);
-    const dw = img.width * scale;
-    const dh = img.height * scale;
-    const dx = (w - dw) * (crop.x ?? 0.5);
-    const dy = (h - dh) * (crop.y ?? 0.5);
     ctx.save();
     if (bgCss.filter) ctx.filter = bgCss.filter;
-    ctx.drawImage(img, dx, dy, dw, dh);
+    if (aspect === "original") {
+      ctx.drawImage(img, 0, 0, w, h);
+    } else {
+      const crop = aspectCfg.crop || {};
+      const scale = Math.max(w / img.width, h / img.height) * Math.max(1, crop.zoom || 1);
+      const dwImg = img.width * scale;
+      const dhImg = img.height * scale;
+      const dx = (w - dwImg) * (crop.x ?? 0.5);
+      const dy = (h - dhImg) * (crop.y ?? 0.5);
+      ctx.drawImage(img, dx, dy, dwImg, dhImg);
+    }
     ctx.restore();
   } else {
     const [c1, c2] = GRADIENTS[(votd.day - 1) % GRADIENTS.length];
@@ -523,6 +533,8 @@ export async function renderVotd(
     ctx.fillStyle = grad;
     ctx.fillRect(0, 0, w, h);
   }
+
+  if (!votd.text && !votd.reference) return c;
 
   // 2. Merge top-level & per-aspect verse/reference areas and styles
   const verseCfg = mergeTextCfg(DEFAULT_VERSE, cfg.verse, aspectCfg.verse);

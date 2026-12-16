@@ -18,7 +18,7 @@ const ORIGINAL_RE = /^original\.(jpe?g|png|webp|avif|tiff?)$/i;
 
 const OUTPUTS = [
   { name: "4k.webp", maxSize: 3840, quality: 88 },
-  { name: "hd.webp", maxSize: 1920, quality: 85 },
+  { name: "hd.webp", maxSize: 1920, quality: 85 }, // Full HD (1080p)
   { name: "thumb.webp", maxSize: 480, quality: 70 },
 ];
 
