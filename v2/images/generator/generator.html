@@ -1,0 +1,256 @@
+﻿<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Generator - Verse of the Day</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+  <style>
+    * { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    body {
+      margin: 0;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #14171a;
+      color: #dee2e6;
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+      overflow: hidden;
+    }
+    .topbar {
+      background: #212529;
+      border-bottom: 1px solid #343a40;
+      padding: 0 24px;
+      height: 64px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-shrink: 0;
+    }
+    .logo {
+      max-height: 40px;
+      filter: brightness(0) invert(1);
+    }
+    .subbar {
+      background: #2b3035;
+      border-bottom: 1px solid #3d444b;
+      padding: 8px 20px;
+      min-height: 92px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      align-content: center;
+      justify-content: center;
+      gap: 8px 12px;
+      flex-shrink: 0;
+    }
+    .toolbar-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 8px 12px;
+    }
+    .field {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.78rem;
+      color: #adb5bd;
+      margin: 0;
+      white-space: nowrap;
+    }
+    .section-tag {
+      font-size: 0.72rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #8b949e;
+      padding-right: 12px;
+      border-right: 1px solid #495057;
+    }
+    main {
+      flex: 1;
+      min-height: 0;
+      overflow: hidden;
+      padding: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+    }
+    .canvas-stage {
+      position: relative;
+      display: inline-flex;
+      max-width: 100%;
+      max-height: 100%;
+    }
+    #v1Compare {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border-radius: 8px;
+      object-fit: cover;
+      opacity: 0.45;
+      pointer-events: none;
+    }
+    main.split .canvas-stage {
+      max-width: 48%;
+    }
+    main.split #v1Compare {
+      position: static;
+      width: auto;
+      height: auto;
+      max-width: 48%;
+      max-height: 100%;
+      opacity: 1;
+      object-fit: contain;
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
+    }
+    .form-control-sm, .form-select-sm {
+      font-size: 0.82rem;
+      width: auto;
+    }
+    input[type="number"] { width: 68px; }
+    input[type="range"] {
+      width: 90px;
+      accent-color: #0d6efd;
+      cursor: pointer;
+    }
+    .color-pair {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+    input[type="color"] {
+      width: 26px;
+      height: 26px;
+      padding: 2px;
+      border: 1px solid #495057;
+      border-radius: 5px;
+      background: #212529;
+      cursor: pointer;
+    }
+    .color-pair input[type="range"] { width: 52px; }
+    canvas {
+      display: block;
+      max-width: 100%;
+      max-height: calc(100vh - 200px);
+      width: auto;
+      height: auto;
+      border-radius: 8px;
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
+      background: #000;
+      user-select: none;
+      touch-action: none;
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <a href="../../../index.html" class="d-flex align-items-center">
+      <img src="../../../images/logo.png" alt="Verse of the Day" class="logo" />
+    </a>
+
+    <div class="toolbar-group">
+      <label class="field">Day <input id="day" type="number" min="1" max="366" value="1" class="form-control form-control-sm" /></label>
+      <label class="field">Translation <select id="translation" class="form-select form-select-sm" style="width:82px;"></select></label>
+      <label class="field">Aspect
+        <select id="aspect" class="form-select form-select-sm">
+          <option value="16x9">16x9</option>
+          <option value="9x16">9x16</option>
+          <option value="1x1">1x1</option>
+        </select>
+      </label>
+      <button id="compareV1" type="button" class="btn btn-sm btn-outline-secondary">Compare v1: Off</button>
+      <button id="copyBtn" type="button" class="btn btn-sm btn-primary"><i class="bi bi-clipboard"></i> Copy JSON</button>
+    </div>
+  </header>
+
+  <div class="subbar" id="contextRow">
+    <div class="toolbar-group" id="imagePanel">
+      <span class="section-tag">Background</span>
+      <label class="field">Zoom <input id="cropZoom" type="range" step="0.02" min="1" max="3" value="1" /></label>
+      <label class="field">Contrast <input id="bgContrast" type="range" step="0.05" min="0.5" max="2" value="1" /></label>
+      <button id="resetCropBtn" type="button" class="btn btn-sm btn-outline-secondary">Reset</button>
+    </div>
+
+    <div class="toolbar-group" id="stylePanel" hidden>
+      <span class="section-tag" id="styleTitle">Style</span>
+      <label class="field">Font <select id="sFont" class="form-select form-select-sm"></select></label>
+      <label class="field">Weight
+        <select id="sWeight" class="form-select form-select-sm">
+          <option value="100">100</option>
+          <option value="200">200</option>
+          <option value="300">300</option>
+          <option value="400">400</option>
+          <option value="500">500</option>
+          <option value="600">600</option>
+          <option value="700">700</option>
+          <option value="800">800</option>
+          <option value="900">900</option>
+        </select>
+      </label>
+      <label class="field" hidden>Size <input id="sScale" type="range" min="0.4" max="3" step="0.05" value="1" title="Font size scale" /><span id="sScaleVal" style="min-width:30px;">1x</span></label>
+      <label class="field">Align
+        <select id="sAlign" class="form-select form-select-sm">
+          <option value="center">center</option>
+          <option value="left">left</option>
+          <option value="right">right</option>
+        </select>
+      </label>
+      <label class="field">V-Align
+        <select id="sValign" class="form-select form-select-sm">
+          <option value="center">center</option>
+          <option value="top">top</option>
+          <option value="bottom">bottom</option>
+        </select>
+      </label>
+      <label class="field">Color
+        <span class="color-pair">
+          <input id="sColor" type="color" value="#ffffff" />
+          <input id="sColorA" type="range" min="0" max="1" step="0.01" value="1" title="Opacity" />
+        </span>
+      </label>
+      <label class="field">BG
+        <span class="color-pair">
+          <input id="sBg" type="color" value="#000000" />
+          <input id="sBgA" type="range" min="0" max="1" step="0.01" value="0" title="Opacity" />
+        </span>
+      </label>
+      <label class="field">Border
+        <span class="color-pair">
+          <input id="sBorderW" type="number" min="0" max="50" step="1" value="0" style="width:52px;" title="Border width (px)" />
+          <input id="sBorder" type="color" value="#ffffff" />
+          <input id="sBorderA" type="range" min="0" max="1" step="0.01" value="1" title="Border opacity" />
+        </span>
+      </label>
+      <label class="field">Shadow
+        <span class="color-pair">
+          <input id="sShadow" type="color" value="#000000" />
+          <input id="sShadowA" type="range" min="0" max="1" step="0.01" value="0.45" title="Opacity" />
+        </span>
+      </label>
+      <label class="field">Pad <input id="sPadding" type="number" step="0.005" min="0" max="0.2" class="form-control form-control-sm" /></label>
+      <label class="field">Line <input id="sLine" type="range" min="0.8" max="2.5" step="0.02" value="1.38" title="Line height" /><span id="sLineVal" style="min-width:30px;">1.38</span></label>
+      <label class="field">Space <input id="sLetter" type="range" min="-5" max="20" step="0.5" value="0" title="Letter spacing (px)" /><span id="sLetterVal" style="min-width:26px;">0</span></label>
+      <label class="field"><input id="sUpper" type="checkbox" class="form-check-input m-0" /> AA</label>
+      <label class="field">CSS <input id="sCustom" type="text" placeholder="letter-spacing: 2px;" class="form-control form-control-sm" style="width:150px;" /></label>
+    </div>
+  </div>
+
+  <main>
+    <div class="canvas-stage">
+      <canvas id="canvas"></canvas>
+      <img id="v1Compare" alt="v1 reference" hidden />
+    </div>
+  </main>
+
+  <script type="module" src="./generator.js"></script>
+</body>
+</html>

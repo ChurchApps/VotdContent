@@ -1,0 +1,1727 @@
+{
+  "name": "Lutherbibel 1912",
+  "abbreviation": "L12",
+  "verses": {
+    "1": {
+      "reference": "Matthäus 5:6",
+      "text": "Selig sind, die da hungert und dürstet nach der Gerechtigkeit; denn sie sollen satt werden."
+    },
+    "2": {
+      "reference": "1. Johannes 3:16",
+      "text": "Daran haben wir erkannt die Liebe, daß er sein Leben für uns gelassen hat; und wir sollen auch das Leben für die Brüder lassen."
+    },
+    "3": {
+      "reference": "Jesaja 40:29",
+      "text": "Er gibt den Müden Kraft, und Stärke genug dem Unvermögenden.",
+      "html": "Er gibt den <strong>Müden</strong> <strong>Kraft</strong>, und <strong>Stärke</strong> genug dem Unvermögenden."
+    },
+    "4": {
+      "reference": "Jakobus 1:5",
+      "text": "So aber jemand unter euch Weisheit mangelt, der bitte Gott, der da gibt einfältig jedermann und rücket's niemand auf, so wird sie ihm gegeben werden."
+    },
+    "5": {
+      "reference": "Lukas 6:45",
+      "text": "Ein guter Mensch bringt Gutes hervor aus dem guten Schatz seines Herzens; und ein böser Mensch bringt Böses hervor aus dem bösen Schatz seines Herzens. Denn wes das Herz voll ist, des geht der Mund über."
+    },
+    "6": {
+      "reference": "1. Johannes 2:15-16",
+      "text": "Habt nicht lieb die Welt noch was in der Welt ist. So jemand die Welt liebhat, in dem ist nicht die Liebe des Vaters. Denn alles, was in der Welt ist: des Fleisches Lust und der Augen Lust und hoffärtiges Leben, ist nicht vom Vater, sondern von der Welt.",
+      "html": "Habt nicht lieb die Welt noch was in der Welt ist. So jemand die Welt liebhat, in dem ist nicht die <strong>Liebe</strong> des Vaters. Denn alles, was in der Welt ist: des Fleisches Lust und der Augen Lust und hoffärtiges Leben, ist nicht vom <strong>Vater</strong>, sondern von der Welt."
+    },
+    "7": {
+      "reference": "Psalmen 34:8",
+      "text": "Schmecket und sehet, wie freundlich der HERR ist. Wohl dem, der auf ihn traut!",
+      "html": "Schmecket und sehet, wie <em>freundlich</em> der HERR ist. <em>Wohl</em> dem, der auf ihn traut!"
+    },
+    "8": {
+      "reference": "2. Korinther 1:4",
+      "text": "der uns tröstet in aller unsrer Trübsal, daß auch wir trösten können, die da sind in allerlei Trübsal, mit dem Trost, damit wir getröstet werden von Gott.",
+      "html": "der uns tröstet in aller unsrer Trübsal, daß auch wir trösten können, die da sind in allerlei Trübsal, mit dem Trost, damit wir getröstet werden von <em>Gott</em>."
+    },
+    "9": {
+      "reference": "Epheser 3:16",
+      "text": "daß er euch Kraft gebe nach dem Reichtum seiner Herrlichkeit, stark zu werden durch seinen Geist an dem inwendigen Menschen,",
+      "html": "daß er euch <strong>Kraft</strong> gebe nach dem Reichtum seiner <strong>Herrlichkeit</strong>, stark zu werden durch seinen <strong>Geist</strong> an dem inwendigen Menschen,"
+    },
+    "10": {
+      "reference": "Psalmen 121:2",
+      "text": "Meine Hilfe kommt von dem HERRN, der Himmel und Erde gemacht hat."
+    },
+    "11": {
+      "reference": "Matthäus 6:33",
+      "text": "Trachtet am ersten nach dem Reich Gottes und nach seiner Gerechtigkeit, so wird euch solches alles zufallen.",
+      "html": "Trachtet am ersten nach dem <em>Reich</em> Gottes und nach seiner <em>Gerechtigkeit</em>, so wird euch solches alles zufallen."
+    },
+    "12": {
+      "reference": "Markus 16:15",
+      "text": "Und er sprach zu ihnen: Gehet hin in alle Welt und prediget das Evangelium aller Kreatur.",
+      "html": "Und er sprach zu ihnen: Gehet hin in alle <em>Welt</em> und prediget das <em>Evangelium</em> aller Kreatur."
+    },
+    "13": {
+      "reference": "2. Timotheus 3:16",
+      "text": "Denn alle Schrift, von Gott eingegeben, ist nütze zur Lehre, zur Strafe, zur Besserung, zur Züchtigung in der Gerechtigkeit,",
+      "html": "Denn alle <em>Schrift</em>, von <em>Gott</em> eingegeben, ist nütze zur Lehre, zur Strafe, zur Besserung, zur Züchtigung in der <em>Gerechtigkeit</em>,"
+    },
+    "14": {
+      "reference": "Johannes 1:3",
+      "text": "Alle Dinge sind durch dasselbe gemacht, und ohne dasselbe ist nichts gemacht, was gemacht ist.",
+      "html": "Alle Dinge sind durch dasselbe <em>gemacht</em>, und ohne dasselbe ist nichts <em>gemacht</em>, was <em>gemacht</em> ist."
+    },
+    "15": {
+      "reference": "Johannes 16:7",
+      "text": "Aber ich sage euch die Wahrheit: es ist euch gut, daß ich hingehe. Denn so ich nicht hingehe, so kommt der Tröster nicht zu euch; so ich aber gehe, will ich ihn zu euch senden.",
+      "html": "Aber ich sage euch die <em>Wahrheit</em>: es ist euch gut, daß ich hingehe. Denn so ich nicht hingehe, so kommt der <em>Tröster</em> nicht zu euch; so ich aber gehe, will ich ihn zu euch senden."
+    },
+    "16": {
+      "reference": "Matthäus 6:9",
+      "text": "Darum sollt ihr also beten: Unser Vater in dem Himmel! Dein Name werde geheiligt.",
+      "html": "Darum sollt ihr also beten: Unser <em>Vater</em> in dem <em>Himmel</em>! Dein Name werde geheiligt."
+    },
+    "17": {
+      "reference": "Galater 6:7",
+      "text": "Irrt euch nicht! Gott läßt sich nicht spotten. Denn was der Mensch sät, das wird er ernten.",
+      "html": "Irrt euch nicht! <strong>Gott</strong> läßt sich nicht spotten. Denn was der Mensch <strong>sät</strong>, das wird er <strong>ernten</strong>."
+    },
+    "18": {
+      "reference": "Römer 12:2",
+      "text": "Und stellet euch nicht dieser Welt gleich, sondern verändert euch durch die Erneuerung eures Sinnes, auf daß ihr prüfen möget, welches da sei der gute, wohlgefällige und vollkommene Gotteswille.",
+      "html": "Und stellet euch nicht dieser Welt gleich, sondern verändert euch durch die Erneuerung eures <em>Sinnes</em>, auf daß ihr prüfen möget, welches da sei der gute, wohlgefällige und vollkommene Gotteswille."
+    },
+    "19": {
+      "reference": "Johannes 4:10",
+      "text": "Jesus antwortete und sprach zu ihr: Wenn du erkenntest die Gabe Gottes und wer der ist, der zu dir sagt: “Gib mir zu trinken!”, du bätest ihn, und er gäbe dir lebendiges Wasser.",
+      "html": "Jesus antwortete und sprach zu ihr: Wenn du erkenntest die Gabe Gottes und wer der ist, der zu dir sagt: “Gib mir zu trinken!”, du bätest ihn, und er gäbe dir <em>lebendiges Wasser</em>."
+    },
+    "20": {
+      "reference": "Johannes 7:37",
+      "text": "Aber am letzten Tage des Festes, der am herrlichsten war, trat Jesus auf, rief und sprach: Wen da dürstet, der komme zu mir und trinke!",
+      "html": "Aber am letzten Tage des Festes, der am herrlichsten war, trat Jesus auf, rief und sprach: Wen da <em>dürstet</em>, der komme zu mir und trinke!"
+    },
+    "21": {
+      "reference": "Jakobus 1:17",
+      "text": "Alle gute Gabe und alle vollkommene Gabe kommt von obenherab, von dem Vater des Lichts, bei welchem ist keine Veränderung noch Wechsel des Lichtes und der Finsternis.",
+      "html": "Alle gute Gabe und alle vollkommene Gabe kommt von obenherab, von dem <strong>Vater</strong> des Lichts, bei welchem ist keine Veränderung noch Wechsel des Lichtes und der Finsternis."
+    },
+    "22": {
+      "reference": "Hebräer 11:1",
+      "text": "Es ist aber der Glaube eine gewisse Zuversicht des, das man hofft, und ein Nichtzweifeln an dem, das man nicht sieht.",
+      "html": "Es ist aber der <em>Glaube</em> eine gewisse Zuversicht des, das man hofft, und ein Nichtzweifeln an dem, das man nicht sieht."
+    },
+    "23": {
+      "reference": "Hebräer 4:15",
+      "text": "Denn wir haben nicht einen Hohenpriester, der nicht könnte Mitleiden haben mit unsern Schwachheiten, sondern der versucht ist allenthalben gleichwie wir, doch ohne Sünde."
+    },
+    "24": {
+      "reference": "Römer 8:1",
+      "text": "So ist nun nichts Verdammliches an denen, die in Christo Jesu sind, die nicht nach dem Fleisch wandeln, sondern nach dem Geist.",
+      "html": "So ist nun nichts Verdammliches an denen, die in Christo Jesu sind, die nicht nach dem Fleisch wandeln, sondern nach dem <em>Geist</em>."
+    },
+    "25": {
+      "reference": "Römer 5:1",
+      "text": "Nun wir denn sind gerecht geworden durch den Glauben, so haben wir Frieden mit Gott durch unsern HERRN Jesus Christus,",
+      "html": "Nun wir denn sind gerecht geworden durch den Glauben, so haben wir <em>Frieden</em> mit <em>Gott</em> durch unsern HERRN Jesus Christus,"
+    },
+    "26": {
+      "reference": "Johannes 17:20",
+      "text": "Ich bitte aber nicht allein für sie, sondern auch für die, so durch ihr Wort an mich glauben werden,"
+    },
+    "27": {
+      "reference": "Sprüche 22:6",
+      "text": "Wie man einen Knaben gewöhnt, so läßt er nicht davon, wenn er alt wird."
+    },
+    "28": {
+      "reference": "Jesaja 40:31",
+      "text": "aber die auf den HERRN harren, kriegen neue Kraft, daß sie auffahren mit Flügeln wie Adler, daß sie laufen und nicht matt werden, daß sie wandeln und nicht müde werden.",
+      "html": "aber die auf den HERRN harren, kriegen neue <em>Kraft</em>, daß sie auffahren mit Flügeln wie Adler, daß sie laufen und nicht matt werden, daß sie wandeln und nicht müde werden."
+    },
+    "29": {
+      "reference": "Jesaja 53:5",
+      "text": "Aber er ist um unsrer Missetat willen verwundet und um unsrer Sünde willen zerschlagen. Die Strafe liegt auf ihm, auf daß wir Frieden hätten, und durch seine Wunden sind wir geheilt.",
+      "html": "Aber er ist um unsrer Missetat willen verwundet und um unsrer Sünde willen zerschlagen. Die Strafe liegt auf ihm, auf daß wir <strong>Frieden</strong> hätten, und durch seine Wunden sind wir geheilt."
+    },
+    "30": {
+      "reference": "Johannes 16:33",
+      "text": "Solches habe ich mit euch geredet, daß ihr in mir Frieden habet. In der Welt habt ihr Angst; aber seid getrost, ich habe die Welt überwunden.",
+      "html": "Solches habe ich mit euch geredet, daß ihr in mir <strong>Frieden</strong> habet. In der Welt habt ihr Angst; aber seid getrost, ich habe die Welt überwunden."
+    },
+    "31": {
+      "reference": "Johannes 4:24",
+      "text": "Gott ist Geist, und die ihn anbeten, die müssen ihn im Geist und in der Wahrheit anbeten.",
+      "html": "<strong>Gott</strong> ist <strong>Geist</strong>, und die ihn anbeten, die müssen ihn im Geist und in der Wahrheit anbeten."
+    },
+    "32": {
+      "reference": "Apostelgeschichte 16:31",
+      "text": "Sie sprachen: Glaube an den HERRN Jesus Christus, so wirst du und dein Haus selig!",
+      "html": "Sie sprachen: <em>Glaube</em> an den HERRN <em>Jesus</em> Christus, so wirst du und dein Haus selig!"
+    },
+    "33": {
+      "reference": "Apostelgeschichte 1:8",
+      "text": "sondern ihr werdet die Kraft des Heiligen Geistes empfangen, welcher auf euch kommen wird, und werdet meine Zeugen sein zu Jerusalem und in ganz Judäa und Samarien und bis an das Ende der Erde.",
+      "html": "sondern ihr werdet die <em>Kraft</em> des Heiligen Geistes empfangen, welcher auf euch kommen wird, und werdet meine Zeugen sein zu Jerusalem und in ganz Judäa und Samarien und bis an das Ende der Erde."
+    },
+    "34": {
+      "reference": "Matthäus 7:21",
+      "text": "Es werden nicht alle, die zu mir sagen: HERR, HERR! ins Himmelreich kommen, sondern die den Willen tun meines Vaters im Himmel.",
+      "html": "Es werden nicht alle, die zu mir sagen: <em>HERR</em>, <em>HERR</em>! ins Himmelreich kommen, sondern die den Willen tun meines Vaters im Himmel."
+    },
+    "35": {
+      "reference": "1. Johannes 4:7",
+      "text": "Ihr Lieben, lasset uns untereinander liebhaben; denn die Liebe ist von Gott, und wer liebhat, der ist von Gott geboren und kennt Gott.",
+      "html": "Ihr Lieben, lasset uns untereinander liebhaben; denn die <strong>Liebe</strong> ist von <strong>Gott</strong>, und wer liebhat, der ist von Gott geboren und kennt Gott."
+    },
+    "36": {
+      "reference": "Matthäus 11:28",
+      "text": "Kommet her zu mir alle, die ihr mühselig und beladen seid; ich will euch erquicken."
+    },
+    "37": {
+      "reference": "Hebräer 10:24",
+      "text": "und lasset uns untereinander unser selbst wahrnehmen mit Reizen zur Liebe und guten Werken",
+      "html": "und lasset uns untereinander unser selbst wahrnehmen mit Reizen zur <strong>Liebe</strong> und guten Werken"
+    },
+    "38": {
+      "reference": "Matthäus 7:8",
+      "text": "Denn wer da bittet, der empfängt; und wer da sucht, der findet; und wer da anklopft, dem wird aufgetan."
+    },
+    "39": {
+      "reference": "Johannes 1:4",
+      "text": "In ihm war das Leben, und das Leben war das Licht der Menschen.",
+      "html": "In ihm war das <em>Leben</em>, und das <em>Leben</em> war das Licht der Menschen."
+    },
+    "40": {
+      "reference": "Matthäus 28:18",
+      "text": "Und Jesus trat zu ihnen, redete mit ihnen und sprach: Mir ist gegeben alle Gewalt im Himmel und auf Erden.",
+      "html": "Und <strong>Jesus</strong> trat zu ihnen, redete mit ihnen und sprach: Mir ist gegeben alle Gewalt im Himmel und auf Erden."
+    },
+    "41": {
+      "reference": "Johannes 10:30",
+      "text": "Ich und der Vater sind eins.",
+      "html": "Ich und der <strong>Vater</strong> sind eins."
+    },
+    "42": {
+      "reference": "Apostelgeschichte 2:42",
+      "text": "Sie blieben aber beständig in der Apostel Lehre und in der Gemeinschaft und im Brotbrechen und im Gebet."
+    },
+    "43": {
+      "reference": "Epheser 2:8",
+      "text": "Denn aus Gnade seid ihr selig geworden durch den Glauben, und das nicht aus euch: Gottes Gabe ist es,",
+      "html": "Denn aus <strong>Gnade</strong> seid ihr <strong>selig</strong> geworden durch den Glauben, und das nicht aus euch: Gottes Gabe ist es,"
+    },
+    "44": {
+      "reference": "Johannes 5:24",
+      "text": "Wahrlich, wahrlich, ich sage euch: Wer mein Wort hört und glaubt dem, der mich gesandt hat, der hat das ewige Leben und kommt nicht in das Gericht, sondern er ist vom Tode zum Leben hindurchgedrungen.",
+      "html": "Wahrlich, wahrlich, ich sage euch: Wer mein Wort hört und glaubt dem, der mich gesandt hat, der hat das ewige <strong>Leben</strong> und kommt nicht in das Gericht, sondern er ist vom Tode zum <strong>Leben</strong> hindurchgedrungen."
+    },
+    "45": {
+      "reference": "Hebräer 11:6",
+      "text": "Aber ohne Glauben ist's unmöglich, Gott zu gefallen; denn wer zu Gott kommen will, der muß glauben, daß er sei und denen, die ihn suchen, ein Vergelter sein werde.",
+      "html": "Aber ohne Glauben ist's unmöglich, <strong>Gott</strong> zu gefallen; denn wer zu <strong>Gott</strong> kommen will, der muß glauben, daß er sei und denen, die ihn suchen, ein Vergelter sein werde."
+    },
+    "46": {
+      "reference": "Johannes 5:19",
+      "text": "Da antwortete Jesus und sprach zu ihnen: Wahrlich, wahrlich, ich sage euch: Der Sohn kann nichts von sich selber tun, sondern was er sieht den Vater tun; denn was dieser tut, das tut gleicherweise auch der Sohn.",
+      "html": "Da antwortete <strong>Jesus</strong> und sprach zu ihnen: Wahrlich, wahrlich, ich sage euch: Der Sohn kann nichts von sich selber tun, sondern was er sieht den <strong>Vater</strong> tun; denn was dieser tut, das tut gleicherweise auch der Sohn."
+    },
+    "47": {
+      "reference": "Apostelgeschichte 20:28",
+      "text": "So habt nun acht auf euch selbst und auf die ganze Herde, unter welche euch der heilige Geist gesetzt hat zu Bischöfen, zu weiden die Gemeinde Gottes, welche er durch sein eigen Blut erworben hat.",
+      "html": "So habt nun acht auf euch selbst und auf die ganze Herde, unter welche euch der heilige <strong>Geist</strong> gesetzt hat zu Bischöfen, zu weiden die Gemeinde Gottes, welche er durch sein eigen Blut erworben hat."
+    },
+    "48": {
+      "reference": "Epheser 1:7",
+      "text": "an welchem wir haben die Erlösung durch sein Blut, die Vergebung der Sünden, nach dem Reichtum seiner Gnade,",
+      "html": "an welchem wir haben die Erlösung durch sein Blut, die Vergebung der Sünden, nach dem Reichtum seiner <em>Gnade</em>,"
+    },
+    "49": {
+      "reference": "Römer 1:16",
+      "text": "Denn ich schäme mich des Evangeliums von Christo nicht; denn es ist eine Kraft Gottes, die da selig macht alle, die daran glauben, die Juden vornehmlich und auch die Griechen.",
+      "html": "Denn ich schäme mich des Evangeliums von Christo nicht; denn es ist eine <strong>Kraft</strong> Gottes, die da <strong>selig</strong> macht alle, die daran glauben, die Juden vornehmlich und auch die Griechen."
+    },
+    "50": {
+      "reference": "Johannes 14:6",
+      "text": "Jesus spricht zu ihm: Ich bin der Weg und die Wahrheit und das Leben; niemand kommt zum Vater denn durch mich.",
+      "html": "<em>Jesus</em> spricht zu ihm: Ich bin der Weg und die <em>Wahrheit</em> und das Leben; niemand kommt zum Vater denn durch mich."
+    },
+    "51": {
+      "reference": "Johannes 13:1",
+      "text": "Vor dem Fest aber der Ostern, da Jesus erkannte, daß seine Zeit gekommen war, daß er aus dieser Welt ginge zum Vater: wie hatte er geliebt die Seinen, die in der Welt waren, so liebte er sie bis ans Ende.",
+      "html": "Vor dem Fest aber der Ostern, da <strong>Jesus</strong> erkannte, daß seine Zeit gekommen war, daß er aus dieser Welt ginge zum <strong>Vater</strong>: wie hatte er geliebt die Seinen, die in der Welt waren, so liebte er sie bis ans Ende."
+    },
+    "52": {
+      "reference": "Johannes 15:5",
+      "text": "Ich bin der Weinstock, ihr seid die Reben. Wer in mir bleibt und ich in ihm, der bringt viele Frucht, denn ohne mich könnt ihr nichts tun."
+    },
+    "53": {
+      "reference": "Hebräer 4:12",
+      "text": "Denn das Wort Gottes ist lebendig und kräftig und schärfer denn kein zweischneidig Schwert, und dringt durch, bis daß es scheidet Seele und Geist, auch Mark und Bein, und ist ein Richter der Gedanken und Sinne des Herzens.",
+      "html": "Denn das Wort Gottes ist lebendig und kräftig und schärfer denn kein zweischneidig Schwert, und dringt durch, bis daß es scheidet Seele und <strong>Geist</strong>, auch Mark und Bein, und ist ein Richter der Gedanken und Sinne des Herzens."
+    },
+    "54": {
+      "reference": "Johannes 8:32",
+      "text": "und werdet die Wahrheit erkennen, und die Wahrheit wird euch frei machen.",
+      "html": "und werdet die <strong>Wahrheit</strong> erkennen, und die <strong>Wahrheit</strong> wird euch frei machen."
+    },
+    "55": {
+      "reference": "Micha 6:8",
+      "text": "Es ist dir gesagt, Mensch, was gut ist und was der HERR von dir fordert, nämlich Gottes Wort halten und Liebe üben und demütig sein vor deinem Gott.",
+      "html": "Es ist dir gesagt, Mensch, was gut ist und was der <strong>HERR</strong> von dir fordert, nämlich Gottes Wort halten und <strong>Liebe</strong> üben und demütig sein vor deinem Gott."
+    },
+    "56": {
+      "reference": "Johannes 4:23",
+      "text": "Aber es kommt die Zeit und ist schon jetzt, daß die wahrhaftigen Anbeter werden den Vater anbeten im Geist und in der Wahrheit; denn der Vater will haben, die ihn also anbeten.",
+      "html": "Aber es kommt die Zeit und ist schon jetzt, daß die wahrhaftigen Anbeter werden den <strong>Vater</strong> anbeten im <strong>Geist</strong> und in der Wahrheit; denn der Vater will haben, die ihn also anbeten."
+    },
+    "57": {
+      "reference": "Philipper 1:6",
+      "text": "und bin desselben in guter Zuversicht, daß, der in euch angefangen hat das gute Werk, der wird's auch vollführen bis an den Tag Jesu Christi."
+    },
+    "58": {
+      "reference": "Römer 8:28",
+      "text": "Wir wissen aber, daß denen, die Gott lieben, alle Dinge zum Besten dienen, denen, die nach dem Vorsatz berufen sind.",
+      "html": "Wir wissen aber, daß denen, die <strong>Gott</strong> lieben, alle Dinge zum Besten dienen, denen, die nach dem Vorsatz berufen sind."
+    },
+    "59": {
+      "reference": "Johannes 1:7",
+      "text": "Dieser kam zum Zeugnis, daß er von dem Licht zeugte, auf daß sie alle durch ihn glaubten.",
+      "html": "Dieser kam zum Zeugnis, daß er von dem <strong>Licht</strong> zeugte, auf daß sie alle durch ihn glaubten."
+    },
+    "60": {
+      "reference": "1. Mose 1:3",
+      "text": "Und Gott sprach: Es werde Licht! und es ward Licht.",
+      "html": "Und <strong>Gott</strong> sprach: Es werde <strong>Licht</strong>! und es ward Licht."
+    },
+    "61": {
+      "reference": "2. Korinther 5:17",
+      "text": "Darum, ist jemand in Christo, so ist er eine neue Kreatur; das Alte ist vergangen, siehe, es ist alles neu geworden!"
+    },
+    "62": {
+      "reference": "Hebräer 12:1",
+      "text": "Darum wir auch, dieweil wir eine solche Wolke von Zeugen um uns haben, lasset uns ablegen die Sünde, so uns immer anklebt und träge macht, und lasset uns laufen durch Geduld in dem Kampf, der uns verordnet ist."
+    },
+    "63": {
+      "reference": "Johannes 10:11",
+      "text": "Ich bin gekommen, daß sie das Leben und volle Genüge haben sollen.",
+      "html": "Ich bin gekommen, daß sie das <strong>Leben</strong> und volle Genüge haben sollen."
+    },
+    "64": {
+      "reference": "Titus 2:11",
+      "text": "Denn es ist erschienen die heilsame Gnade Gottes allen Menschen",
+      "html": "Denn es ist erschienen die heilsame <strong>Gnade</strong> Gottes allen Menschen"
+    },
+    "65": {
+      "reference": "Johannes 1:14",
+      "text": "Und das Wort ward Fleisch und wohnte unter uns, und wir sahen seine Herrlichkeit, eine Herrlichkeit als des eingeborenen Sohnes vom Vater, voller Gnade und Wahrheit.",
+      "html": "Und das Wort ward Fleisch und wohnte unter uns, und wir sahen seine <strong>Herrlichkeit</strong>, eine <strong>Herrlichkeit</strong> als des eingeborenen Sohnes vom Vater, voller Gnade und Wahrheit."
+    },
+    "66": {
+      "reference": "Matthäus 5:14",
+      "text": "Ihr seid das Licht der Welt. Es kann die Stadt, die auf einem Berge liegt, nicht verborgen sein.",
+      "html": "Ihr seid das <strong>Licht</strong> der Welt. Es kann die Stadt, die auf einem Berge liegt, nicht verborgen sein."
+    },
+    "67": {
+      "reference": "Johannes 10:10",
+      "text": "Ein Dieb kommt nur, daß er stehle, würge und umbringe."
+    },
+    "68": {
+      "reference": "Römer 8:29",
+      "text": "Denn welche er zuvor ersehen hat, die hat er auch verordnet, daß sie gleich sein sollten dem Ebenbilde seines Sohnes, auf daß derselbe der Erstgeborene sei unter vielen Brüdern."
+    },
+    "69": {
+      "reference": "Römer 6:23",
+      "text": "Denn der Tod ist der Sünde Sold; aber die Gabe Gottes ist das ewige Leben in Christo Jesu, unserm HERRN.",
+      "html": "Denn der Tod ist der Sünde Sold; aber die Gabe Gottes ist das ewige <strong>Leben</strong> in Christo Jesu, unserm HERRN."
+    },
+    "70": {
+      "reference": "1. Johannes 1:9",
+      "text": "So wir aber unsre Sünden bekennen, so ist er treu und gerecht, daß er uns die Sünden vergibt und reinigt uns von aller Untugend."
+    },
+    "71": {
+      "reference": "Römer 12:1",
+      "text": "Ich ermahne euch nun, liebe Brüder, durch die Barmherzigkeit Gottes, daß ihr eure Leiber begebet zum Opfer, das da lebendig, heilig und Gott wohlgefällig sei, welches sei euer vernünftiger Gottesdienst.",
+      "html": "Ich ermahne euch nun, <em>liebe</em> Brüder, durch die <em>Barmherzigkeit</em> Gottes, daß ihr eure Leiber begebet zum Opfer, das da lebendig, heilig und Gott wohlgefällig sei, welches sei euer vernünftiger Gottesdienst."
+    },
+    "72": {
+      "reference": "Kolosser 1:16",
+      "text": "Denn durch ihn ist alles geschaffen, was im Himmel und auf Erden ist, das Sichtbare und das Unsichtbare, es seien Throne oder Herrschaften oder Fürstentümer oder Obrigkeiten; es ist alles durch ihn und zu ihm geschaffen."
+    },
+    "73": {
+      "reference": "Johannes 8:12",
+      "text": "Da redete Jesus abermals zu ihnen und sprach: Ich bin das Licht der Welt; wer mir nachfolgt, der wird nicht wandeln in der Finsternis, sondern wir das Licht des Lebens haben.",
+      "html": "Da redete <em>Jesus</em> abermals zu ihnen und sprach: Ich bin das <em>Licht</em> der Welt; wer mir nachfolgt, der wird nicht wandeln in der Finsternis, sondern wir das Licht des Lebens haben."
+    },
+    "74": {
+      "reference": "Römer 8:14",
+      "text": "Denn welche der Geist Gottes treibt, die sind Gottes Kinder.",
+      "html": "Denn welche der <strong>Geist</strong> Gottes treibt, die sind Gottes Kinder."
+    },
+    "75": {
+      "reference": "Römer 8:31",
+      "text": "Was wollen wir nun hierzu sagen? Ist Gott für uns, wer mag wider uns sein?",
+      "html": "Was wollen wir nun hierzu sagen? Ist <strong>Gott</strong> für uns, wer mag wider uns sein?"
+    },
+    "76": {
+      "reference": "Johannes 15:1",
+      "text": "Ich bin der rechte Weinstock, und mein Vater der Weingärtner.",
+      "html": "Ich bin der rechte Weinstock, und mein <strong>Vater</strong> der Weingärtner."
+    },
+    "77": {
+      "reference": "Jakobus 5:16",
+      "text": "Bekenne einer dem andern seine Sünden und betet füreinander, daß ihr gesund werdet. Des Gerechten Gebet vermag viel, wenn es ernstlich ist."
+    },
+    "78": {
+      "reference": "1. Korinther 15:3",
+      "text": "Denn ich habe euch zuvörderst gegeben, was ich empfangen habe: daß Christus gestorben sei für unsre Sünden nach der Schrift,",
+      "html": "Denn ich habe euch zuvörderst gegeben, was ich empfangen habe: daß <strong>Christus</strong> gestorben sei für unsre Sünden nach der Schrift,"
+    },
+    "79": {
+      "reference": "1. Petrus 2:9",
+      "text": "Ihr aber seid das auserwählte Geschlecht, das königliche Priestertum, das heilige Volk, das Volk des Eigentums, daß ihr verkündigen sollt die Tugenden des, der euch berufen hat von der Finsternis zu seinem wunderbaren Licht;",
+      "html": "Ihr aber seid das auserwählte Geschlecht, das königliche Priestertum, das heilige Volk, das Volk des Eigentums, daß ihr verkündigen sollt die Tugenden des, der euch berufen hat von der Finsternis zu seinem wunderbaren <strong>Licht</strong>;"
+    },
+    "80": {
+      "reference": "Matthäus 28:19",
+      "text": "Darum gehet hin und lehret alle Völker und taufet sie im Namen des Vaters und des Sohnes und des heiligen Geistes,"
+    },
+    "81": {
+      "reference": "Psalmen 119:105",
+      "text": "Dein Wort ist meine Fußes Leuchte und ein Licht auf meinem Wege.",
+      "html": "Dein Wort ist meine Fußes Leuchte und ein <strong>Licht</strong> auf meinem Wege."
+    },
+    "82": {
+      "reference": "Johannes 14:26",
+      "text": "Aber der Tröster, der Heilige Geist, welchen mein Vater senden wird in meinem Namen, der wird euch alles lehren und euch erinnern alles des, das ich euch gesagt habe.",
+      "html": "Aber der Tröster, der Heilige <strong>Geist</strong>, welchen mein <strong>Vater</strong> senden wird in meinem Namen, der wird euch alles lehren und euch erinnern alles des, das ich euch gesagt habe."
+    },
+    "83": {
+      "reference": "Epheser 6:10",
+      "text": "Zuletzt, meine Brüder, seid stark in dem HERRN und in der Macht seiner Stärke.",
+      "html": "Zuletzt, meine Brüder, seid stark in dem HERRN und in der Macht seiner <strong>Stärke</strong>."
+    },
+    "84": {
+      "reference": "Johannes 17:17",
+      "text": "Heilige sie in deiner Wahrheit; dein Wort ist die Wahrheit.",
+      "html": "Heilige sie in deiner <strong>Wahrheit</strong>; dein Wort ist die <strong>Wahrheit</strong>."
+    },
+    "85": {
+      "reference": "Offenbarung 3:20",
+      "text": "Siehe, ich stehe vor der Tür und klopfe an. So jemand meine Stimme hören wird und die Tür auftun, zu dem werde ich eingehen und das Abendmahl mit ihm halten und er mit mir."
+    },
+    "86": {
+      "reference": "Kolosser 3:1",
+      "text": "Seid ihr nun mit Christo auferstanden, so suchet, was droben ist, da Christus ist, sitzend zu der Rechten Gottes.",
+      "html": "Seid ihr nun mit Christo auferstanden, so suchet, was droben ist, da <strong>Christus</strong> ist, sitzend zu der Rechten Gottes."
+    },
+    "87": {
+      "reference": "Johannes 1:5",
+      "text": "Und das Licht scheint in der Finsternis, und die Finsternis hat's nicht begriffen.",
+      "html": "Und das <strong>Licht</strong> scheint in der Finsternis, und die Finsternis hat's nicht begriffen."
+    },
+    "88": {
+      "reference": "1. Petrus 2:24",
+      "text": "welcher unsre Sünden selbst hinaufgetragen hat an seinem Leibe auf das Holz, auf daß wir, der Sünde abgestorben, der Gerechtigkeit leben; durch welches Wunden ihr seid heil geworden.",
+      "html": "welcher unsre Sünden selbst hinaufgetragen hat an seinem Leibe auf das Holz, auf daß wir, der Sünde abgestorben, der <strong>Gerechtigkeit</strong> <strong>leben</strong>; durch welches Wunden ihr seid heil geworden."
+    },
+    "89": {
+      "reference": "1. Mose 2:7",
+      "text": "Und Gott der HERR machte den Menschen aus einem Erdenkloß, uns blies ihm ein den lebendigen Odem in seine Nase. Und also ward der Mensch eine lebendige Seele.",
+      "html": "Und <strong>Gott</strong> der <strong>HERR</strong> machte den Menschen aus einem Erdenkloß, uns blies ihm ein den lebendigen Odem in seine Nase. Und also ward der Mensch eine lebendige Seele."
+    },
+    "90": {
+      "reference": "1. Mose 1:1",
+      "text": "Am Anfang schuf Gott Himmel und Erde.",
+      "html": "Am Anfang schuf <em>Gott</em> Himmel und Erde."
+    },
+    "91": {
+      "reference": "Kolosser 3:16",
+      "text": "Lasset das Wort Christi unter euch reichlich wohnen in aller Weisheit; lehret und vermahnet euch selbst mit Psalmen und Lobgesängen und geistlichen lieblichen Liedern und singt dem HERRN in eurem Herzen.",
+      "html": "Lasset das Wort Christi unter euch reichlich wohnen in aller <strong>Weisheit</strong>; lehret und vermahnet euch selbst mit Psalmen und Lobgesängen und geistlichen lieblichen Liedern und singt dem HERRN in eurem Herzen."
+    },
+    "92": {
+      "reference": "Philipper 4:6",
+      "text": "Sorget nichts! sondern in allen Dingen lasset eure Bitten im Gebet und Flehen mit Danksagung vor Gott kund werden.",
+      "html": "Sorget nichts! sondern in allen Dingen lasset eure Bitten im Gebet und Flehen mit Danksagung vor <strong>Gott</strong> kund werden."
+    },
+    "93": {
+      "reference": "Johannes 14:15",
+      "text": "Liebet ihr mich, so haltet ihr meine Gebote."
+    },
+    "94": {
+      "reference": "Matthäus 23:31",
+      "text": "So gebt ihr über euch selbst Zeugnis, daß ihr Kinder seid derer, die die Propheten getötet haben."
+    },
+    "95": {
+      "reference": "Johannes 14:2",
+      "text": "In meines Vaters Hause sind viele Wohnungen. Wenn es nicht so wäre, so wollte ich zu euch sagen: Ich gehe hin euch die Stätte zu bereiten."
+    },
+    "96": {
+      "reference": "1. Petrus 3:15",
+      "text": "heiligt aber Gott den HERRN in euren Herzen. Seid allezeit bereit zur Verantwortung jedermann, der Grund fordert der Hoffnung, die in euch ist,",
+      "html": "heiligt aber <strong>Gott</strong> den HERRN in euren Herzen. Seid allezeit bereit zur Verantwortung jedermann, der Grund fordert der <strong>Hoffnung</strong>, die in euch ist,"
+    },
+    "97": {
+      "reference": "Titus 3:5",
+      "text": "nicht um der Werke willen der Gerechtigkeit, die wir getan hatten, sondern nach seiner Barmherzigkeit machte er uns selig durch das Bad der Wiedergeburt und Erneuerung des heiligen Geistes,",
+      "html": "nicht um der Werke willen der <strong>Gerechtigkeit</strong>, die wir getan hatten, sondern nach seiner <strong>Barmherzigkeit</strong> machte er uns selig durch das Bad der Wiedergeburt und Erneuerung des heiligen Geistes,"
+    },
+    "98": {
+      "reference": "Apostelgeschichte 2:4",
+      "text": "und sie wurden alle voll des Heiligen Geistes und fingen an, zu predigen mit anderen Zungen, nach dem der Geist ihnen gab auszusprechen.",
+      "html": "und sie wurden alle voll des Heiligen Geistes und fingen an, zu predigen mit anderen Zungen, nach dem der <strong>Geist</strong> ihnen gab auszusprechen."
+    },
+    "99": {
+      "reference": "Lukas 11:1",
+      "text": "Und es begab sich, daß er war an einem Ort und betete. Und da er aufgehört hatte, sprach seiner Jünger einer zu ihm: HERR, lehre uns beten, wie auch Johannes seine Jünger lehrte.",
+      "html": "Und es begab sich, daß er war an einem Ort und betete. Und da er aufgehört hatte, sprach seiner Jünger einer zu ihm: <strong>HERR</strong>, lehre uns beten, wie auch Johannes seine Jünger lehrte."
+    },
+    "100": {
+      "reference": "Epheser 4:11",
+      "text": "Und er hat etliche zu Aposteln gesetzt, etliche aber zu Propheten, etliche zu Evangelisten, etliche zu Hirten und Lehrern,"
+    },
+    "101": {
+      "reference": "Johannes 13:34",
+      "text": "Ein neu Gebot gebe ich euch, daß ihr euch untereinander liebet, wie ich euch geliebt habe, auf daß auch ihr einander liebhabet."
+    },
+    "102": {
+      "reference": "1. Petrus 3:18",
+      "text": "Sintemal auch Christus einmal für unsre Sünden gelitten hat, der Gerechte für die Ungerechten, auf daß er uns zu Gott führte, und ist getötet nach dem Fleisch, aber lebendig gemacht nach dem Geist.",
+      "html": "Sintemal auch <strong>Christus</strong> einmal für unsre Sünden gelitten hat, der Gerechte für die Ungerechten, auf daß er uns zu <strong>Gott</strong> führte, und ist getötet nach dem Fleisch, aber lebendig gemacht nach dem Geist."
+    },
+    "103": {
+      "reference": "Apostelgeschichte 4:12",
+      "text": "Und ist in keinem andern-Heil, ist auch kein andrer Name unter dem Himmel den Menschen gegeben, darin wir sollen selig werden.",
+      "html": "Und ist in keinem andern-<strong>Heil</strong>, ist auch kein andrer Name unter dem Himmel den Menschen gegeben, darin wir sollen <strong>selig</strong> werden."
+    },
+    "104": {
+      "reference": "2. Petrus 1:21",
+      "text": "Denn es ist noch nie eine Weissagung aus menschlichem Willen hervorgebracht; sondern die heiligen Menschen Gottes haben geredet, getrieben von dem heiligen Geist.",
+      "html": "Denn es ist noch nie eine Weissagung aus menschlichem Willen hervorgebracht; sondern die heiligen Menschen Gottes haben geredet, getrieben von dem heiligen <strong>Geist</strong>."
+    },
+    "105": {
+      "reference": "Johannes 14:1",
+      "text": "Und er sprach zu seinen Jüngern: Euer Herz erschrecke nicht! Glaubet an Gott und glaubet an mich!",
+      "html": "Und er sprach zu seinen Jüngern: Euer <strong>Herz</strong> erschrecke nicht! Glaubet an <strong>Gott</strong> und glaubet an mich!"
+    },
+    "106": {
+      "reference": "Titus 2:13",
+      "text": "und warten auf die selige Hoffnung und Erscheinung der Herrlichkeit des großen Gottes und unsers Heilandes, Jesu Christi,",
+      "html": "und warten auf die selige <em>Hoffnung</em> und Erscheinung der <em>Herrlichkeit</em> des großen Gottes und unsers Heilandes, Jesu Christi,"
+    },
+    "107": {
+      "reference": "Galater 5:22-23",
+      "text": "Die Frucht aber des Geistes ist Liebe, Freude, Friede, Geduld, Freundlichkeit, Gütigkeit, Glaube, Sanftmut, Keuschheit. Wider solche ist das Gesetz nicht.",
+      "html": "Die Frucht aber des Geistes ist <em>Liebe</em>, <em>Freude</em>, Friede, Geduld, Freundlichkeit, Gütigkeit, Glaube, Sanftmut, Keuschheit. Wider solche ist das Gesetz nicht."
+    },
+    "108": {
+      "reference": "Römer 10:13",
+      "text": "Denn “wer den Namen des HERRN wird anrufen, soll selig werden.”",
+      "html": "Denn “wer den Namen des HERRN wird anrufen, soll <strong>selig</strong> werden.”"
+    },
+    "109": {
+      "reference": "Römer 6:4",
+      "text": "So sind wir ja mit ihm begraben durch die Taufe in den Tod, auf daß, gleichwie Christus ist auferweckt von den Toten durch die Herrlichkeit des Vaters, also sollen auch wir in einem neuen Leben wandeln.",
+      "html": "So sind wir ja mit ihm begraben durch die Taufe in den Tod, auf daß, gleichwie <strong>Christus</strong> ist auferweckt von den Toten durch die <strong>Herrlichkeit</strong> des Vaters, also sollen auch wir in einem neuen Leben wandeln."
+    },
+    "110": {
+      "reference": "Johannes 16:13",
+      "text": "Wenn aber jener, der Geist der Wahrheit, kommen wird, der wird euch in alle Wahrheit leiten. Denn er wird nicht von sich selber reden; sondern was er hören wird, das wird er reden, und was zukünftig ist, wird er euch verkünden.",
+      "html": "Wenn aber jener, der <strong>Geist</strong> der <strong>Wahrheit</strong>, kommen wird, der wird euch in alle Wahrheit leiten. Denn er wird nicht von sich selber reden; sondern was er hören wird, das wird er reden, und was zukünftig ist, wird er euch verkünden."
+    },
+    "111": {
+      "reference": "Römer 13:1",
+      "text": "Jedermann sei untertan der Obrigkeit, die Gewalt über ihn hat. Denn es ist keine Obrigkeit ohne von Gott; wo aber Obrigkeit ist, die ist von Gott verordnet.",
+      "html": "Jedermann sei untertan der Obrigkeit, die Gewalt über ihn hat. Denn es ist keine Obrigkeit ohne von <strong>Gott</strong>; wo aber Obrigkeit ist, die ist von <strong>Gott</strong> verordnet."
+    },
+    "112": {
+      "reference": "Galater 5:1",
+      "text": "So bestehet nun in der Freiheit, zu der uns Christus befreit hat, und lasset euch nicht wiederum in das knechtische Joch fangen.",
+      "html": "So bestehet nun in der Freiheit, zu der uns <strong>Christus</strong> befreit hat, und lasset euch nicht wiederum in das knechtische Joch fangen."
+    },
+    "113": {
+      "reference": "Kolosser 3:12",
+      "text": "So ziehet nun an, als die Auserwählten Gottes, Heiligen und Geliebten, herzliches Erbarmen, Freundlichkeit, Demut, Sanftmut, Geduld;"
+    },
+    "114": {
+      "reference": "Apostelgeschichte 2:38",
+      "text": "Petrus sprach zu ihnen: Tut Buße und lasse sich ein jeglicher taufen auf den Namen Jesu Christi zur Vergebung der Sünden, so werdet ihr empfangen die Gabe des Heiligen Geistes."
+    },
+    "115": {
+      "reference": "Johannes 8:31",
+      "text": "Da sprach nun Jesus zu den Juden, die an ihn glaubten: So ihr bleiben werdet an meiner Rede, so seid ihr meine rechten Jünger",
+      "html": "Da sprach nun <strong>Jesus</strong> zu den Juden, die an ihn glaubten: So ihr bleiben werdet an meiner Rede, so seid ihr meine rechten Jünger"
+    },
+    "116": {
+      "reference": "Galater 5:14",
+      "text": "Denn alle Gesetze werden in einem Wort erfüllt, in dem: “Liebe deinen Nächsten wie dich selbst.”",
+      "html": "Denn alle Gesetze werden in einem Wort erfüllt, in dem: “<strong>Liebe</strong> deinen Nächsten wie dich selbst.”"
+    },
+    "117": {
+      "reference": "Römer 5:8",
+      "text": "Darum preiset Gott seine Liebe gegen uns, daß Christus für uns gestorben ist, da wir noch Sünder waren.",
+      "html": "Darum preiset <em>Gott</em> seine <em>Liebe</em> gegen uns, daß Christus für uns gestorben ist, da wir noch Sünder waren."
+    },
+    "118": {
+      "reference": "Matthäus 7:7",
+      "text": "Bittet, so wird euch gegeben; suchet, so werdet ihr finden; klopfet an, so wird euch aufgetan."
+    },
+    "119": {
+      "reference": "2. Timotheus 2:15",
+      "text": "Befleißige dich, Gott dich zu erzeigen als einen rechtschaffenen und unsträflichen Arbeiter, der da recht teile das Wort der Wahrheit.",
+      "html": "Befleißige dich, <strong>Gott</strong> dich zu erzeigen als einen rechtschaffenen und unsträflichen Arbeiter, der da recht teile das Wort der <strong>Wahrheit</strong>."
+    },
+    "120": {
+      "reference": "Galater 3:26",
+      "text": "Denn ihr seid alle Gottes Kinder durch den Glauben an Christum Jesum."
+    },
+    "121": {
+      "reference": "1. Mose 1:11",
+      "text": "Und Gott sprach: Es lasse die Erde aufgehen Gras und Kraut, das sich besame, und fruchtbare Bäume, da ein jeglicher nach seiner Art Frucht trage und habe seinen eigenen Samen bei sich selbst auf Erden. Und es geschah also.",
+      "html": "Und <strong>Gott</strong> sprach: Es lasse die Erde aufgehen Gras und Kraut, das sich besame, und fruchtbare Bäume, da ein jeglicher nach seiner Art Frucht trage und habe seinen eigenen Samen bei sich selbst auf Erden. Und es geschah also."
+    },
+    "122": {
+      "reference": "1. Timotheus 2:5",
+      "text": "Denn es ist ein Gott und ein Mittler zwischen Gott und den Menschen, nämlich der Mensch Christus Jesus,",
+      "html": "Denn es ist ein <strong>Gott</strong> und ein Mittler zwischen <strong>Gott</strong> und den Menschen, nämlich der Mensch Christus Jesus,"
+    },
+    "123": {
+      "reference": "Matthäus 5:7",
+      "text": "Selig sind die Barmherzigen; denn sie werden Barmherzigkeit erlangen.",
+      "html": "<em>Selig</em> sind die Barmherzigen; denn sie werden <em>Barmherzigkeit</em> erlangen."
+    },
+    "124": {
+      "reference": "Matthäus 5:16",
+      "text": "Also laßt euer Licht leuchten vor den Leuten, daß sie eure guten Werke sehen und euren Vater im Himmel preisen.",
+      "html": "Also laßt euer <em>Licht</em> leuchten vor den Leuten, daß sie eure guten Werke sehen und euren <em>Vater</em> im Himmel preisen."
+    },
+    "125": {
+      "reference": "Johannes 20:19",
+      "text": "Am Abend aber desselben ersten Tages der Woche, da die Jünger versammelt und die Türen verschlossen waren aus Furcht vor den Juden, kam Jesus und trat mitten ein und spricht zu ihnen: Friede sei mit euch!",
+      "html": "Am Abend aber desselben ersten Tages der Woche, da die Jünger versammelt und die Türen verschlossen waren aus Furcht vor den Juden, kam <em>Jesus</em> und trat mitten ein und spricht zu ihnen: <em>Friede</em> sei mit euch!"
+    },
+    "126": {
+      "reference": "Johannes 14:23",
+      "text": "Jesus antwortete und sprach zu ihm: Wer mich liebt, der wird mein Wort halten; und mein Vater wird ihn lieben, und wir werden zu ihm kommen und Wohnung bei ihm machen.",
+      "html": "<em>Jesus</em> antwortete und sprach zu ihm: Wer mich liebt, der wird mein Wort halten; und mein <em>Vater</em> wird ihn lieben, und wir werden zu ihm kommen und Wohnung bei ihm machen."
+    },
+    "127": {
+      "reference": "Johannes 10:27",
+      "text": "Denn meine Schafe hören meine Stimme, und ich kenne sie; und sie folgen mir,"
+    },
+    "128": {
+      "reference": "2. Petrus 3:9",
+      "text": "Der HERR verzieht nicht die Verheißung, wie es etliche für einen Verzug achten; sondern er hat Geduld mit uns und will nicht, daß jemand verloren werde, sondern daß sich jedermann zur Buße kehre.",
+      "html": "Der <strong>HERR</strong> verzieht nicht die Verheißung, wie es etliche für einen Verzug achten; sondern er hat Geduld mit uns und will nicht, daß jemand verloren werde, sondern daß sich jedermann zur Buße kehre."
+    },
+    "129": {
+      "reference": "Johannes 1:29",
+      "text": "Des andern Tages sieht Johannes Jesum zu ihm kommen und spricht: Siehe, das ist Gottes Lamm, welches der Welt Sünde trägt!"
+    },
+    "130": {
+      "reference": "1. Johannes 1:7",
+      "text": "So wir aber im Licht wandeln, wie er im Licht ist, so haben wir Gemeinschaft untereinander, und das Blut Jesu Christi, seines Sohnes, macht uns rein von aller Sünde.",
+      "html": "So wir aber im <em>Licht</em> wandeln, wie er im <em>Licht</em> ist, so haben wir Gemeinschaft untereinander, und das Blut Jesu Christi, seines Sohnes, macht uns rein von aller Sünde."
+    },
+    "131": {
+      "reference": "Johannes 17:3",
+      "text": "Das ist aber das ewige Leben, daß sie dich, der du allein wahrer Gott bist, und den du gesandt hast, Jesum Christum, erkennen.",
+      "html": "Das ist aber das ewige <strong>Leben</strong>, daß sie dich, der du allein wahrer <strong>Gott</strong> bist, und den du gesandt hast, Jesum Christum, erkennen."
+    },
+    "132": {
+      "reference": "Lukas 18:1",
+      "text": "Er sagte ihnen aber ein Gleichnis davon, daß man allezeit beten und nicht laß werden solle,"
+    },
+    "133": {
+      "reference": "Hebräer 13:8",
+      "text": "Jesus Christus gestern und heute und derselbe auch in Ewigkeit.",
+      "html": "<strong>Jesus</strong> <strong>Christus</strong> gestern und heute und derselbe auch in Ewigkeit."
+    },
+    "134": {
+      "reference": "Matthäus 22:37",
+      "text": "Jesus aber sprach zu ihm: “Du sollst lieben Gott, deinen HERRN, von ganzem Herzen, von ganzer Seele und von ganzem Gemüte.”",
+      "html": "<em>Jesus</em> aber sprach zu ihm: “Du sollst lieben <em>Gott</em>, deinen HERRN, von ganzem Herzen, von ganzer Seele und von ganzem Gemüte.”"
+    },
+    "135": {
+      "reference": "2. Korinther 5:21",
+      "text": "Denn er hat den, der von keiner Sünde wußte, für uns zur Sünde gemacht, auf daß wir würden in ihm die Gerechtigkeit, die vor Gott gilt.",
+      "html": "Denn er hat den, der von keiner Sünde wußte, für uns zur Sünde gemacht, auf daß wir würden in ihm die <strong>Gerechtigkeit</strong>, die vor <strong>Gott</strong> gilt."
+    },
+    "136": {
+      "reference": "Lukas 9:23",
+      "text": "Da sprach er zu ihnen allen: Wer mir folgen will, der verleugne sich selbst und nehme sein Kreuz auf sich täglich und folge mir nach."
+    },
+    "137": {
+      "reference": "Johannes 14:27",
+      "text": "Den Frieden lasse ich euch, meinen Frieden gebe ich euch. Nicht gebe ich euch, wie die Welt gibt. Euer Herz erschrecke nicht und fürchte sich nicht.",
+      "html": "Den <strong>Frieden</strong> lasse ich euch, meinen <strong>Frieden</strong> gebe ich euch. Nicht gebe ich euch, wie die Welt gibt. Euer Herz erschrecke nicht und fürchte sich nicht."
+    },
+    "138": {
+      "reference": "Römer 8:26",
+      "text": "Desgleichen auch der Geist hilft unsrer Schwachheit auf. Denn wir wissen nicht, was wir beten sollen, wie sich's gebührt; sondern der Geist selbst vertritt uns aufs beste mit unaussprechlichem Seufzen.",
+      "html": "Desgleichen auch der <strong>Geist</strong> hilft unsrer Schwachheit auf. Denn wir wissen nicht, was wir beten sollen, wie sich's gebührt; sondern der <strong>Geist</strong> selbst vertritt uns aufs beste mit unaussprechlichem Seufzen."
+    },
+    "139": {
+      "reference": "Johannes 15:26",
+      "text": "Wenn aber der Tröster kommen wird, welchen ich euch senden werde vom Vater, der Geist der Wahrheit, der vom Vater ausgeht, der wird zeugen von mir.",
+      "html": "Wenn aber der Tröster kommen wird, welchen ich euch senden werde vom <strong>Vater</strong>, der <strong>Geist</strong> der Wahrheit, der vom Vater ausgeht, der wird zeugen von mir."
+    },
+    "140": {
+      "reference": "Johannes 8:58",
+      "text": "Jesus sprach zu ihnen: Wahrlich, wahrlich ich sage euch: Ehe denn Abraham ward, bin ich.",
+      "html": "<strong>Jesus</strong> sprach zu ihnen: Wahrlich, wahrlich ich sage euch: Ehe denn Abraham ward, bin ich."
+    },
+    "141": {
+      "reference": "Hebräer 13:5",
+      "text": "Der Wandel sei ohne Geiz; und laßt euch genügen an dem, was da ist. Denn er hat gesagt: “Ich will dich nicht verlassen noch versäumen”;"
+    },
+    "142": {
+      "reference": "Kolosser 1:15",
+      "text": "welcher ist das Ebenbild des unsichtbaren Gottes, der Erstgeborene vor allen Kreaturen."
+    },
+    "143": {
+      "reference": "Epheser 2:10",
+      "text": "Denn wir sind sein Werk, geschaffen in Christo Jesu zu guten Werken, zu welchen Gott uns zuvor bereitet hat, daß wir darin wandeln sollen.",
+      "html": "Denn wir sind sein Werk, geschaffen in Christo Jesu zu guten Werken, zu welchen <strong>Gott</strong> uns zuvor bereitet hat, daß wir darin wandeln sollen."
+    },
+    "144": {
+      "reference": "Epheser 2:1",
+      "text": "Und auch euch, da ihr tot waret durch Übertretungen und Sünden,"
+    },
+    "145": {
+      "reference": "Johannes 1:1",
+      "text": "Im Anfang war das Wort, und das Wort war bei Gott, und Gott war das Wort.",
+      "html": "Im Anfang war das Wort, und das Wort war bei <strong>Gott</strong>, und <strong>Gott</strong> war das Wort."
+    },
+    "146": {
+      "reference": "Sprüche 3:5",
+      "text": "Verlaß dich auf den HERRN von ganzem Herzen und verlaß dich nicht auf deinen Verstand;"
+    },
+    "147": {
+      "reference": "Johannes 6:37",
+      "text": "Alles, was mir mein Vater gibt, das kommt zu mir; und wer zu mir kommt, den werde ich nicht hinausstoßen.",
+      "html": "Alles, was mir mein <strong>Vater</strong> gibt, das kommt zu mir; und wer zu mir kommt, den werde ich nicht hinausstoßen."
+    },
+    "148": {
+      "reference": "2. Mose 3:14",
+      "text": "Gott sprach zu Mose: ICH WERDE SEIN, DER ICH SEIN WERDE. Und sprach: Also sollst du den Kindern Israel sagen: ICH WERDE SEIN hat mich zu euch gesandt.",
+      "html": "<strong>Gott</strong> sprach zu Mose: ICH WERDE SEIN, DER ICH SEIN WERDE. Und sprach: Also sollst du den Kindern Israel sagen: ICH WERDE SEIN hat mich zu euch gesandt."
+    },
+    "149": {
+      "reference": "2. Korinther 1:2",
+      "text": "Gnade sei mit euch und Friede von Gott, unserm Vater, und dem HERRN Jesus Christus!",
+      "html": "<strong>Gnade</strong> sei mit euch und <strong>Friede</strong> von Gott, unserm Vater, und dem HERRN Jesus Christus!"
+    },
+    "150": {
+      "reference": "Joel 2:28",
+      "text": "[3:1] Und nach diesem will ich meinen Geist ausgießen über alles Fleisch, und eure Söhne und Töchter sollen weissagen; eure Ältesten sollen Träume haben, und eure Jünglinge sollen Gesichte sehen;",
+      "html": "[3:1] Und nach diesem will ich meinen <strong>Geist</strong> ausgießen über alles Fleisch, und eure Söhne und Töchter sollen weissagen; eure Ältesten sollen Träume haben, und eure Jünglinge sollen Gesichte sehen;"
+    },
+    "151": {
+      "reference": "Johannes 5:28",
+      "text": "Verwundert euch des nicht, denn es kommt die Stunde, in welcher alle, die in den Gräbern sind, werden seine Stimme hören,"
+    },
+    "152": {
+      "reference": "Philipper 4:13",
+      "text": "Ich vermag alles durch den, der mich mächtig macht, Christus.",
+      "html": "Ich vermag alles durch den, der mich mächtig macht, <strong>Christus</strong>."
+    },
+    "153": {
+      "reference": "Matthäus 7:1",
+      "text": "Richtet nicht, auf daß ihr nicht gerichtet werdet."
+    },
+    "154": {
+      "reference": "Johannes 14:16",
+      "text": "Und ich will den Vater bitten, und er soll euch einen andern Tröster geben, daß er bei euch bleibe ewiglich:",
+      "html": "Und ich will den <strong>Vater</strong> bitten, und er soll euch einen andern Tröster geben, daß er bei euch bleibe ewiglich:"
+    },
+    "155": {
+      "reference": "Epheser 1:3",
+      "text": "Gelobet sei Gott und der Vater unsers HERRN Jesu Christi, der uns gesegnet hat mit allerlei geistlichem Segen in himmlischen Gütern durch Christum;",
+      "html": "Gelobet sei <em>Gott</em> und der <em>Vater</em> unsers HERRN Jesu Christi, der uns gesegnet hat mit allerlei geistlichem Segen in himmlischen Gütern durch Christum;"
+    },
+    "156": {
+      "reference": "Galater 3:28",
+      "text": "Hier ist kein Jude noch Grieche, hier ist kein Knecht noch Freier, hier ist kein Mann noch Weib; denn ihr seid allzumal einer in Christo Jesu."
+    },
+    "157": {
+      "reference": "Jakobus 1:22",
+      "text": "Seid aber Täter des Worts und nicht Hörer allein, wodurch ihr euch selbst betrügt."
+    },
+    "158": {
+      "reference": "Johannes 6:44",
+      "text": "Es kann niemand zu mir kommen, es sei denn, daß ihn ziehe der Vater, der mich gesandt hat; und ich werde ihn auferwecken am Jüngsten Tage.",
+      "html": "Es kann niemand zu mir kommen, es sei denn, daß ihn ziehe der <strong>Vater</strong>, der mich gesandt hat; und ich werde ihn auferwecken am Jüngsten Tage."
+    },
+    "159": {
+      "reference": "Johannes 3:2",
+      "text": "Der kam zu Jesu bei der Nacht und sprach zu ihm: Meister, wir wissen, daß du bist ein Lehrer von Gott gekommen; denn niemand kann die Zeichen tun, die du tust, es sei denn Gott mit ihm.",
+      "html": "Der kam zu Jesu bei der Nacht und sprach zu ihm: Meister, wir wissen, daß du bist ein Lehrer von <strong>Gott</strong> gekommen; denn niemand kann die Zeichen tun, die du tust, es sei denn <strong>Gott</strong> mit ihm."
+    },
+    "160": {
+      "reference": "Apostelgeschichte 3:19",
+      "text": "So tut nun Buße und bekehrt euch, daß eure Sünden vertilgt werden;"
+    },
+    "161": {
+      "reference": "Jeremia 29:11",
+      "text": "Denn ich weiß wohl, was ich für Gedanken über euch habe, spricht der HERR: Gedanken des Friedens und nicht des Leidens, daß ich euch gebe das Ende, des ihr wartet.",
+      "html": "Denn ich weiß wohl, was ich für Gedanken über euch habe, spricht der <em>HERR</em>: Gedanken des Friedens und nicht des Leidens, daß ich euch gebe das Ende, des ihr wartet."
+    },
+    "162": {
+      "reference": "Johannes 3:8",
+      "text": "Der Wind bläst, wo er will, und du hörst sein Sausen wohl; aber du weißt nicht, woher er kommt und wohin er fährt. Also ist ein jeglicher, der aus dem Geist geboren ist.",
+      "html": "Der Wind bläst, wo er will, und du hörst sein Sausen wohl; aber du weißt nicht, woher er kommt und wohin er fährt. Also ist ein jeglicher, der aus dem <em>Geist</em> geboren ist."
+    },
+    "163": {
+      "reference": "1. Johannes 2:1",
+      "text": "Meine Kindlein, solches schreibe ich euch, auf daß ihr nicht sündiget. Und ob jemand sündigt, so haben wir einen Fürsprecher bei dem Vater, Jesum Christum, der gerecht ist.",
+      "html": "Meine Kindlein, solches schreibe ich euch, auf daß ihr nicht sündiget. Und ob jemand sündigt, so haben wir einen Fürsprecher bei dem <strong>Vater</strong>, Jesum Christum, der gerecht ist."
+    },
+    "164": {
+      "reference": "Johannes 11:25",
+      "text": "Jesus spricht zu ihr: Ich bin die Auferstehung und das Leben. Wer an mich glaubt, der wird leben, ob er gleich stürbe;",
+      "html": "<strong>Jesus</strong> spricht zu ihr: Ich bin die Auferstehung und das <strong>Leben</strong>. Wer an mich glaubt, der wird leben, ob er gleich stürbe;"
+    },
+    "165": {
+      "reference": "Apostelgeschichte 17:30",
+      "text": "Und zwar hat Gott die Zeit der Unwissenheit übersehen; nun aber gebietet er allen Menschen an allen Enden, Buße zu tun,",
+      "html": "Und zwar hat <em>Gott</em> die Zeit der Unwissenheit übersehen; nun aber gebietet er allen Menschen an allen Enden, Buße zu tun,"
+    },
+    "166": {
+      "reference": "Johannes 3:17",
+      "text": "Denn Gott hat seinen Sohn nicht gesandt in die Welt, daß er die Welt richte, sondern daß die Welt durch ihn selig werde.",
+      "html": "Denn <strong>Gott</strong> hat seinen Sohn nicht gesandt in die Welt, daß er die Welt richte, sondern daß die Welt durch ihn <strong>selig</strong> werde."
+    },
+    "167": {
+      "reference": "1. Mose 1:27",
+      "text": "Und Gott schuf den Menschen ihm zum Bilde, zum Bilde Gottes schuf er ihn; und schuf sie einen Mann und ein Weib.",
+      "html": "Und <strong>Gott</strong> schuf den Menschen ihm zum Bilde, zum Bilde Gottes schuf er ihn; und schuf sie einen Mann und ein Weib."
+    },
+    "168": {
+      "reference": "Jakobus 4:7",
+      "text": "So seid nun Gott untertänig. Widerstehet dem Teufel, so flieht er von euch;",
+      "html": "So seid nun <strong>Gott</strong> untertänig. Widerstehet dem Teufel, so flieht er von euch;"
+    },
+    "169": {
+      "reference": "Matthäus 25:31",
+      "text": "Wenn aber des Menschen Sohn kommen wird in seiner Herrlichkeit und alle heiligen Engel mit ihm, dann wird er sitzen auf dem Stuhl seiner Herrlichkeit,",
+      "html": "Wenn aber des Menschen Sohn kommen wird in seiner <strong>Herrlichkeit</strong> und alle heiligen Engel mit ihm, dann wird er sitzen auf dem Stuhl seiner <strong>Herrlichkeit</strong>,"
+    },
+    "170": {
+      "reference": "Römer 10:17",
+      "text": "So kommt der Glaube aus der Predigt, das Predigen aber aus dem Wort Gottes.",
+      "html": "So kommt der <strong>Glaube</strong> aus der Predigt, das Predigen aber aus dem Wort Gottes."
+    },
+    "171": {
+      "reference": "Apostelgeschichte 10:34",
+      "text": "Petrus aber tat seinen Mund auf und sprach: Nun erfahr ich mit der Wahrheit, daß Gott die Person nicht ansieht;",
+      "html": "Petrus aber tat seinen Mund auf und sprach: Nun erfahr ich mit der <strong>Wahrheit</strong>, daß <strong>Gott</strong> die Person nicht ansieht;"
+    },
+    "172": {
+      "reference": "Apostelgeschichte 4:31",
+      "text": "Und da sie gebetet hatten, bewegte sich die Stätte, da sie versammelt waren; und sie wurden alle voll des Heiligen Geistes und redeten das Wort Gottes mit Freudigkeit."
+    },
+    "173": {
+      "reference": "Römer 10:9",
+      "text": "Denn so du mit deinem Munde bekennst Jesum, daß er der HERR sei, und glaubst in deinem Herzen, daß ihn Gott von den Toten auferweckt hat, so wirst du selig.",
+      "html": "Denn so du mit deinem Munde bekennst Jesum, daß er der <strong>HERR</strong> sei, und glaubst in deinem Herzen, daß ihn <strong>Gott</strong> von den Toten auferweckt hat, so wirst du selig."
+    },
+    "174": {
+      "reference": "Jakobus 1:27",
+      "text": "Ein reiner unbefleckter Gottesdienst vor Gott dem Vater ist der: Die Waisen und Witwen in ihrer Trübsal besuchen und sich von der Welt unbefleckt erhalten.",
+      "html": "Ein reiner unbefleckter Gottesdienst vor <strong>Gott</strong> dem <strong>Vater</strong> ist der: Die Waisen und Witwen in ihrer Trübsal besuchen und sich von der Welt unbefleckt erhalten."
+    },
+    "175": {
+      "reference": "Johannes 5:39",
+      "text": "Suchet in der Schrift; denn ihr meinet, ihr habet das ewige Leben darin; und sie ist's, die von mir zeuget;",
+      "html": "Suchet in der Schrift; denn ihr meinet, ihr habet das ewige <strong>Leben</strong> darin; und sie ist's, die von mir zeuget;"
+    },
+    "176": {
+      "reference": "Epheser 1:13",
+      "text": "durch welchen auch ihr gehört habt das Wort der Wahrheit, das Evangelium von eurer Seligkeit; durch welchen ihr auch, da ihr gläubig wurdet, versiegelt worden seid mit dem Heiligen Geist der Verheißung,",
+      "html": "durch welchen auch ihr gehört habt das Wort der <strong>Wahrheit</strong>, das Evangelium von eurer Seligkeit; durch welchen ihr auch, da ihr gläubig wurdet, versiegelt worden seid mit dem Heiligen <strong>Geist</strong> der Verheißung,"
+    },
+    "177": {
+      "reference": "Offenbarung 21:1",
+      "text": "Und ich sah einen neuen Himmel und eine neue Erde; denn der erste Himmel und die erste Erde verging, und das Meer ist nicht mehr."
+    },
+    "178": {
+      "reference": "1. Mose 1:28",
+      "text": "Und Gott segnete sie und sprach zu ihnen: Seid fruchtbar und mehrt euch und füllt die Erde und macht sie euch untertan und herrscht über die Fische im Meer und über die Vögel unter dem Himmel und über alles Getier, das auf Erden kriecht.",
+      "html": "Und <strong>Gott</strong> segnete sie und sprach zu ihnen: Seid fruchtbar und mehrt euch und füllt die Erde und macht sie euch untertan und herrscht über die Fische im Meer und über die Vögel unter dem Himmel und über alles Getier, das auf Erden kriecht."
+    },
+    "179": {
+      "reference": "2. Mose 20:8",
+      "text": "Gedenke des Sabbattags, daß Du ihn heiligest."
+    },
+    "180": {
+      "reference": "Epheser 5:25",
+      "text": "Ihr Männer, liebet eure Weiber, gleichwie Christus auch geliebt hat die Gemeinde und hat sich selbst für sie gegeben,",
+      "html": "Ihr Männer, liebet eure Weiber, gleichwie <strong>Christus</strong> auch geliebt hat die Gemeinde und hat sich selbst für sie gegeben,"
+    },
+    "181": {
+      "reference": "1. Petrus 1:3",
+      "text": "Gelobet sei Gott und der Vater unsers HERRN Jesu Christi, der uns nach seiner Barmherzigkeit wiedergeboren hat zu einer lebendigen Hoffnung durch die Auferstehung Jesu Christi von den Toten,",
+      "html": "Gelobet sei <strong>Gott</strong> und der <strong>Vater</strong> unsers HERRN Jesu Christi, der uns nach seiner Barmherzigkeit wiedergeboren hat zu einer lebendigen Hoffnung durch die Auferstehung Jesu Christi von den Toten,"
+    },
+    "182": {
+      "reference": "1. Korinther 13:4",
+      "text": "Die Liebe ist langmütig und freundlich, die Liebe eifert nicht, die Liebe treibt nicht Mutwillen, sie blähet sich nicht,",
+      "html": "Die <em>Liebe</em> ist langmütig und freundlich, die <em>Liebe</em> eifert nicht, die Liebe treibt nicht Mutwillen, sie blähet sich nicht,"
+    },
+    "183": {
+      "reference": "Johannes 6:35",
+      "text": "Jesus aber sprach zu ihnen: Ich bin das Brot des Lebens. Wer zu mir kommt, den wird nicht hungern; und wer an mich glaubt, den wird nimmermehr dürsten.",
+      "html": "<strong>Jesus</strong> aber sprach zu ihnen: Ich bin das Brot des Lebens. Wer zu mir kommt, den wird nicht hungern; und wer an mich glaubt, den wird nimmermehr dürsten."
+    },
+    "184": {
+      "reference": "Judas 1:2",
+      "text": "Gott gebe euch viel Barmherzigkeit und Frieden und Liebe!",
+      "html": "<strong>Gott</strong> gebe euch viel <strong>Barmherzigkeit</strong> und Frieden und Liebe!"
+    },
+    "185": {
+      "reference": "Johannes 21:25",
+      "text": "Es sind auch viele andere Dinge, die Jesus getan hat; so sie aber sollten eins nach dem andern geschrieben werden, achte ich, die Welt würde die Bücher nicht fassen, die zu schreiben wären.",
+      "html": "Es sind auch viele andere Dinge, die <strong>Jesus</strong> getan hat; so sie aber sollten eins nach dem andern geschrieben werden, achte ich, die Welt würde die Bücher nicht fassen, die zu schreiben wären."
+    },
+    "186": {
+      "reference": "Matthäus 6:25",
+      "text": "Darum sage ich euch: Sorget nicht für euer Leben, was ihr essen und trinken werdet, auch nicht für euren Leib, was ihr anziehen werdet. Ist nicht das Leben mehr denn Speise? und der Leib mehr denn die Kleidung?",
+      "html": "Darum sage ich euch: Sorget nicht für euer <strong>Leben</strong>, was ihr essen und trinken werdet, auch nicht für euren Leib, was ihr anziehen werdet. Ist nicht das <strong>Leben</strong> mehr denn Speise? und der Leib mehr denn die Kleidung?"
+    },
+    "187": {
+      "reference": "Römer 1:6",
+      "text": "unter welchen ihr auch seid, die da berufen sind von Jesu Christo,"
+    },
+    "188": {
+      "reference": "Jesaja 53:4",
+      "text": "Fürwahr, er trug unsere Krankheit und lud auf sich unsre Schmerzen. Wir aber hielten ihn für den, der geplagt und von Gott geschlagen und gemartert wäre.",
+      "html": "Fürwahr, er trug unsere Krankheit und lud auf sich unsre Schmerzen. Wir aber hielten ihn für den, der geplagt und von <strong>Gott</strong> geschlagen und gemartert wäre."
+    },
+    "189": {
+      "reference": "Epheser 1:22",
+      "text": "und hat alle Dinge unter seine Füße getan und hat ihn gesetzt zum Haupt der Gemeinde über alles,"
+    },
+    "190": {
+      "reference": "1. Johannes 1:1",
+      "text": "Das da von Anfang war, das wir gehört haben, das wir gesehen haben mit unsern Augen, das wir beschaut haben und unsre Hände betastet haben, vom Wort des Lebens"
+    },
+    "191": {
+      "reference": "Hebräer 12:2",
+      "text": "und aufsehen auf Jesum, den Anfänger und Vollender des Glaubens; welcher, da er wohl hätte mögen Freude haben, erduldete das Kreuz und achtete der Schande nicht und hat sich gesetzt zur Rechten auf den Stuhl Gottes.",
+      "html": "und aufsehen auf Jesum, den Anfänger und Vollender des Glaubens; welcher, da er wohl hätte mögen <strong>Freude</strong> haben, erduldete das Kreuz und achtete der Schande nicht und hat sich gesetzt zur Rechten auf den Stuhl Gottes."
+    },
+    "192": {
+      "reference": "Apostelgeschichte 2:22",
+      "text": "Ihr Männer von Israel, höret diese Worte: Jesum von Nazareth, den Mann, von Gott unter euch mit Taten und Wundern und Zeichen erwiesen, welche Gott durch ihn tat unter euch (wie denn auch ihr selbst wisset),",
+      "html": "Ihr Männer von Israel, höret diese Worte: Jesum von Nazareth, den Mann, von <strong>Gott</strong> unter euch mit Taten und Wundern und Zeichen erwiesen, welche <strong>Gott</strong> durch ihn tat unter euch (wie denn auch ihr selbst wisset),"
+    },
+    "193": {
+      "reference": "Römer 8:18",
+      "text": "Denn ich halte es dafür, daß dieser Zeit Leiden der Herrlichkeit nicht wert sei, die an uns soll offenbart werden.",
+      "html": "Denn ich halte es dafür, daß dieser Zeit Leiden der <em>Herrlichkeit</em> nicht wert sei, die an uns soll offenbart werden."
+    },
+    "194": {
+      "reference": "Apostelgeschichte 17:26",
+      "text": "Und er hat gemacht, daß von einem Blut aller Menschen Geschlechter auf dem ganzen Erdboden wohnen, und hat Ziel gesetzt und vorgesehen, wie lange und wie weit sie wohnen sollen;"
+    },
+    "195": {
+      "reference": "Johannes 20:21",
+      "text": "Da sprach Jesus abermals zu ihnen: Friede sei mit euch! Gleichwie mich der Vater gesandt hat, so sende ich euch.",
+      "html": "Da sprach <strong>Jesus</strong> abermals zu ihnen: <strong>Friede</strong> sei mit euch! Gleichwie mich der Vater gesandt hat, so sende ich euch."
+    },
+    "196": {
+      "reference": "Matthäus 5:3",
+      "text": "Selig sind, die da geistlich arm sind; denn das Himmelreich ist ihr.",
+      "html": "<strong>Selig</strong> sind, die da geistlich arm sind; denn das Himmelreich ist ihr."
+    },
+    "197": {
+      "reference": "Kolosser 1:13",
+      "text": "welcher uns errettet hat von der Obrigkeit der Finsternis und hat uns versetzt in das Reich seines lieben Sohnes,",
+      "html": "welcher uns errettet hat von der Obrigkeit der Finsternis und hat uns versetzt in das <strong>Reich</strong> seines lieben Sohnes,"
+    },
+    "198": {
+      "reference": "Lukas 7:36",
+      "text": "Es bat ihn aber der Pharisäer einer, daß er mit ihm äße. Und er ging hinein in des Pharisäers Haus und setzte sich zu Tisch."
+    },
+    "199": {
+      "reference": "Jesaja 6:1",
+      "text": "Des Jahres, da der König Usia starb, sah ich den Herrn sitzen auf einem hohen und erhabenen Stuhl, und sein Saum füllte den Tempel."
+    },
+    "200": {
+      "reference": "Markus 1:15",
+      "text": "und sprach: Die Zeit ist erfüllet, und das Reich Gottes ist herbeigekommen. Tut Buße und glaubt an das Evangelium!",
+      "html": "und sprach: Die Zeit ist erfüllet, und das <strong>Reich</strong> Gottes ist herbeigekommen. Tut Buße und glaubt an das Evangelium!"
+    },
+    "201": {
+      "reference": "Epheser 5:21",
+      "text": "und seid untereinander untertan in der Furcht Gottes."
+    },
+    "202": {
+      "reference": "1. Korinther 6:19",
+      "text": "Oder wisset ihr nicht, daß euer Leib ein Tempel des heiligen Geistes ist, welchen ihr habt von Gott, und seid nicht euer selbst.",
+      "html": "Oder wisset ihr nicht, daß euer Leib ein Tempel des heiligen Geistes ist, welchen ihr habt von <strong>Gott</strong>, und seid nicht euer selbst."
+    },
+    "203": {
+      "reference": "Lukas 19:10",
+      "text": "Denn des Menschen Sohn ist gekommen, zu suchen und selig zu machen, das verloren ist.",
+      "html": "Denn des Menschen Sohn ist gekommen, zu suchen und <strong>selig</strong> zu machen, das verloren ist."
+    },
+    "204": {
+      "reference": "Matthäus 28:20",
+      "text": "und lehret sie halten alles, was ich euch befohlen habe. Und siehe, ich bin bei euch alle Tage bis an der Welt Ende."
+    },
+    "205": {
+      "reference": "Hebräer 4:14",
+      "text": "Dieweil wir denn einen großen Hohenpriester haben, Jesum, den Sohn Gottes, der gen Himmel gefahren ist, so lasset uns halten an dem Bekenntnis."
+    },
+    "206": {
+      "reference": "1. Johannes 3:2",
+      "text": "Meine Lieben, wir sind nun Gottes Kinder; und es ist noch nicht erschienen, was wir sein werden. Wir wissen aber, wenn es erscheinen wird, daß wir ihm gleich sein werden; denn wir werden ihn sehen, wie er ist."
+    },
+    "207": {
+      "reference": "1. Korinther 15:1",
+      "text": "Ich erinnere euch aber, liebe Brüder, des Evangeliums, das ich euch verkündigt habe, welches ihr auch angenommen habt, in welchem ihr auch stehet,",
+      "html": "Ich erinnere euch aber, <strong>liebe</strong> Brüder, des Evangeliums, das ich euch verkündigt habe, welches ihr auch angenommen habt, in welchem ihr auch stehet,"
+    },
+    "208": {
+      "reference": "Johannes 14:12",
+      "text": "Wahrlich, wahrlich ich sage euch: Wer an mich glaubt, der wird die Werke auch tun, die ich tue, und wird größere als diese tun; denn ich gehe zum Vater.",
+      "html": "Wahrlich, wahrlich ich sage euch: Wer an mich glaubt, der wird die Werke auch tun, die ich tue, und wird größere als diese tun; denn ich gehe zum <strong>Vater</strong>."
+    },
+    "209": {
+      "reference": "Johannes 15:16",
+      "text": "Ihr habt mich nicht erwählt; sondern ich habe euch erwählt und gesetzt, daß ihr hingeht und Frucht bringt und eure Frucht bleibe, auf daß, so ihr den Vater bittet in meinem Namen, er's euch gebe.",
+      "html": "Ihr habt mich nicht erwählt; sondern ich habe euch erwählt und gesetzt, daß ihr hingeht und Frucht bringt und eure Frucht bleibe, auf daß, so ihr den <strong>Vater</strong> bittet in meinem Namen, er's euch gebe."
+    },
+    "210": {
+      "reference": "Lukas 23:34",
+      "text": "Jesus aber sprach: Vater, vergib ihnen sie wissen nicht, was sie tun! Und sie teilten seine Kleider und warfen das Los darum.",
+      "html": "<strong>Jesus</strong> aber sprach: <strong>Vater</strong>, vergib ihnen sie wissen nicht, was sie tun! Und sie teilten seine Kleider und warfen das Los darum."
+    },
+    "211": {
+      "reference": "Matthäus 6:24",
+      "text": "Niemand kann zwei Herren dienen: entweder er wird den einen hassen und den andern lieben, oder er wird dem einen anhangen und den andern verachten. Ihr könnt nicht Gott dienen und dem Mammon.",
+      "html": "Niemand kann zwei Herren dienen: entweder er wird den einen hassen und den andern lieben, oder er wird dem einen anhangen und den andern verachten. Ihr könnt nicht <strong>Gott</strong> dienen und dem Mammon."
+    },
+    "212": {
+      "reference": "Philipper 4:19",
+      "text": "Mein Gott aber fülle aus alle eure Notdurft nach seinem Reichtum in der Herrlichkeit in Christo Jesu.",
+      "html": "Mein <strong>Gott</strong> aber fülle aus alle eure Notdurft nach seinem Reichtum in der <strong>Herrlichkeit</strong> in Christo Jesu."
+    },
+    "213": {
+      "reference": "Matthäus 18:20",
+      "text": "Denn wo zwei oder drei versammelt sind in meinem Namen, da bin ich mitten unter ihnen."
+    },
+    "214": {
+      "reference": "Jakobus 4:6",
+      "text": "Er gibt aber desto reichlicher Gnade. Darum sagt sie: “Gott widersteht den Hoffärtigen, aber den Demütigen gibt er Gnade.”",
+      "html": "Er gibt aber desto reichlicher <strong>Gnade</strong>. Darum sagt sie: “<strong>Gott</strong> widersteht den Hoffärtigen, aber den Demütigen gibt er Gnade.”"
+    },
+    "215": {
+      "reference": "Psalmen 19:1",
+      "text": "Ein Psalm Davids, vorzusingen. Die Himmel erzählen die Ehre Gottes, und die Feste verkündigt seiner Hände Werk."
+    },
+    "216": {
+      "reference": "Lukas 6:27",
+      "text": "Aber ich sage euch, die ihr zuhört: Liebet eure Feinde; tut denen wohl, die euch hassen;"
+    },
+    "217": {
+      "reference": "Matthäus 24:14",
+      "text": "Und es wird gepredigt werden das Evangelium vom Reich in der ganzen Welt zu einem Zeugnis über alle Völker, und dann wird das Ende kommen.",
+      "html": "Und es wird gepredigt werden das Evangelium vom <strong>Reich</strong> in der ganzen Welt zu einem Zeugnis über alle Völker, und dann wird das Ende kommen."
+    },
+    "218": {
+      "reference": "Matthäus 4:4",
+      "text": "Und er antwortete und sprach: Es steht geschrieben: “Der Mensch lebt nicht vom Brot allein, sondern von einem jeglichen Wort, das durch den Mund Gottes geht.”"
+    },
+    "219": {
+      "reference": "Markus 12:30",
+      "text": "und du sollst Gott, deinen HERRN, lieben von ganzem Herzen, von ganzer Seele, von ganzem Gemüte und von allen deinen Kräften.” Das ist das vornehmste Gebot.",
+      "html": "und du sollst <em>Gott</em>, deinen HERRN, lieben von ganzem Herzen, von ganzer Seele, von ganzem Gemüte und von allen deinen Kräften.” Das ist das vornehmste Gebot."
+    },
+    "220": {
+      "reference": "Prediger 3:1",
+      "text": "Ein jegliches hat seine Zeit, und alles Vornehmen unter dem Himmel hat seine Stunde."
+    },
+    "221": {
+      "reference": "Apostelgeschichte 2:17",
+      "text": "“Und es soll geschehen in den letzten Tagen, spricht Gott, ich will ausgießen von meinem Geist auf alles Fleisch; und eure Söhne und eure Töchter sollen weissagen, und eure Jünglinge sollen Gesichte sehen, und eure Ältesten sollen Träume haben;",
+      "html": "“Und es soll geschehen in den letzten Tagen, spricht <em>Gott</em>, ich will ausgießen von meinem <em>Geist</em> auf alles Fleisch; und eure Söhne und eure Töchter sollen weissagen, und eure Jünglinge sollen Gesichte sehen, und eure Ältesten sollen Träume haben;"
+    },
+    "222": {
+      "reference": "Philipper 4:4",
+      "text": "Freuet euch in dem HERRN allewege! Und abermals sage ich: Freuet euch!"
+    },
+    "223": {
+      "reference": "Lukas 6:38",
+      "text": "Gebt, so wird euch gegeben. Ein voll, gedrückt, gerüttelt und überfließend Maß wird man in euren Schoß geben; denn eben mit dem Maß, mit dem ihr messet, wird man euch wieder messen."
+    },
+    "224": {
+      "reference": "Römer 3:21",
+      "text": "Nun aber ist ohne Zutun des Gesetzes die Gerechtigkeit, die vor Gott gilt, offenbart und bezeugt durch das Gesetz und die Propheten.",
+      "html": "Nun aber ist ohne Zutun des Gesetzes die <strong>Gerechtigkeit</strong>, die vor <strong>Gott</strong> gilt, offenbart und bezeugt durch das Gesetz und die Propheten."
+    },
+    "225": {
+      "reference": "Johannes 13:35",
+      "text": "Dabei wird jedermann erkennen, daß ihr meine Jünger seid, so ihr Liebe untereinander habt.",
+      "html": "Dabei wird jedermann erkennen, daß ihr meine Jünger seid, so ihr <em>Liebe</em> untereinander habt."
+    },
+    "226": {
+      "reference": "Römer 15:4",
+      "text": "Was aber zuvor geschrieben ist, das ist uns zur Lehre geschrieben, auf daß wir durch Geduld und Trost der Schrift Hoffnung haben.",
+      "html": "Was aber zuvor geschrieben ist, das ist uns zur Lehre geschrieben, auf daß wir durch Geduld und <strong>Trost</strong> der Schrift <strong>Hoffnung</strong> haben."
+    },
+    "227": {
+      "reference": "1. Johannes 4:8",
+      "text": "Wer nicht liebhat, der kennt Gott nicht; denn Gott ist Liebe.",
+      "html": "Wer nicht liebhat, der kennt <strong>Gott</strong> nicht; denn <strong>Gott</strong> ist Liebe."
+    },
+    "228": {
+      "reference": "1. Johannes 2:2",
+      "text": "Und derselbe ist die Versöhnung für unsre Sünden, nicht allein aber für die unseren sondern auch für die der ganzen Welt."
+    },
+    "229": {
+      "reference": "Johannes 15:12",
+      "text": "Das ist mein Gebot, daß ihr euch untereinander liebet, gleichwie ich euch liebe.",
+      "html": "Das ist mein Gebot, daß ihr euch untereinander liebet, gleichwie ich euch <strong>liebe</strong>."
+    },
+    "230": {
+      "reference": "1. Korinther 13:1",
+      "text": "Wenn ich mit Menschen-und mit Engelzungen redete, und hätte der Liebe nicht, so wäre ich ein tönend Erz oder eine klingende Schelle.",
+      "html": "Wenn ich mit Menschen-und mit Engelzungen redete, und hätte der <strong>Liebe</strong> nicht, so wäre ich ein tönend Erz oder eine klingende Schelle."
+    },
+    "231": {
+      "reference": "Jakobus 1:13",
+      "text": "Niemand sage, wenn er versucht wird, daß er von Gott versucht werde. Denn Gott kann nicht versucht werden zum Bösen, und er selbst versucht niemand.",
+      "html": "Niemand sage, wenn er versucht wird, daß er von <strong>Gott</strong> versucht werde. Denn <strong>Gott</strong> kann nicht versucht werden zum Bösen, und er selbst versucht niemand."
+    },
+    "232": {
+      "reference": "Epheser 2:19",
+      "text": "So seid ihr nun nicht mehr Gäste und Fremdlinge, sondern Bürger mit den Heiligen und Gottes Hausgenossen,"
+    },
+    "233": {
+      "reference": "Johannes 10:28",
+      "text": "und ich gebe ihnen das ewige Leben; und sie werden nimmermehr umkommen, und niemand wird sie mir aus meiner Hand reißen.",
+      "html": "und ich gebe ihnen das ewige <strong>Leben</strong>; und sie werden nimmermehr umkommen, und niemand wird sie mir aus meiner Hand reißen."
+    },
+    "234": {
+      "reference": "Jakobus 1:19",
+      "text": "Darum, liebe Brüder, ein jeglicher Mensch sei schnell, zu hören, langsam aber, zu reden, und langsam zum Zorn.",
+      "html": "Darum, <strong>liebe</strong> Brüder, ein jeglicher Mensch sei schnell, zu hören, langsam aber, zu reden, und langsam zum Zorn."
+    },
+    "235": {
+      "reference": "2. Petrus 1:3",
+      "text": "Nachdem allerlei seiner göttlichen Kraft, was zum Leben und göttlichen Wandel dient, uns geschenkt ist durch die Erkenntnis des, der uns berufen hat durch seine Herrlichkeit und Tugend,",
+      "html": "Nachdem allerlei seiner göttlichen <strong>Kraft</strong>, was zum <strong>Leben</strong> und göttlichen Wandel dient, uns geschenkt ist durch die Erkenntnis des, der uns berufen hat durch seine Herrlichkeit und Tugend,"
+    },
+    "236": {
+      "reference": "Lukas 5:1",
+      "text": "Es begab sich aber, da sich das Volk zu ihm drängte, zu hören das Wort Gottes, daß er stand am See Genezareth"
+    },
+    "237": {
+      "reference": "Kolosser 1:18",
+      "text": "Und er ist das Haupt des Leibes, nämlich der Gemeinde; er, welcher ist der Anfang und der Erstgeborene von den Toten, auf daß er in allen Dingen den Vorrang habe."
+    },
+    "238": {
+      "reference": "Jakobus 5:13",
+      "text": "Leidet jemand unter euch, der bete; ist jemand gutes Muts, der singe Psalmen."
+    },
+    "239": {
+      "reference": "Jakobus 1:12",
+      "text": "Selig ist der Mann, der die Anfechtung erduldet; denn nachdem er bewährt ist, wird er die Krone des Lebens empfangen, welche Gott verheißen hat denen, die ihn liebhaben.",
+      "html": "<strong>Selig</strong> ist der Mann, der die Anfechtung erduldet; denn nachdem er bewährt ist, wird er die Krone des Lebens empfangen, welche <strong>Gott</strong> verheißen hat denen, die ihn liebhaben."
+    },
+    "240": {
+      "reference": "2. Timotheus 1:7",
+      "text": "Denn Gott hat uns nicht gegeben den Geist der Furcht, sondern der Kraft und der Liebe und der Zucht.",
+      "html": "Denn <strong>Gott</strong> hat uns nicht gegeben den <strong>Geist</strong> der Furcht, sondern der Kraft und der Liebe und der Zucht."
+    },
+    "241": {
+      "reference": "Apostelgeschichte 4:32",
+      "text": "Die Menge aber der Gläubigen war ein Herz und eine Seele; auch keiner sagte von seinen Gütern, daß sie sein wären, sondern es war ihnen alles gemein.",
+      "html": "Die Menge aber der Gläubigen war ein <strong>Herz</strong> und eine Seele; auch keiner sagte von seinen Gütern, daß sie sein wären, sondern es war ihnen alles gemein."
+    },
+    "242": {
+      "reference": "Hebräer 7:25",
+      "text": "Daher kann er auch selig machen immerdar, die durch ihn zu Gott kommen, und lebt immerdar und bittet für sie.",
+      "html": "Daher kann er auch <em>selig</em> machen immerdar, die durch ihn zu <em>Gott</em> kommen, und lebt immerdar und bittet für sie."
+    },
+    "243": {
+      "reference": "Römer 12:3",
+      "text": "Denn ich sage euch durch die Gnade, die mir gegeben ist, jedermann unter euch, daß niemand weiter von sich halte, als sich's gebührt zu halten, sondern daß er von sich mäßig halte, ein jeglicher, nach dem Gott ausgeteilt hat das Maß des Glaubens.",
+      "html": "Denn ich sage euch durch die <strong>Gnade</strong>, die mir gegeben ist, jedermann unter euch, daß niemand weiter von sich halte, als sich's gebührt zu halten, sondern daß er von sich mäßig halte, ein jeglicher, nach dem <strong>Gott</strong> ausgeteilt hat das Maß des Glaubens."
+    },
+    "244": {
+      "reference": "Johannes 15:7",
+      "text": "So ihr in mir bleibet und meine Worte in euch bleiben, so werdet ihr bitten, was ihr wollt, und es wird euch widerfahren."
+    },
+    "245": {
+      "reference": "Markus 10:45",
+      "text": "Denn auch des Menschen Sohn ist nicht gekommen, daß er sich dienen lasse, sondern daß er diene und gebe sein Leben zur Bezahlung für viele.",
+      "html": "Denn auch des Menschen Sohn ist nicht gekommen, daß er sich dienen lasse, sondern daß er diene und gebe sein <strong>Leben</strong> zur Bezahlung für viele."
+    },
+    "246": {
+      "reference": "3. Mose 19:18",
+      "text": "Du sollst nicht rachgierig sein noch Zorn halten gegen die Kinder deines Volks. Du sollst deinen Nächsten lieben wie dich selbst; denn ich bin der HERR.",
+      "html": "Du sollst nicht rachgierig sein noch Zorn halten gegen die Kinder deines Volks. Du sollst deinen Nächsten lieben wie dich selbst; denn ich bin der <strong>HERR</strong>."
+    },
+    "247": {
+      "reference": "1. Johannes 1:5",
+      "text": "Und das ist die Verkündigung, die wir von ihm gehört haben und euch verkündigen, daß Gott Licht ist und in ihm ist keine Finsternis.",
+      "html": "Und das ist die Verkündigung, die wir von ihm gehört haben und euch verkündigen, daß <strong>Gott</strong> <strong>Licht</strong> ist und in ihm ist keine Finsternis."
+    },
+    "248": {
+      "reference": "Apostelgeschichte 17:28",
+      "text": "Denn in ihm leben, weben und sind wir; wie auch etliche Poeten bei euch gesagt haben: “Wir sind seines Geschlechts.”",
+      "html": "Denn in ihm <strong>leben</strong>, weben und sind wir; wie auch etliche Poeten bei euch gesagt haben: “Wir sind seines Geschlechts.”"
+    },
+    "249": {
+      "reference": "1. Petrus 4:10",
+      "text": "Und dienet einander, ein jeglicher mit der Gabe, die er empfangen hat, als die guten Haushalter der mancherlei Gnade Gottes:",
+      "html": "Und dienet einander, ein jeglicher mit der Gabe, die er empfangen hat, als die guten Haushalter der mancherlei <em>Gnade</em> Gottes:"
+    },
+    "250": {
+      "reference": "Philipper 2:3",
+      "text": "Nichts tut durch Zank oder eitle Ehre; sondern durch Demut achte einer den andern höher denn sich selbst,"
+    },
+    "251": {
+      "reference": "Epheser 6:1",
+      "text": "Ihr Kinder, seid gehorsam euren Eltern in dem HERRN, denn das ist billig."
+    },
+    "252": {
+      "reference": "Jesaja 55:8",
+      "text": "Denn meine Gedanken sind nicht eure Gedanken, und eure Wege sind nicht meine Wege, spricht der HERR;",
+      "html": "Denn meine Gedanken sind nicht eure Gedanken, und eure Wege sind nicht meine Wege, spricht der <em>HERR</em>;"
+    },
+    "253": {
+      "reference": "1. Petrus 5:7",
+      "text": "Alle Sorge werfet auf ihn; denn er sorgt für euch."
+    },
+    "254": {
+      "reference": "1. Timotheus 2:1",
+      "text": "So ermahne ich euch nun, daß man vor allen Dingen zuerst tue Bitte, Gebet, Fürbitte und Danksagung für alle Menschen,"
+    },
+    "255": {
+      "reference": "Johannes 6:63",
+      "text": "Der Geist ist's, der da lebendig macht; das Fleisch ist nichts nütze. Die Worte, die ich rede, die sind Geist und sind Leben.",
+      "html": "Der <em>Geist</em> ist's, der da lebendig macht; das Fleisch ist nichts nütze. Die Worte, die ich rede, die sind <em>Geist</em> und sind Leben."
+    },
+    "256": {
+      "reference": "Jesaja 51:1",
+      "text": "Höret mir zu, die ihr der Gerechtigkeit nachjagt, die ihr den HERRN sucht: Schauet den Fels an, davon ihr gehauen seid, und des Brunnens Gruft, daraus ihr gegraben seid.",
+      "html": "Höret mir zu, die ihr der <strong>Gerechtigkeit</strong> nachjagt, die ihr den HERRN sucht: Schauet den Fels an, davon ihr gehauen seid, und des Brunnens Gruft, daraus ihr gegraben seid."
+    },
+    "257": {
+      "reference": "Matthäus 25:40",
+      "text": "Und der König wird antworten und sagen zu ihnen: Wahrlich ich sage euch: Was ihr getan habt einem unter diesen meinen geringsten Brüdern, das habt ihr mir getan."
+    },
+    "258": {
+      "reference": "1. Mose 1:29",
+      "text": "Und Gott sprach: Seht da, ich habe euch gegeben allerlei Kraut, das sich besamt, auf der ganzen Erde und allerlei fruchtbare Bäume, die sich besamen, zu eurer Speise,",
+      "html": "Und <strong>Gott</strong> sprach: Seht da, ich habe euch gegeben allerlei Kraut, das sich besamt, auf der ganzen Erde und allerlei fruchtbare Bäume, die sich besamen, zu eurer Speise,"
+    },
+    "259": {
+      "reference": "Johannes 4:14",
+      "text": "wer aber von dem Wasser trinken wird, das ich ihm gebe, den wird ewiglich nicht dürsten; sondern das Wasser, das ich ihm geben werde, das wird in ihm ein Brunnen des Wassers werden, das in das ewige Leben quillt.",
+      "html": "wer aber von dem Wasser trinken wird, das ich ihm gebe, den wird ewiglich nicht dürsten; sondern das Wasser, das ich ihm geben werde, das wird in ihm ein Brunnen des Wassers werden, das in das ewige <strong>Leben</strong> quillt."
+    },
+    "260": {
+      "reference": "Matthäus 7:24",
+      "text": "Darum, wer diese meine Rede hört und tut sie, den vergleiche ich einem klugen Mann, der sein Haus auf einen Felsen baute."
+    },
+    "261": {
+      "reference": "2. Korinther 12:9",
+      "text": "Und er hat zu mir gesagt: Laß dir an meiner Gnade genügen; denn meine Kraft ist in den Schwachen mächtig. Darum will ich mich am allerliebsten rühmen meiner Schwachheit, auf daß die Kraft Christi bei mir wohne.",
+      "html": "Und er hat zu mir gesagt: Laß dir an meiner <strong>Gnade</strong> genügen; denn meine <strong>Kraft</strong> ist in den Schwachen mächtig. Darum will ich mich am allerliebsten rühmen meiner Schwachheit, auf daß die Kraft Christi bei mir wohne."
+    },
+    "262": {
+      "reference": "Römer 3:24",
+      "text": "und werden ohne Verdienst gerecht aus seiner Gnade durch die Erlösung, so durch Jesum Christum geschehen ist,",
+      "html": "und werden ohne Verdienst gerecht aus seiner <strong>Gnade</strong> durch die Erlösung, so durch Jesum Christum geschehen ist,"
+    },
+    "263": {
+      "reference": "Matthäus 5:9",
+      "text": "Selig sind die Friedfertigen; denn sie werden Gottes Kinder heißen.",
+      "html": "<strong>Selig</strong> sind die Friedfertigen; denn sie werden Gottes Kinder heißen."
+    },
+    "264": {
+      "reference": "Josua 1:9",
+      "text": "Siehe, ich habe dir geboten, daß du getrost und freudig seist. Laß dir nicht grauen und entsetze dich nicht; denn der HERR, dein Gott, ist mit dir in allem, was du tun wirst.",
+      "html": "Siehe, ich habe dir geboten, daß du getrost und freudig seist. Laß dir nicht grauen und entsetze dich nicht; denn der <strong>HERR</strong>, dein <strong>Gott</strong>, ist mit dir in allem, was du tun wirst."
+    },
+    "265": {
+      "reference": "1. Korinther 10:31",
+      "text": "Ihr esset nun oder trinket oder was ihr tut, so tut es alles zu Gottes Ehre."
+    },
+    "266": {
+      "reference": "Kolosser 3:23",
+      "text": "Alles, was ihr tut, das tut von Herzen als dem HERRN und nicht den Menschen,"
+    },
+    "267": {
+      "reference": "Josua 1:8",
+      "text": "Und laß dieses Buch des Gesetzes nicht von deinem Munde kommen, sondern betrachte es Tag und Nacht, auf daß du haltest und tust allerdinge nach dem, was darin geschrieben steht. Alsdann wird es dir gelingen in allem, was du tust, und wirst weise handeln können."
+    },
+    "268": {
+      "reference": "Epheser 5:1",
+      "text": "So seid nun Gottes Nachfolger als die lieben Kinder"
+    },
+    "269": {
+      "reference": "Römer 12:9",
+      "text": "Die Liebe sei nicht falsch. Hasset das Arge, hanget dem Guten an.",
+      "html": "Die <strong>Liebe</strong> sei nicht falsch. Hasset das Arge, hanget dem Guten an."
+    },
+    "270": {
+      "reference": "Johannes 20:31",
+      "text": "Diese aber sind geschrieben, daß ihr glaubet, Jesus sei Christus, der Sohn Gottes, und daß ihr durch den Glauben das Leben habet in seinem Namen.",
+      "html": "Diese aber sind geschrieben, daß ihr glaubet, <strong>Jesus</strong> sei <strong>Christus</strong>, der Sohn Gottes, und daß ihr durch den Glauben das Leben habet in seinem Namen."
+    },
+    "271": {
+      "reference": "Epheser 6:18",
+      "text": "Und betet stets in allem Anliegen mit Bitten und Flehen im Geist, und wachet dazu mit allem Anhalten und Flehen für alle Heiligen",
+      "html": "Und betet stets in allem Anliegen mit Bitten und Flehen im <strong>Geist</strong>, und wachet dazu mit allem Anhalten und Flehen für alle Heiligen"
+    },
+    "272": {
+      "reference": "Matthäus 3:16",
+      "text": "Und da Jesus getauft war, stieg er alsbald herauf aus dem Wasser; und siehe, da tat sich der Himmel auf Über ihm. Und er sah den Geist Gottes gleich als eine Taube herabfahren und über ihn kommen.",
+      "html": "Und da <strong>Jesus</strong> getauft war, stieg er alsbald herauf aus dem Wasser; und siehe, da tat sich der Himmel auf Über ihm. Und er sah den <strong>Geist</strong> Gottes gleich als eine Taube herabfahren und über ihn kommen."
+    },
+    "273": {
+      "reference": "Kolosser 1:28",
+      "text": "Den verkündigen wir und vermahnen alle Menschen und lehren alle Menschen mit aller Weisheit, auf daß wir darstellen einen jeglichen Menschen vollkommen in Christo Jesu;",
+      "html": "Den verkündigen wir und vermahnen alle Menschen und lehren alle Menschen mit aller <strong>Weisheit</strong>, auf daß wir darstellen einen jeglichen Menschen vollkommen in Christo Jesu;"
+    },
+    "274": {
+      "reference": "Johannes 14:21",
+      "text": "Wer meine Gebote hat und hält sie, der ist es, der mich liebt. Wer mich aber liebt, der wird von meinem Vater geliebt werden, und ich werde ihn lieben und mich ihm offenbaren.",
+      "html": "Wer meine Gebote hat und hält sie, der ist es, der mich liebt. Wer mich aber liebt, der wird von meinem <strong>Vater</strong> geliebt werden, und ich werde ihn lieben und mich ihm offenbaren."
+    },
+    "275": {
+      "reference": "Lukas 12:32",
+      "text": "Fürchte dich nicht, du kleine Herde! denn es ist eures Vaters Wohlgefallen, euch das Reich zu geben.",
+      "html": "Fürchte dich nicht, du kleine Herde! denn es ist eures Vaters Wohlgefallen, euch das <strong>Reich</strong> zu geben."
+    },
+    "276": {
+      "reference": "Jakobus 2:1",
+      "text": "Liebe Brüder, haltet nicht dafür, daß der Glaube an Jesum Christum, unsern HERRN der Herrlichkeit, Ansehung der Person leide.",
+      "html": "<strong>Liebe</strong> Brüder, haltet nicht dafür, daß der <strong>Glaube</strong> an Jesum Christum, unsern HERRN der Herrlichkeit, Ansehung der Person leide."
+    },
+    "277": {
+      "reference": "1. Johannes 5:11",
+      "text": "Und das ist das Zeugnis, daß uns Gott das ewige Leben hat gegeben; und solches Leben ist in seinem Sohn.",
+      "html": "Und das ist das Zeugnis, daß uns <strong>Gott</strong> das ewige <strong>Leben</strong> hat gegeben; und solches Leben ist in seinem Sohn."
+    },
+    "278": {
+      "reference": "Offenbarung 14:6",
+      "text": "Und ich sah einen Engel fliegen mitten durch den Himmel, der hatte ein ewiges Evangelium zu verkündigen denen, die auf Erden wohnen, und allen Heiden und Geschlechtern und Sprachen und Völkern,"
+    },
+    "279": {
+      "reference": "1. Petrus 2:21",
+      "text": "Denn dazu seid ihr berufen; sintemal auch Christus gelitten hat für uns und uns ein Vorbild gelassen, daß ihr sollt nachfolgen seinen Fußtapfen;",
+      "html": "Denn dazu seid ihr berufen; sintemal auch <strong>Christus</strong> gelitten hat für uns und uns ein Vorbild gelassen, daß ihr sollt nachfolgen seinen Fußtapfen;"
+    },
+    "280": {
+      "reference": "Römer 1:17",
+      "text": "Sintemal darin offenbart wird die Gerechtigkeit, die vor Gott gilt, welche kommt aus Glauben in Glauben; wie denn geschrieben steht: “Der Gerechte wird seines Glaubens leben.”",
+      "html": "Sintemal darin offenbart wird die <em>Gerechtigkeit</em>, die vor <em>Gott</em> gilt, welche kommt aus Glauben in Glauben; wie denn geschrieben steht: “Der Gerechte wird seines Glaubens leben.”"
+    },
+    "281": {
+      "reference": "Kolosser 1:9",
+      "text": "Derhalben auch wir von dem Tage an, da wir's gehört haben, hören wir nicht auf, für euch zu beten und zu bitten, daß ihr erfüllt werdet mit Erkenntnis seines Willens in allerlei geistlicher Weisheit und Verständnis,",
+      "html": "Derhalben auch wir von dem Tage an, da wir's gehört haben, hören wir nicht auf, für euch zu beten und zu bitten, daß ihr erfüllt werdet mit Erkenntnis seines Willens in allerlei geistlicher <strong>Weisheit</strong> und Verständnis,"
+    },
+    "282": {
+      "reference": "Epheser 4:32",
+      "text": "Seid aber untereinander freundlich, herzlich und vergebet einer dem andern, gleichwie Gott euch auch vergeben hat in Christo.",
+      "html": "Seid aber untereinander freundlich, herzlich und vergebet einer dem andern, gleichwie <strong>Gott</strong> euch auch <strong>vergeben</strong> hat in Christo."
+    },
+    "283": {
+      "reference": "Jesaja 41:10",
+      "text": "fürchte dich nicht, ich bin mit dir; weiche nicht, denn ich bin dein Gott; ich stärke dich, ich helfe dir auch, ich erhalte dich durch die rechte Hand meiner Gerechtigkeit.",
+      "html": "fürchte dich nicht, ich bin mit dir; weiche nicht, denn ich bin dein <strong>Gott</strong>; ich <strong>stärke</strong> dich, ich helfe dir auch, ich erhalte dich durch die rechte Hand meiner Gerechtigkeit."
+    },
+    "284": {
+      "reference": "Psalmen 37:4",
+      "text": "Habe Deine Lust am HERRN; der wird dir geben, was dein Herz wünschet.",
+      "html": "Habe Deine Lust am HERRN; der wird dir geben, was dein <strong>Herz</strong> wünschet."
+    },
+    "285": {
+      "reference": "1. Johannes 5:14",
+      "text": "Und das ist die Freudigkeit, die wir haben zu ihm, daß, so wir etwas bitten nach seinem Willen, so hört er uns."
+    },
+    "286": {
+      "reference": "Offenbarung 21:4",
+      "text": "und Gott wird abwischen alle Tränen von ihren Augen, und der Tod wird nicht mehr sein, noch Leid noch Geschrei noch Schmerz wird mehr sein; denn das Erste ist vergangen.",
+      "html": "und <strong>Gott</strong> wird abwischen alle Tränen von ihren Augen, und der Tod wird nicht mehr sein, noch Leid noch Geschrei noch Schmerz wird mehr sein; denn das Erste ist vergangen."
+    },
+    "287": {
+      "reference": "Galater 6:9",
+      "text": "Lasset uns aber Gutes tun und nicht müde werden; denn zu seiner Zeit werden wir auch ernten ohne Aufhören."
+    },
+    "288": {
+      "reference": "Lukas 10:27",
+      "text": "Er antwortete und sprach: “Du sollst Gott, deinen HERRN, lieben von ganzem Herzen, von ganzer Seele, von allen Kräften und von ganzem Gemüte und deinen Nächsten als dich selbst.”",
+      "html": "Er antwortete und sprach: “Du sollst <strong>Gott</strong>, deinen HERRN, lieben von ganzem Herzen, von ganzer Seele, von allen Kräften und von ganzem Gemüte und deinen Nächsten als dich selbst.”"
+    },
+    "289": {
+      "reference": "2. Timotheus 1:13",
+      "text": "Halte an dem Vorbilde der heilsamen Worte, die du von mir gehört hast, im Glauben und in der Liebe in Christo Jesu.",
+      "html": "Halte an dem Vorbilde der heilsamen Worte, die du von mir gehört hast, im Glauben und in der <strong>Liebe</strong> in Christo Jesu."
+    },
+    "290": {
+      "reference": "Kolosser 3:17",
+      "text": "Und alles, was ihr tut mit Worten oder mit Werken, das tut alles in dem Namen des HERRN Jesu, und danket Gott und dem Vater durch ihn.",
+      "html": "Und alles, was ihr tut mit Worten oder mit Werken, das tut alles in dem Namen des HERRN Jesu, und danket <strong>Gott</strong> und dem <strong>Vater</strong> durch ihn."
+    },
+    "291": {
+      "reference": "Epheser 4:29",
+      "text": "Lasset kein faul Geschwätz aus eurem Munde gehen, sondern was nützlich zur Besserung ist, wo es not tut, daß es holdselig sei zu hören."
+    },
+    "292": {
+      "reference": "Apostelgeschichte 2:44",
+      "text": "Alle aber, die gläubig waren geworden, waren beieinander und hielten alle Dinge gemein."
+    },
+    "293": {
+      "reference": "1. Johannes 4:16",
+      "text": "Und wir haben erkannt und geglaubt die Liebe, die Gott zu uns hat. Gott ist die Liebe; und wer in der Liebe bleibt, der bleibt in Gott und Gott in ihm.",
+      "html": "Und wir haben erkannt und geglaubt die <strong>Liebe</strong>, die <strong>Gott</strong> zu uns hat. Gott ist die Liebe; und wer in der Liebe bleibt, der bleibt in Gott und Gott in ihm."
+    },
+    "294": {
+      "reference": "2. Petrus 3:18",
+      "text": "Wachset aber in der Gnade und Erkenntnis unsers HERRN und Heilandes Jesu Christi. Dem sei Ehre nun und zu ewigen Zeiten! Amen.",
+      "html": "Wachset aber in der <strong>Gnade</strong> und Erkenntnis unsers HERRN und Heilandes Jesu Christi. Dem sei Ehre nun und zu ewigen Zeiten! Amen."
+    },
+    "295": {
+      "reference": "2. Korinther 1:3",
+      "text": "Gelobet sei Gott und der Vater unsers HERRN Jesu Christi, der Vater der Barmherzigkeit und Gott alles Trostes,",
+      "html": "Gelobet sei <em>Gott</em> und der <em>Vater</em> unsers HERRN Jesu Christi, der Vater der Barmherzigkeit und Gott alles Trostes,"
+    },
+    "296": {
+      "reference": "Apostelgeschichte 20:35",
+      "text": "Ich habe es euch alles gezeigt, daß man also arbeiten müsse und die Schwachen aufnehmen und gedenken an das Wort des HERRN Jesus, daß er gesagt hat: “Geben ist seliger denn Nehmen!”",
+      "html": "Ich habe es euch alles gezeigt, daß man also arbeiten müsse und die Schwachen aufnehmen und gedenken an das Wort des HERRN <em>Jesus</em>, daß er gesagt hat: “Geben ist seliger denn Nehmen!”"
+    },
+    "297": {
+      "reference": "2. Korinther 13:14",
+      "text": "Die Gnade unsers HERRN Jesu Christi und die Liebe Gottes und die Gemeinschaft des heiligen Geistes sei mit euch allen! Amen.",
+      "html": "Die <em>Gnade</em> unsers HERRN Jesu Christi und die <em>Liebe</em> Gottes und die Gemeinschaft des heiligen Geistes sei mit euch allen! Amen."
+    },
+    "298": {
+      "reference": "Jeremia 33:3",
+      "text": "Rufe mich an, so will ich dir antworten und will dir anzeigen große und gewaltige Dinge, die du nicht weißt."
+    },
+    "299": {
+      "reference": "2. Petrus 1:19",
+      "text": "Und wir haben desto fester das prophetische Wort, und ihr tut wohl, daß ihr darauf achtet als auf ein Licht, das da scheint in einem dunklen Ort, bis der Tag anbreche und der Morgenstern aufgehe in euren Herzen.",
+      "html": "Und wir haben desto fester das prophetische Wort, und ihr tut wohl, daß ihr darauf achtet als auf ein <strong>Licht</strong>, das da scheint in einem dunklen Ort, bis der Tag anbreche und der Morgenstern aufgehe in euren Herzen."
+    },
+    "300": {
+      "reference": "Epheser 5:15",
+      "text": "So sehet nun zu, wie ihr vorsichtig wandelt, nicht als die Unweisen, sondern als die Weisen,"
+    },
+    "301": {
+      "reference": "2. Korinther 3:4",
+      "text": "Ein solch Vertrauen aber haben wir durch Christum zu Gott.",
+      "html": "Ein solch Vertrauen aber haben wir durch Christum zu <strong>Gott</strong>."
+    },
+    "302": {
+      "reference": "Johannes 8:36",
+      "text": "So euch nun der Sohn frei macht, so seid ihr recht frei."
+    },
+    "303": {
+      "reference": "Jesaja 26:3",
+      "text": "Du erhältst stets Frieden nach gewisser Zusage; denn man verläßt sich auf dich.",
+      "html": "Du erhältst stets <strong>Frieden</strong> nach gewisser Zusage; denn man verläßt sich auf dich."
+    },
+    "304": {
+      "reference": "Römer 13:8",
+      "text": "Seid niemand nichts schuldig, als daß ihr euch untereinander liebt; denn wer den andern liebt, der hat das Gesetz erfüllt."
+    },
+    "305": {
+      "reference": "1. Timotheus 4:14",
+      "text": "Laß nicht aus der Acht die Gabe, die dir gegeben ist durch die Weissagung mit Handauflegung der Ältesten."
+    },
+    "306": {
+      "reference": "Apostelgeschichte 2:21",
+      "text": "Und soll geschehen, wer den Namen des HERRN anrufen wird, der soll selig werden.”",
+      "html": "Und soll geschehen, wer den Namen des HERRN anrufen wird, der soll <strong>selig</strong> werden.”"
+    },
+    "307": {
+      "reference": "Lukas 6:20",
+      "text": "Und er hob seine Augen auf über seine Jünger und sprach: Selig seid ihr Armen; denn das Reich Gottes ist euer.",
+      "html": "Und er hob seine Augen auf über seine Jünger und sprach: <strong>Selig</strong> seid ihr Armen; denn das <strong>Reich</strong> Gottes ist euer."
+    },
+    "308": {
+      "reference": "Galater 6:2",
+      "text": "Einer trage des andern Last, so werdet ihr das Gesetz Christi erfüllen."
+    },
+    "309": {
+      "reference": "Sprüche 4:23",
+      "text": "Behüte dein Herz mit allem Fleiß; denn daraus geht das Leben.",
+      "html": "Behüte dein <strong>Herz</strong> mit allem Fleiß; denn daraus geht das <strong>Leben</strong>."
+    },
+    "310": {
+      "reference": "Hebräer 4:16",
+      "text": "Darum laßt uns hinzutreten mit Freudigkeit zu dem Gnadenstuhl, auf daß wir Barmherzigkeit empfangen und Gnade finden auf die Zeit, wenn uns Hilfe not sein wird.",
+      "html": "Darum laßt uns hinzutreten mit Freudigkeit zu dem Gnadenstuhl, auf daß wir <em>Barmherzigkeit</em> empfangen und <em>Gnade</em> finden auf die Zeit, wenn uns Hilfe not sein wird."
+    },
+    "311": {
+      "reference": "Titus 1:9",
+      "text": "und haltend ob dem Wort, das gewiß ist, und lehrhaft, auf daß er mächtig sei, zu ermahnen durch die heilsame Lehre und zu strafen die Widersprecher."
+    },
+    "312": {
+      "reference": "Römer 16:17",
+      "text": "Ich ermahne euch aber, liebe Brüder, daß ihr achtet auf die, die da Zertrennung und Ärgernis anrichten neben der Lehre, die ihr gelernt habt, und weichet von ihnen.",
+      "html": "Ich ermahne euch aber, <strong>liebe</strong> Brüder, daß ihr achtet auf die, die da Zertrennung und Ärgernis anrichten neben der Lehre, die ihr gelernt habt, und weichet von ihnen."
+    },
+    "313": {
+      "reference": "Epheser 5:19",
+      "text": "redet untereinander in Psalmen und Lobgesängen und geistlichen Liedern, singet und spielet dem HERRN in eurem Herzen"
+    },
+    "314": {
+      "reference": "Römer 11:33",
+      "text": "O welch eine Tiefe des Reichtums, beides, der Weisheit und Erkenntnis Gottes! Wie gar unbegreiflich sind sein Gerichte und unerforschlich seine Wege!",
+      "html": "O welch eine Tiefe des Reichtums, beides, der <em>Weisheit</em> und Erkenntnis Gottes! Wie gar unbegreiflich sind sein Gerichte und unerforschlich seine Wege!"
+    },
+    "315": {
+      "reference": "1. Korinther 2:9",
+      "text": "Sondern wie geschrieben steht: “Was kein Auge gesehen hat und kein Ohr gehört hat und in keines Menschen Herz gekommen ist, was Gott bereitet hat denen, die ihn lieben.”",
+      "html": "Sondern wie geschrieben steht: “Was kein Auge gesehen hat und kein Ohr gehört hat und in keines Menschen <strong>Herz</strong> gekommen ist, was <strong>Gott</strong> bereitet hat denen, die ihn lieben.”"
+    },
+    "316": {
+      "reference": "Apostelgeschichte 20:24",
+      "text": "Aber ich achte der keines, ich halte mein Leben auch nicht selbst teuer, auf daß ich vollende meinen Lauf mit Freuden und das Amt, das ich empfangen habe von dem HERRN Jesus, zu bezeugen das Evangelium von der Gnade Gottes.",
+      "html": "Aber ich achte der keines, ich halte mein <strong>Leben</strong> auch nicht selbst teuer, auf daß ich vollende meinen Lauf mit Freuden und das Amt, das ich empfangen habe von dem HERRN <strong>Jesus</strong>, zu bezeugen das Evangelium von der Gnade Gottes."
+    },
+    "317": {
+      "reference": "Johannes 14:3",
+      "text": "Und wenn ich hingehe euch die Stätte zu bereiten, so will ich wiederkommen und euch zu mir nehmen, auf daß ihr seid, wo ich bin."
+    },
+    "318": {
+      "reference": "Matthäus 10:32",
+      "text": "Wer nun mich bekennet vor den Menschen, den will ich bekennen vor meinem himmlischen Vater.",
+      "html": "Wer nun mich bekennet vor den Menschen, den will ich bekennen vor meinem himmlischen <strong>Vater</strong>."
+    },
+    "319": {
+      "reference": "Hiob 19:25",
+      "text": "Aber ich weiß, daß mein Erlöser lebt; und als der letzte wird er über dem Staube sich erheben."
+    },
+    "320": {
+      "reference": "Psalmen 46:10",
+      "text": "Seid stille und erkennet, daß ich GOTT bin. Ich will Ehre einlegen unter den Heiden; ich will Ehre einlegen auf Erden.",
+      "html": "Seid stille und erkennet, daß ich <strong>GOTT</strong> bin. Ich will Ehre einlegen unter den Heiden; ich will Ehre einlegen auf Erden."
+    },
+    "321": {
+      "reference": "1. Thessalonicher 5:23",
+      "text": "Er aber, der Gott des Friedens, heilige euch durch und durch, und euer Geist ganz samt Seele und Leib müsse bewahrt werden unsträflich auf die Zukunft unsers HERRN Jesu Christi.",
+      "html": "Er aber, der <strong>Gott</strong> des Friedens, heilige euch durch und durch, und euer <strong>Geist</strong> ganz samt Seele und Leib müsse bewahrt werden unsträflich auf die Zukunft unsers HERRN Jesu Christi."
+    },
+    "322": {
+      "reference": "Römer 5:5",
+      "text": "Hoffnung aber läßt nicht zu Schanden werden. Denn die Liebe Gottes ist ausgegossen in unser Herz durch den heiligen Geist, welcher uns gegeben ist.",
+      "html": "<strong>Hoffnung</strong> aber läßt nicht zu Schanden werden. Denn die <strong>Liebe</strong> Gottes ist ausgegossen in unser Herz durch den heiligen Geist, welcher uns gegeben ist."
+    },
+    "323": {
+      "reference": "Apostelgeschichte 2:46",
+      "text": "Und sie waren täglich und stets beieinander einmütig im Tempel und brachen das Brot hin und her in Häusern,"
+    },
+    "324": {
+      "reference": "Johannes 12:32",
+      "text": "Und ich, wenn ich erhöht werde von der Erde, so will ich sie alle zu mir ziehen."
+    },
+    "325": {
+      "reference": "Johannes 5:20",
+      "text": "Der Vater aber hat den Sohn lieb und zeigt ihm alles, was er tut, und wird ihm noch größere Werke zeigen, daß ihr euch verwundern werdet.",
+      "html": "Der <strong>Vater</strong> aber hat den Sohn lieb und zeigt ihm alles, was er tut, und wird ihm noch größere Werke zeigen, daß ihr euch verwundern werdet."
+    },
+    "326": {
+      "reference": "Offenbarung 2:3",
+      "text": "und verträgst und hast Geduld, und um meines Namens willen arbeitest du und bist nicht müde geworden."
+    },
+    "327": {
+      "reference": "Philipper 2:13",
+      "text": "Denn Gott ist's, der in euch wirkt beides, das Wollen und das Vollbringen, nach seinem Wohlgefallen.",
+      "html": "Denn <strong>Gott</strong> ist's, der in euch wirkt beides, das Wollen und das Vollbringen, nach seinem Wohlgefallen."
+    },
+    "328": {
+      "reference": "1. Petrus 1:13",
+      "text": "Darum so begürtet die Lenden eures Gemütes, seid nüchtern und setzet eure Hoffnung ganz auf die Gnade, die euch angeboten wird durch die Offenbarung Jesu Christi,",
+      "html": "Darum so begürtet die Lenden eures Gemütes, seid nüchtern und setzet eure <strong>Hoffnung</strong> ganz auf die <strong>Gnade</strong>, die euch angeboten wird durch die Offenbarung Jesu Christi,"
+    },
+    "329": {
+      "reference": "Hebräer 13:1",
+      "text": "Bleibet fest in der brüderlichen Liebe.",
+      "html": "Bleibet fest in der brüderlichen <strong>Liebe</strong>."
+    },
+    "330": {
+      "reference": "Kolosser 2:6",
+      "text": "Wie ihr nun angenommen habt den HERRN Christus Jesus, so wandelt in ihm",
+      "html": "Wie ihr nun angenommen habt den HERRN <strong>Christus</strong> <strong>Jesus</strong>, so wandelt in ihm"
+    },
+    "331": {
+      "reference": "Römer 12:15",
+      "text": "Freut euch mit den Fröhlichen und weint mit den Weinenden."
+    },
+    "332": {
+      "reference": "Matthäus 6:14",
+      "text": "Denn so ihr den Menschen ihre Fehler vergebet, so wird euch euer himmlischer Vater auch vergeben,",
+      "html": "Denn so ihr den Menschen ihre Fehler vergebet, so wird euch euer himmlischer <em>Vater</em> auch <em>vergeben</em>,"
+    },
+    "333": {
+      "reference": "Lukas 4:14",
+      "text": "Und Jesus kam wieder in des Geistes Kraft nach Galiläa; und das Gerücht erscholl von ihm durch alle umliegenden Orte.",
+      "html": "Und <em>Jesus</em> kam wieder in des Geistes <em>Kraft</em> nach Galiläa; und das Gerücht erscholl von ihm durch alle umliegenden Orte."
+    },
+    "334": {
+      "reference": "Psalmen 46:1",
+      "text": "Ein Lied der Kinder Korah, von der Jugend, vorzusingen. Gott ist unsre Zuversicht und Stärke. Eine Hilfe in den großen Nöten, die uns getroffen haben.",
+      "html": "Ein Lied der Kinder Korah, von der Jugend, vorzusingen. <em>Gott</em> ist unsre Zuversicht und <em>Stärke</em>. Eine Hilfe in den großen Nöten, die uns getroffen haben."
+    },
+    "335": {
+      "reference": "3. Johannes 1:3",
+      "text": "Ich bin aber sehr erfreut worden, da die Brüder kamen und zeugten von deiner Wahrheit, wie denn du wandelst in der Wahrheit.",
+      "html": "Ich bin aber sehr erfreut worden, da die Brüder kamen und zeugten von deiner <strong>Wahrheit</strong>, wie denn du wandelst in der <strong>Wahrheit</strong>."
+    },
+    "336": {
+      "reference": "Johannes 14:13",
+      "text": "Und was ihr bitten werdet in meinem Namen, das will ich tun, auf daß der Vater geehrt werde in dem Sohne.",
+      "html": "Und was ihr bitten werdet in meinem Namen, das will ich tun, auf daß der <em>Vater</em> geehrt werde in dem Sohne."
+    },
+    "337": {
+      "reference": "Hebräer 6:1",
+      "text": "Darum wollen wir die Lehre vom Anfang christlichen Lebens jetzt lassen und zur Vollkommenheit fahren, nicht abermals Grund legen von Buße der toten Werke, vom Glauben an Gott,",
+      "html": "Darum wollen wir die Lehre vom Anfang christlichen Lebens jetzt lassen und zur Vollkommenheit fahren, nicht abermals Grund legen von Buße der toten Werke, vom Glauben an <strong>Gott</strong>,"
+    },
+    "338": {
+      "reference": "1. Johannes 4:4",
+      "text": "Kindlein, ihr seid von Gott und habt jene überwunden; denn der in euch ist, ist größer, als der in der Welt ist.",
+      "html": "Kindlein, ihr seid von <strong>Gott</strong> und habt jene überwunden; denn der in euch ist, ist größer, als der in der Welt ist."
+    },
+    "339": {
+      "reference": "Psalmen 139:1",
+      "text": "Ein Psalm Davids, vorzusingen. HERR, Du erforschest mich und kennest mich.",
+      "html": "Ein Psalm Davids, vorzusingen. <strong>HERR</strong>, Du erforschest mich und kennest mich."
+    },
+    "340": {
+      "reference": "1. Johannes 2:3",
+      "text": "Und an dem merken wir, daß wir ihn kennen, so wir seine Gebote halten."
+    },
+    "341": {
+      "reference": "2. Timotheus 2:2",
+      "text": "Und was du von mir gehört hast durch viele Zeugen, das befiehl treuen Menschen, die da tüchtig sind, auch andere zu lehren."
+    },
+    "342": {
+      "reference": "Johannes 10:9",
+      "text": "Ich bin die Tür; so jemand durch mich eingeht, der wird selig werden und wird ein und aus gehen und Weide finden.",
+      "html": "Ich bin die Tür; so jemand durch mich eingeht, der wird <strong>selig</strong> werden und wird ein und aus gehen und Weide finden."
+    },
+    "343": {
+      "reference": "Offenbarung 4:11",
+      "text": "HERR, du bist würdig, zu nehmen Preis und Ehre und Kraft; denn du hast alle Dinge geschaffen, und durch deinen Willen haben sie das Wesen und sind geschaffen.",
+      "html": "<strong>HERR</strong>, du bist würdig, zu nehmen Preis und Ehre und <strong>Kraft</strong>; denn du hast alle Dinge geschaffen, und durch deinen Willen haben sie das Wesen und sind geschaffen."
+    },
+    "344": {
+      "reference": "Offenbarung 22:12",
+      "text": "Siehe, ich komme bald und mein Lohn mit mir, zu geben einem jeglichen, wie seine Werke sein werden."
+    },
+    "345": {
+      "reference": "Titus 3:1",
+      "text": "Erinnere sie, daß sie den Fürsten und der Obrigkeit untertan und gehorsam seien, zu allem guten Werk bereit seien,"
+    },
+    "346": {
+      "reference": "Lukas 1:32",
+      "text": "Der wird groß sein und ein Sohn des Höchsten genannt werden; und Gott der HERR wird ihm den Stuhl seines Vaters David geben;",
+      "html": "Der wird groß sein und ein Sohn des Höchsten genannt werden; und <strong>Gott</strong> der <strong>HERR</strong> wird ihm den Stuhl seines Vaters David geben;"
+    },
+    "347": {
+      "reference": "Matthäus 25:34",
+      "text": "Da wird dann der König sagen zu denen zu seiner Rechten: Kommt her, ihr Gesegneten meines Vaters ererbt das Reich, das euch bereitet ist von Anbeginn der Welt!",
+      "html": "Da wird dann der König sagen zu denen zu seiner Rechten: Kommt her, ihr Gesegneten meines Vaters ererbt das <strong>Reich</strong>, das euch bereitet ist von Anbeginn der Welt!"
+    },
+    "348": {
+      "reference": "Psalmen 23:1",
+      "text": "Ein Psalm Davids. Der HERR ist mein Hirte; mir wird nichts mangeln.",
+      "html": "Ein Psalm Davids. Der <strong>HERR</strong> ist mein <strong>Hirte</strong>; mir wird nichts mangeln."
+    },
+    "349": {
+      "reference": "1. Korinther 1:10",
+      "text": "Ich ermahne euch aber, liebe Brüder, durch den Namen unsers HERRN Jesu Christi, daß ihr allzumal einerlei Rede führt und lasset nicht Spaltungen unter euch sein, sondern haltet fest aneinander in einem Sinne und in einerlei Meinung.",
+      "html": "Ich ermahne euch aber, <em>liebe</em> Brüder, durch den Namen unsers HERRN Jesu Christi, daß ihr allzumal einerlei Rede führt und lasset nicht Spaltungen unter euch sein, sondern haltet fest aneinander in einem Sinne und in einerlei Meinung."
+    },
+    "350": {
+      "reference": "Jesaja 9:6",
+      "text": "Denn uns ist ein Kind geboren, ein Sohn ist uns gegeben, und die Herrschaft ist auf seiner Schulter; er heißt Wunderbar, Rat, Held, Ewig-Vater Friedefürst;",
+      "html": "Denn uns ist ein Kind geboren, ein Sohn ist uns gegeben, und die Herrschaft ist auf seiner Schulter; er heißt Wunderbar, Rat, Held, <strong>Ewig</strong>-<strong>Vater</strong> Friedefürst;"
+    },
+    "351": {
+      "reference": "Jesaja 7:14",
+      "text": "Darum so wird euch der Herr selbst ein Zeichen geben: Siehe, eine Jungfrau ist schwanger und wird einen Sohn gebären, den wird sie heißen Immanuel.",
+      "html": "Darum so wird euch der <em>Herr</em> selbst ein Zeichen geben: Siehe, eine Jungfrau ist schwanger und wird einen Sohn gebären, den wird sie heißen Immanuel."
+    },
+    "352": {
+      "reference": "Micha 5:2",
+      "text": "Und du Bethlehem Ephrata, die du klein bist unter den Städten in Juda, aus dir soll mir kommen, der in Israel HERR sei, welches Ausgang von Anfang und von Ewigkeit her gewesen ist.",
+      "html": "Und du Bethlehem Ephrata, die du klein bist unter den Städten in Juda, aus dir soll mir kommen, der in Israel <strong>HERR</strong> sei, welches Ausgang von Anfang und von Ewigkeit her gewesen ist."
+    },
+    "353": {
+      "reference": "Lukas 2:8",
+      "text": "Und es waren Hirten in derselben Gegend auf dem Felde bei den Hürden, die hüteten des Nachts ihre Herde."
+    },
+    "354": {
+      "reference": "Johannes 1:9",
+      "text": "Das war das wahrhaftige Licht, welches alle Menschen erleuchtet, die in diese Welt kommen.",
+      "html": "Das war das wahrhaftige <strong>Licht</strong>, welches alle Menschen erleuchtet, die in diese Welt kommen."
+    },
+    "355": {
+      "reference": "Matthäus 1:18",
+      "text": "Die Geburt Christi war aber also getan. Als Maria, seine Mutter, dem Joseph vertraut war, fand sich's ehe er sie heimholte, daß sie schwanger war von dem heiligen Geist.",
+      "html": "Die Geburt Christi war aber also getan. Als Maria, seine Mutter, dem Joseph vertraut war, fand sich's ehe er sie heimholte, daß sie schwanger war von dem heiligen <strong>Geist</strong>."
+    },
+    "356": {
+      "reference": "Lukas 1:35",
+      "text": "Der Engel antwortete und sprach zu ihr: Der heilige Geist wird über dich kommen, und die Kraft des Höchsten wird dich überschatten; darum wird auch das Heilige, das von dir geboren wird, Gottes Sohn genannt werden.",
+      "html": "Der Engel antwortete und sprach zu ihr: Der heilige <strong>Geist</strong> wird über dich kommen, und die <strong>Kraft</strong> des Höchsten wird dich überschatten; darum wird auch das Heilige, das von dir geboren wird, Gottes Sohn genannt werden."
+    },
+    "357": {
+      "reference": "Matthäus 1:21",
+      "text": "Und sie wird einen Sohn gebären, des Namen sollst du Jesus heißen; denn er wird sein Volk selig machen von ihren Sünden.",
+      "html": "Und sie wird einen Sohn gebären, des Namen sollst du <strong>Jesus</strong> heißen; denn er wird sein Volk <strong>selig</strong> machen von ihren Sünden."
+    },
+    "358": {
+      "reference": "Galater 4:4",
+      "text": "Da aber die Zeit erfüllet ward, sandte Gott seinen Sohn, geboren von einem Weibe und unter das Gesetz getan,",
+      "html": "Da aber die Zeit erfüllet ward, sandte <strong>Gott</strong> seinen Sohn, geboren von einem Weibe und unter das Gesetz getan,"
+    },
+    "359": {
+      "reference": "Kolosser 2:9",
+      "text": "Denn in ihm wohnt die ganze Fülle der Gottheit leibhaftig,"
+    },
+    "360": {
+      "reference": "Lukas 1:46",
+      "text": "Und Maria sprach: Meine Seele erhebt den HERRN,"
+    },
+    "361": {
+      "reference": "Hebräer 1:2",
+      "text": "hat er am letzten in diesen Tagen zu uns geredet durch den Sohn, welchen er gesetzt hat zum Erben über alles, durch welchen er auch die Welt gemacht hat;"
+    },
+    "362": {
+      "reference": "Lukas 12:15",
+      "text": "Und er sprach zu ihnen: Sehet zu und hütet euch vor dem Geiz; denn niemand lebt davon, daß er viele Güter hat."
+    },
+    "363": {
+      "reference": "Markus 13:32",
+      "text": "Von dem Tage aber und der Stunde weiß niemand, auch die Engel im Himmel nicht, auch der Sohn nicht, sondern allein der Vater.",
+      "html": "Von dem Tage aber und der Stunde weiß niemand, auch die Engel im Himmel nicht, auch der Sohn nicht, sondern allein der <strong>Vater</strong>."
+    },
+    "364": {
+      "reference": "Offenbarung 1:8",
+      "text": "Ich bin das A und das O, der Anfang und das Ende, spricht Gott der HERR, der da ist und der da war und der da kommt, der Allmächtige.",
+      "html": "Ich bin das A und das O, der Anfang und das Ende, spricht <strong>Gott</strong> der <strong>HERR</strong>, der da ist und der da war und der da kommt, der Allmächtige."
+    },
+    "365": {
+      "reference": "1. Mose 2:1",
+      "text": "Also ward vollendet Himmel und Erde mit ihrem ganzen Heer."
+    },
+    "366": {
+      "reference": "Johannes 11:35",
+      "text": "Und Jesus gingen die Augen über.",
+      "html": "Und <em>Jesus</em> gingen die Augen über."
+    }
+  }
+}

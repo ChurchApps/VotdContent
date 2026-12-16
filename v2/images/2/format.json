@@ -1,0 +1,12 @@
+{
+  "style": "",
+  "box": { "style": "font-family: Intro; font-weight: 700; text-align: left; color: #ffffff; text-shadow: rgba(0, 0, 0, 0.75); padding: 2%; line-height: 1.2; letter-spacing: 10px; text-transform: uppercase;" },
+  "box2": { "style": "font-family: Intro; font-weight: 700; text-align: right; color: #ffffff; text-shadow: rgba(0, 0, 0, 0.75); padding: 2%; line-height: 1.2; letter-spacing: 8.5px; text-transform: uppercase;" },
+  "box3": { "style": "font-family: Intro; font-weight: 700; text-align: left; color: #ffffff; border: 10px solid #ffffff; text-shadow: rgba(0, 0, 0, 0.75); padding: 2%; line-height: 1.2; letter-spacing: 10px; text-transform: uppercase;" },
+  "reference": { "style": "font-family: Intro; font-weight: 700; text-align: center; color: #000000; background: #ffffff; text-transform: uppercase; text-shadow: none; padding: 1%;" },
+  "aspects": {
+    "16x9": { "crop": { "x": 1, "y": 0.602, "zoom": 1.02 }, "reference": { "x": 0.712, "y": 0.035, "width": 0.26, "height": 0.08 }, "box": { "x": 0.033, "y": 0.041, "width": 0.373, "height": 0.848 }, "box2": { "x": 0.523, "y": 0.489, "width": 0.458, "height": 0.487 }, "box3": { "x": 0.026, "y": 0.033, "width": 0.949, "height": 0.937 } },
+    "9x16": { "crop": { "x": 0.539, "y": 0.5, "zoom": 1 }, "reference": { "x": 0.681, "y": 0.936, "width": 0.274, "height": 0.028 }, "box": { "x": 0.069, "y": 0.037, "width": 0.88, "height": 0.4 }, "box2": { "x": 0.102, "y": 0.639, "width": 0.867, "height": 0.302 }, "box3": { "x": 0.035, "y": 0.029, "width": 0.925, "height": 0.938, "style": "border: 15px solid #ffffff;" } },
+    "1x1": { "crop": { "x": 1, "y": 0.67, "zoom": 1.02 }, "reference": { "x": 0.661, "y": 0.037, "width": 0.295, "height": 0.055 }, "box": { "x": 0.056, "y": 0.033, "width": 0.533, "height": 0.578, "style": "letter-spacing: 7px;" }, "box2": { "x": 0.185, "y": 0.656, "width": 0.781, "height": 0.333 }, "box3": { "x": 0.05, "y": 0.03, "width": 0.913, "height": 0.938 } }
+  }
+}

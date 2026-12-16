@@ -1,0 +1,1709 @@
+{
+  "name": "Svenska Folkbibeln",
+  "abbreviation": "SFB",
+  "verses": {
+    "1": {
+      "reference": "Matteusevangeliet 5:6",
+      "text": "Saliga är de som hungrar och törstar efter rättfärdighet, för de ska bli mättade."
+    },
+    "2": {
+      "reference": "Första Johannesbrevet 3:16",
+      "text": "Genom att han gav sitt liv för oss har vi lärt känna kärleken. Så är också vi skyldiga att ge våra liv för våra bröder."
+    },
+    "3": {
+      "reference": "Jesaja 40:29",
+      "text": "Han ger den trötte kraft och ökar den maktlöses styrka.",
+      "html": "Han ger den trötte <strong>kraft</strong> och ökar den maktlöses styrka."
+    },
+    "4": {
+      "reference": "Jakobs brev 1:5",
+      "text": "Om någon av er brister i vishet ska han be till Gud, som ger åt alla villigt och utan att kritisera, och han ska få."
+    },
+    "5": {
+      "reference": "Lukasevangeliet 6:45",
+      "text": "En god människa bär fram det som är gott ur sitt hjärtas goda förråd, och en ond människa bär fram det som är ont ur sitt hjärtas onda förråd. Vad hjärtat är fullt av, det talar munnen."
+    },
+    "6": {
+      "reference": "Första Johannesbrevet 2:15-16",
+      "text": "Älska inte världen, inte heller det som är i världen. Om någon älskar världen finns inte Faderns kärlek i honom. Allt som är i världen – köttets begär och ögonens begär och högmod över livets goda – det kommer inte från Fadern utan från världen.",
+      "html": "Älska inte världen, inte heller det som är i världen. Om någon älskar världen finns inte Faderns <strong>kärlek</strong> i honom. Allt som är i världen – köttets begär och ögonens begär och högmod över livets goda – det kommer inte från Fadern utan från världen."
+    },
+    "7": {
+      "reference": "Psaltaren 34:8",
+      "text": "Herrens ängel vakar runt dem som vördar honom, och han befriar dem."
+    },
+    "8": {
+      "reference": "Andra Korintierbrevet 1:4",
+      "text": "Han tröstar oss i all vår nöd så att vi kan trösta dem som är i nöd med den tröst vi själva får av Gud.",
+      "html": "Han tröstar oss i all vår nöd så att vi kan trösta dem som är i nöd med den tröst vi själva får av <em>Gud</em>."
+    },
+    "9": {
+      "reference": "Efesierbrevet 3:16",
+      "text": "Jag ber att han i sin härlighets rikedom ska ge kraft och styrka åt er inre människa genom sin Ande,",
+      "html": "Jag ber att han i sin härlighets rikedom ska ge <strong>kraft</strong> och styrka åt er inre människa genom sin <strong>Ande</strong>,"
+    },
+    "10": {
+      "reference": "Psaltaren 121:2",
+      "text": "Min hjälp kommer från Herren, som har gjort himmel och jord.",
+      "html": "Min hjälp kommer från <em>Herren</em>, som har gjort himmel och jord."
+    },
+    "11": {
+      "reference": "Matteusevangeliet 6:33",
+      "text": "Nej, sök först Guds rike och hans rättfärdighet, så ska ni få allt det andra också.",
+      "html": "Nej, sök först Guds <em>rike</em> och hans <em>rättfärdighet</em>, så ska ni få allt det andra också."
+    },
+    "12": {
+      "reference": "Markusevangeliet 16:15",
+      "text": "Och han sade till dem: \"Gå ut i hela världen och förkunna evangeliet för hela skapelsen.",
+      "html": "Och han sade till dem: \"Gå ut i hela <em>världen</em> och förkunna <em>evangeliet</em> för hela skapelsen."
+    },
+    "13": {
+      "reference": "Andra Timoteusbrevet 3:16",
+      "text": "Hela Skriften är utandad av Gud och nyttig till undervisning, tillrättavisning, upprättelse och fostran i rättfärdighet,",
+      "html": "Hela <em>Skriften</em> är utandad av <em>Gud</em> och nyttig till undervisning, tillrättavisning, upprättelse och fostran i <em>rättfärdighet</em>,"
+    },
+    "14": {
+      "reference": "Johannesevangeliet 1:3",
+      "text": "Allt blev till genom honom, och utan honom blev ingenting till av det som är till."
+    },
+    "15": {
+      "reference": "Johannesevangeliet 16:7",
+      "text": "Men jag säger er sanningen: Det är för ert bästa som jag går bort. För om jag inte går bort, kommer inte Hjälparen till er. Men när jag går bort ska jag sända honom till er.",
+      "html": "Men jag säger er <em>sanningen</em>: Det är för ert bästa som jag går bort. För om jag inte går bort, kommer inte <em>Hjälparen</em> till er. Men när jag går bort ska jag sända honom till er."
+    },
+    "16": {
+      "reference": "Matteusevangeliet 6:9",
+      "text": "Så ska ni be: Vår Far i himlen, låt ditt namn bli helgat.",
+      "html": "Så ska ni be: Vår Far i <em>himlen</em>, låt ditt namn bli helgat."
+    },
+    "17": {
+      "reference": "Galaterbrevet 6:7",
+      "text": "Bedra inte er själva, Gud lurar man inte: det människan sår ska hon också skörda.",
+      "html": "Bedra inte er själva, <strong>Gud</strong> lurar man inte: det människan <strong>sår</strong> ska hon också <strong>skörda</strong>."
+    },
+    "18": {
+      "reference": "Romarbrevet 12:2",
+      "text": "Och anpassa er inte efter den här världen, utan låt er förvandlas genom förnyelsen av ert sinne så att ni kan pröva vad som är Guds vilja: det som är gott och fullkomligt och behagar honom.",
+      "html": "Och anpassa er inte efter den här världen, utan låt er <em>förvandlas</em> genom förnyelsen av ert <em>sinne</em> så att ni kan pröva vad som är Guds vilja: det som är <em>gott</em> och fullkomligt och behagar honom."
+    },
+    "19": {
+      "reference": "Johannesevangeliet 4:10",
+      "text": "Jesus svarade henne: \"Om du kände till Guds gåva och vem det är som ber dig: Ge mig lite att dricka, då skulle du ha bett honom, och han hade gett dig levande vatten.\"",
+      "html": "Jesus svarade henne: \"Om du kände till Guds gåva och vem det är som ber dig: Ge mig lite att dricka, då skulle du ha bett honom, och han hade gett dig <em>levande vatten</em>.\""
+    },
+    "20": {
+      "reference": "Johannesevangeliet 7:37",
+      "text": "På den sista dagen, den största i högtiden, stod Jesus och ropade: \"Om någon är törstig, kom till mig och drick!"
+    },
+    "21": {
+      "reference": "Jakobs brev 1:17",
+      "text": "Allt det goda vi får och varje fullkomlig gåva är från ovan. Det kommer ner från ljusens Far, som inte förändras eller växlar mellan ljus och mörker.",
+      "html": "Allt det goda vi får och varje fullkomlig gåva är från ovan. Det kommer ner från ljusens Far, som inte förändras eller växlar mellan <strong>ljus</strong> och mörker."
+    },
+    "22": {
+      "reference": "Hebreerbrevet 11:1",
+      "text": "Tron är en övertygelse om det man hoppas, en visshet om ting som man inte ser."
+    },
+    "23": {
+      "reference": "Hebreerbrevet 4:15",
+      "text": "Vi har inte en överstepräst som inte kan ha medlidande med våra svagheter, utan en som har varit frestad i allt liksom vi fast utan synd."
+    },
+    "24": {
+      "reference": "Romarbrevet 8:1",
+      "text": "Så finns nu ingen fördömelse för dem som är i Kristus Jesus.",
+      "html": "Så finns nu ingen fördömelse för dem som är i <em>Kristus</em> <em>Jesus</em>."
+    },
+    "25": {
+      "reference": "Romarbrevet 5:1",
+      "text": "När vi nu har förklarats rättfärdiga av tro, har vi frid med Gud genom vår Herre Jesus Kristus.",
+      "html": "När vi nu har förklarats rättfärdiga av <em>tro</em>, har vi <em>frid</em> med Gud genom vår Herre Jesus Kristus."
+    },
+    "26": {
+      "reference": "Johannesevangeliet 17:20",
+      "text": "Men jag ber inte bara för dem, utan också för dem som kommer att tro på mig genom deras ord.",
+      "html": "Men jag ber inte bara för dem, utan också för dem som kommer att <em>tro</em> på mig genom deras ord."
+    },
+    "27": {
+      "reference": "Ordspråksboken 22:6",
+      "text": "Vänj den unge vid den väg han ska vandra, så viker han inte av från den när han blir gammal."
+    },
+    "28": {
+      "reference": "Jesaja 40:31",
+      "text": "Men de som hoppas på Herren får ny kraft, de lyfter med vingar som örnar. De springer utan att mattas, de vandrar utan att bli trötta.",
+      "html": "Men de som hoppas på <em>Herren</em> får ny <em>kraft</em>, de lyfter med vingar som örnar. De springer utan att mattas, de vandrar utan att bli trötta."
+    },
+    "29": {
+      "reference": "Jesaja 53:5",
+      "text": "Han blev genomborrad för våra brott, slagen för våra synder. Straffet blev lagt på honom för att vi skulle få frid, och genom hans sår är vi helade.",
+      "html": "Han blev genomborrad för våra brott, slagen för våra synder. Straffet blev lagt på honom för att vi skulle få <strong>frid</strong>, och genom hans sår är vi helade."
+    },
+    "30": {
+      "reference": "Johannesevangeliet 16:33",
+      "text": "Detta har jag sagt er för att ni ska ha frid i mig. I världen får ni lida, men var frimodiga: jag har övervunnit världen.\"",
+      "html": "Detta har jag sagt er för att ni ska ha <strong>frid</strong> i mig. I världen får ni lida, men var frimodiga: jag har övervunnit världen.\""
+    },
+    "31": {
+      "reference": "Johannesevangeliet 4:24",
+      "text": "Gud är ande, och de som tillber honom måste tillbe i ande och sanning.\"",
+      "html": "<strong>Gud</strong> är <strong>ande</strong>, och de som tillber honom måste tillbe i ande och sanning.\""
+    },
+    "32": {
+      "reference": "Apostlagärningarna 16:31",
+      "text": "De svarade: \"Tro på Herren Jesus så blir du frälst, du och din familj.\"",
+      "html": "De svarade: \"<em>Tro</em> på <em>Herren</em> Jesus så blir du frälst, du och din familj.\""
+    },
+    "33": {
+      "reference": "Apostlagärningarna 1:8",
+      "text": "Men när den helige Ande kommer över er, ska ni få kraft och bli mina vittnen i Jerusalem, i hela Judeen och Samarien och ända till jordens yttersta gräns.\"",
+      "html": "Men när den helige <em>Ande</em> kommer över er, ska ni få <em>kraft</em> och bli mina vittnen i Jerusalem, i hela Judeen och Samarien och ända till jordens yttersta gräns.\""
+    },
+    "34": {
+      "reference": "Matteusevangeliet 7:21",
+      "text": "Inte alla som säger ’Herre, Herre’ till mig ska komma in i himmelriket, utan den som gör min himmelske Fars vilja.",
+      "html": "Inte alla som säger ’<em>Herre</em>, <em>Herre</em>’ till mig ska komma in i himmelriket, utan den som gör min himmelske Fars vilja."
+    },
+    "35": {
+      "reference": "Första Johannesbrevet 4:7",
+      "text": "Mina älskade, låt oss älska varandra, för kärleken kommer från Gud. Var och en som älskar är född av Gud och känner Gud.",
+      "html": "Mina älskade, låt oss älska varandra, för kärleken kommer från <strong>Gud</strong>. Var och en som älskar är född av <strong>Gud</strong> och känner Gud."
+    },
+    "36": {
+      "reference": "Matteusevangeliet 11:28",
+      "text": "Kom till mig, alla ni som arbetar och är tyngda av bördor, så ska jag ge er vila."
+    },
+    "37": {
+      "reference": "Hebreerbrevet 10:24",
+      "text": "Låt oss ge akt på varandra och sporra varandra till kärlek och goda gärningar.",
+      "html": "Låt oss ge akt på varandra och sporra varandra till <strong>kärlek</strong> och goda gärningar."
+    },
+    "38": {
+      "reference": "Matteusevangeliet 7:8",
+      "text": "För var och en som ber, han får, och den som söker, han finner, och för den som bultar ska dörren öppnas."
+    },
+    "39": {
+      "reference": "Johannesevangeliet 1:4",
+      "text": "I honom var liv, och livet var människornas ljus.",
+      "html": "I honom var <em>liv</em>, och livet var människornas <em>ljus</em>."
+    },
+    "40": {
+      "reference": "Matteusevangeliet 28:18",
+      "text": "Då trädde Jesus fram och talade till dem och sade: \"Åt mig har getts all makt i himlen och på jorden.",
+      "html": "Då trädde <strong>Jesus</strong> fram och talade till dem och sade: \"Åt mig har getts all makt i himlen och på jorden."
+    },
+    "41": {
+      "reference": "Johannesevangeliet 10:30",
+      "text": "Jag och Fadern är ett.\""
+    },
+    "42": {
+      "reference": "Apostlagärningarna 2:42",
+      "text": "De höll troget fast vid apostlarnas undervisning och vid gemenskapen, brödsbrytelsen och bönerna."
+    },
+    "43": {
+      "reference": "Efesierbrevet 2:8",
+      "text": "Av nåden är ni frälsta genom tron, inte av er själva. Guds gåva är det,"
+    },
+    "44": {
+      "reference": "Johannesevangeliet 5:24",
+      "text": "Jag säger er sanningen: Den som hör mitt ord och tror på honom som har sänt mig, han har evigt liv. Han drabbas inte av domen utan har gått över från döden till livet.",
+      "html": "Jag säger er sanningen: Den som hör mitt ord och tror på honom som har sänt mig, han har evigt <strong>liv</strong>. Han drabbas inte av domen utan har gått över från döden till livet."
+    },
+    "45": {
+      "reference": "Hebreerbrevet 11:6",
+      "text": "Utan tro är det omöjligt att behaga Gud, för den som kommer till Gud måste tro att han finns och att han lönar dem som söker honom.",
+      "html": "Utan <strong>tro</strong> är det omöjligt att behaga <strong>Gud</strong>, för den som kommer till Gud måste tro att han finns och att han lönar dem som söker honom."
+    },
+    "46": {
+      "reference": "Johannesevangeliet 5:19",
+      "text": "Jesus svarade dem: \"Jag säger er sanningen: Sonen kan inte göra något av sig själv, utan bara det han ser Fadern göra. Vad Fadern gör, det gör också Sonen.",
+      "html": "<strong>Jesus</strong> svarade dem: \"Jag säger er sanningen: Sonen kan inte göra något av sig själv, utan bara det han ser Fadern göra. Vad Fadern gör, det gör också Sonen."
+    },
+    "47": {
+      "reference": "Apostlagärningarna 20:28",
+      "text": "Ge akt på er själva och hela den hjord där den helige Ande har satt er som ledare, till att vara herdar för Guds församling som han har köpt med sitt eget blod.",
+      "html": "Ge akt på er själva och hela den hjord där den helige <strong>Ande</strong> har satt er som ledare, till att vara herdar för Guds församling som han har köpt med sitt eget blod."
+    },
+    "48": {
+      "reference": "Efesierbrevet 1:7",
+      "text": "I honom är vi friköpta genom hans blod och har förlåtelse för våra synder, tack vare den rika nåd",
+      "html": "I honom är vi friköpta genom hans blod och har förlåtelse för våra synder, tack vare den rika <em>nåd</em>"
+    },
+    "49": {
+      "reference": "Romarbrevet 1:16",
+      "text": "Jag skäms inte för evangeliet. Det är en Guds kraft till frälsning för var och en som tror, juden först men också greken.",
+      "html": "Jag skäms inte för evangeliet. Det är en Guds <strong>kraft</strong> till <strong>frälsning</strong> för var och en som tror, juden först men också greken."
+    },
+    "50": {
+      "reference": "Johannesevangeliet 14:6",
+      "text": "Jesus sade till honom: \"Jag är vägen, sanningen och livet. Ingen kommer till Fadern utom genom mig.",
+      "html": "<em>Jesus</em> sade till honom: \"Jag är vägen, sanningen och livet. Ingen kommer till Fadern utom genom mig."
+    },
+    "51": {
+      "reference": "Johannesevangeliet 13:1",
+      "text": "Det var strax före påskhögtiden. Jesus visste att hans stund hade kommit, att han skulle lämna denna värld och gå till Fadern. Han hade älskat sina egna här i världen, och han älskade dem in i det sista.",
+      "html": "Det var strax före påskhögtiden. <strong>Jesus</strong> visste att hans stund hade kommit, att han skulle lämna denna värld och gå till Fadern. Han hade älskat sina egna här i världen, och han älskade dem in i det sista."
+    },
+    "52": {
+      "reference": "Johannesevangeliet 15:5",
+      "text": "Jag är vinstocken, ni är grenarna. Om någon förblir i mig och jag i honom, så bär han rik frukt. Utan mig kan ni ingenting göra."
+    },
+    "53": {
+      "reference": "Hebreerbrevet 4:12",
+      "text": "Guds ord är levande och verksamt. Det är skarpare än något tveeggat svärd och genomtränger tills det skiljer själ och ande, led och märg, och det dömer över hjärtats uppsåt och tankar.",
+      "html": "Guds ord är levande och verksamt. Det är skarpare än något tveeggat svärd och genomtränger tills det skiljer själ och <strong>ande</strong>, led och märg, och det dömer över hjärtats uppsåt och tankar."
+    },
+    "54": {
+      "reference": "Johannesevangeliet 8:32",
+      "text": "Ni ska lära känna sanningen, och sanningen ska göra er fria.\""
+    },
+    "55": {
+      "reference": "Mika 6:8",
+      "text": "Han har sagt dig, du människa, vad som är gott. Vad begär Herren av dig annat än att du gör det rätta, älskar barmhärtighet och vandrar i ödmjukhet med din Gud?",
+      "html": "Han har sagt dig, du människa, vad som är gott. Vad begär <strong>Herren</strong> av dig annat än att du gör det rätta, älskar <strong>barmhärtighet</strong> och vandrar i ödmjukhet med din Gud?"
+    },
+    "56": {
+      "reference": "Johannesevangeliet 4:23",
+      "text": "Men det kommer en tid, och den är redan här, när sanna tillbedjare ska tillbe Fadern i ande och sanning. Sådana tillbedjare vill Fadern ha.",
+      "html": "Men det kommer en tid, och den är redan här, när sanna tillbedjare ska tillbe Fadern i <strong>ande</strong> och <strong>sanning</strong>. Sådana tillbedjare vill Fadern ha."
+    },
+    "57": {
+      "reference": "Filipperbrevet 1:6",
+      "text": "Och jag är övertygad om att han som har börjat ett gott verk i er också ska fullborda det till Kristi Jesu dag."
+    },
+    "58": {
+      "reference": "Romarbrevet 8:28",
+      "text": "Vi vet att allt samverkar till det bästa för dem som älskar Gud, som är kallade efter hans beslut.",
+      "html": "Vi vet att allt samverkar till det bästa för dem som älskar <strong>Gud</strong>, som är kallade efter hans beslut."
+    },
+    "59": {
+      "reference": "Johannesevangeliet 1:7",
+      "text": "Han kom som ett vittne för att vittna om ljuset, för att alla skulle komma till tro genom honom.",
+      "html": "Han kom som ett vittne för att vittna om ljuset, för att alla skulle komma till <strong>tro</strong> genom honom."
+    },
+    "60": {
+      "reference": "Första Moseboken 1:3",
+      "text": "Gud sade: ”Varde ljus!” Och det blev ljus.",
+      "html": "<strong>Gud</strong> sade: ”Varde <strong>ljus</strong>!” Och det blev ljus."
+    },
+    "61": {
+      "reference": "Andra Korintierbrevet 5:17",
+      "text": "Om någon är i Kristus är han alltså en ny skapelse. Det gamla är förbi, något nytt har kommit.",
+      "html": "Om någon är i <strong>Kristus</strong> är han alltså en ny skapelse. Det gamla är förbi, något nytt har kommit."
+    },
+    "62": {
+      "reference": "Hebreerbrevet 12:1",
+      "text": "När vi nu har en så stor sky av vittnen omkring oss, låt oss då lägga bort allt som tynger och särskilt synden som snärjer oss så hårt, och löpa uthålligt i det lopp vi har framför oss."
+    },
+    "63": {
+      "reference": "Johannesevangeliet 10:11",
+      "text": "Jag är den gode herden. Den gode herden ger sitt liv för fåren.",
+      "html": "Jag är den gode herden. Den gode herden ger sitt <strong>liv</strong> för fåren."
+    },
+    "64": {
+      "reference": "Brevet till Titus 2:11",
+      "text": "Guds nåd har uppenbarats till frälsning för alla människor.",
+      "html": "Guds <strong>nåd</strong> har uppenbarats till <strong>frälsning</strong> för alla människor."
+    },
+    "65": {
+      "reference": "Johannesevangeliet 1:14",
+      "text": "Och Ordet blev kött och bodde bland oss, och vi såg hans härlighet, den härlighet som den Enfödde har från Fadern. Och han var full av nåd och sanning.",
+      "html": "Och Ordet blev kött och bodde bland oss, och vi såg hans <strong>härlighet</strong>, den <strong>härlighet</strong> som den Enfödde har från Fadern. Och han var full av nåd och sanning."
+    },
+    "66": {
+      "reference": "Matteusevangeliet 5:14",
+      "text": "Ni är världens ljus. En stad som ligger på ett berg kan inte döljas.",
+      "html": "Ni är världens <strong>ljus</strong>. En stad som ligger på ett berg kan inte döljas."
+    },
+    "67": {
+      "reference": "Johannesevangeliet 10:10",
+      "text": "Tjuven kommer bara för att stjäla, slakta och döda. Jag har kommit för att de ska ha liv, och liv i överflöd.",
+      "html": "Tjuven kommer bara för att stjäla, slakta och döda. Jag har kommit för att de ska ha <strong>liv</strong>, och <strong>liv</strong> i överflöd."
+    },
+    "68": {
+      "reference": "Romarbrevet 8:29",
+      "text": "Dem som han i förväg har känt som sina har han också förutbestämt till att formas efter hans Sons bild, så att Sonen blir den förstfödde bland många bröder."
+    },
+    "69": {
+      "reference": "Romarbrevet 6:23",
+      "text": "Syndens lön är döden, men Guds gåva är evigt liv i Kristus Jesus, vår Herre.",
+      "html": "Syndens lön är döden, men Guds gåva är evigt <strong>liv</strong> i <strong>Kristus</strong> Jesus, vår Herre."
+    },
+    "70": {
+      "reference": "Första Johannesbrevet 1:9",
+      "text": "Om vi bekänner våra synder, är han trofast och rättfärdig så att han förlåter oss våra synder och renar oss från all orättfärdighet."
+    },
+    "71": {
+      "reference": "Romarbrevet 12:1",
+      "text": "Därför uppmanar jag er, bröder, vid Guds barmhärtighet, att frambära era kroppar som ett levande och heligt offer som behagar Gud – er andliga gudstjänst.",
+      "html": "Därför uppmanar jag er, bröder, vid Guds <em>barmhärtighet</em>, att frambära era kroppar som ett levande och heligt offer som behagar <em>Gud</em> – er andliga gudstjänst."
+    },
+    "72": {
+      "reference": "Kolosserbrevet 1:16",
+      "text": "för i honom skapades allt i himlen och på jorden: synligt och osynligt, tronfurstar och herradömen, härskare och makter – allt är skapat genom honom och till honom."
+    },
+    "73": {
+      "reference": "Johannesevangeliet 8:12",
+      "text": "Jesus talade till dem igen och sade: \"Jag är världens ljus. Den som följer mig ska inte vandra i mörkret utan ha livets ljus.\"",
+      "html": "<em>Jesus</em> talade till dem igen och sade: \"Jag är världens <em>ljus</em>. Den som följer mig ska inte vandra i mörkret utan ha livets ljus.\""
+    },
+    "74": {
+      "reference": "Romarbrevet 8:14",
+      "text": "Alla som drivs av Guds Ande är Guds barn.",
+      "html": "Alla som drivs av Guds <strong>Ande</strong> är Guds barn."
+    },
+    "75": {
+      "reference": "Romarbrevet 8:31",
+      "text": "Vad ska vi nu säga om detta? Om Gud är för oss, vem kan då vara emot oss?",
+      "html": "Vad ska vi nu säga om detta? Om <strong>Gud</strong> är för oss, vem kan då vara emot oss?"
+    },
+    "76": {
+      "reference": "Johannesevangeliet 15:1",
+      "text": "Jag är den sanna vinstocken, och min Far är vinodlaren."
+    },
+    "77": {
+      "reference": "Jakobs brev 5:16",
+      "text": "Bekänn därför era synder för varandra och be för varandra så att ni blir helade. Den rättfärdiges bön har stor kraft och verkan.",
+      "html": "Bekänn därför era synder för varandra och be för varandra så att ni blir helade. Den rättfärdiges bön har stor <strong>kraft</strong> och verkan."
+    },
+    "78": {
+      "reference": "Första Korintierbrevet 15:3",
+      "text": "Jag förde vidare till er det allra viktigaste, vad jag själv har tagit emot: att Kristus dog för våra synder enligt Skrifterna,",
+      "html": "Jag förde vidare till er det allra viktigaste, vad jag själv har tagit emot: att <strong>Kristus</strong> dog för våra synder enligt Skrifterna,"
+    },
+    "79": {
+      "reference": "Första Petrusbrevet 2:9",
+      "text": "Men ni är ett utvalt släkte, ett kungligt prästerskap, ett heligt folk, ett Guds eget folk för att förkunna hans härliga gärningar, han som har kallat er från mörkret till sitt underbara ljus.",
+      "html": "Men ni är ett utvalt släkte, ett kungligt prästerskap, ett heligt folk, ett Guds eget folk för att förkunna hans härliga gärningar, han som har kallat er från mörkret till sitt underbara <strong>ljus</strong>."
+    },
+    "80": {
+      "reference": "Matteusevangeliet 28:19",
+      "text": "Gå därför ut och gör alla folk till lärjungar! Döp dem i Faderns och Sonens och den helige Andes namn"
+    },
+    "81": {
+      "reference": "Psaltaren 119:105",
+      "text": "Ditt ord är mina fötters lykta och ett ljus på min stig.",
+      "html": "Ditt ord är mina fötters lykta och ett <strong>ljus</strong> på min stig."
+    },
+    "82": {
+      "reference": "Johannesevangeliet 14:26",
+      "text": "Men Hjälparen, den helige Ande som Fadern ska sända i mitt namn, han ska lära er allt och påminna er om allt som jag sagt er.",
+      "html": "Men Hjälparen, den helige <strong>Ande</strong> som Fadern ska sända i mitt namn, han ska lära er allt och påminna er om allt som jag sagt er."
+    },
+    "83": {
+      "reference": "Efesierbrevet 6:10",
+      "text": "Till sist, bli starka i Herren och i hans väldiga kraft.",
+      "html": "Till sist, bli starka i <strong>Herren</strong> och i hans väldiga <strong>kraft</strong>."
+    },
+    "84": {
+      "reference": "Johannesevangeliet 17:17",
+      "text": "Helga dem i sanningen: ditt ord är sanning.",
+      "html": "Helga dem i sanningen: ditt ord är <strong>sanning</strong>."
+    },
+    "85": {
+      "reference": "Uppenbarelseboken 3:20",
+      "text": "Se, jag står vid dörren och knackar. Om någon hör min röst och öppnar dörren, ska jag gå in till honom och hålla måltid med honom och han med mig."
+    },
+    "86": {
+      "reference": "Kolosserbrevet 3:1",
+      "text": "Om ni nu har uppstått med Kristus, sök då det som är där ovan, där Kristus sitter på Guds högra sida.",
+      "html": "Om ni nu har uppstått med <strong>Kristus</strong>, sök då det som är där ovan, där <strong>Kristus</strong> sitter på Guds högra sida."
+    },
+    "87": {
+      "reference": "Johannesevangeliet 1:5",
+      "text": "Och ljuset lyser i mörkret, och mörkret har inte övervunnit det."
+    },
+    "88": {
+      "reference": "Första Petrusbrevet 2:24",
+      "text": "Han bar våra synder i sin kropp upp på korsets trä, för att vi skulle dö bort från synderna och leva för rättfärdigheten. Genom hans sår är ni helade."
+    },
+    "89": {
+      "reference": "Första Moseboken 2:7",
+      "text": "Och Herren Gud formade människan av jord från marken och blåste in livsande i hennes näsa. Så blev människan en levande varelse.",
+      "html": "Och <strong>Herren</strong> <strong>Gud</strong> formade människan av jord från marken och blåste in livsande i hennes näsa. Så blev människan en levande varelse."
+    },
+    "90": {
+      "reference": "Första Moseboken 1:1",
+      "text": "I begynnelsen skapade Gud himmel och jord.",
+      "html": "I begynnelsen skapade <em>Gud</em> himmel och jord."
+    },
+    "91": {
+      "reference": "Kolosserbrevet 3:16",
+      "text": "Låt Kristi ord rikligt bo hos er med all sin vishet. Undervisa och förmana varandra med psalmer, hymner och andliga sånger och sjung till Gud med tacksamhet i era hjärtan.",
+      "html": "Låt Kristi ord rikligt bo hos er med all sin <strong>vishet</strong>. Undervisa och förmana varandra med psalmer, hymner och andliga sånger och sjung till <strong>Gud</strong> med tacksamhet i era hjärtan."
+    },
+    "92": {
+      "reference": "Filipperbrevet 4:6",
+      "text": "Bekymra er inte för något, utan låt Gud få veta alla era önskningar genom bön och åkallan med tacksägelse.",
+      "html": "Bekymra er inte för något, utan låt <strong>Gud</strong> få veta alla era önskningar genom bön och åkallan med tacksägelse."
+    },
+    "93": {
+      "reference": "Johannesevangeliet 14:15",
+      "text": "Om ni älskar mig håller ni fast vid mina bud."
+    },
+    "94": {
+      "reference": "Matteusevangeliet 23:31",
+      "text": "Så vittnar ni om er själva att ni är söner till dem som mördade profeterna."
+    },
+    "95": {
+      "reference": "Johannesevangeliet 14:2",
+      "text": "I min Fars hus finns många rum. Om det inte vore så, skulle jag då ha sagt er att jag går bort för att bereda plats för er?"
+    },
+    "96": {
+      "reference": "Första Petrusbrevet 3:15",
+      "text": "Herren Kristus ska ni hålla helig i era hjärtan. Var ständigt beredda att svara var och en som ber er förklara det hopp ni har.",
+      "html": "<strong>Herren</strong> <strong>Kristus</strong> ska ni hålla helig i era hjärtan. Var ständigt beredda att svara var och en som ber er förklara det hopp ni har."
+    },
+    "97": {
+      "reference": "Brevet till Titus 3:5",
+      "text": "frälste han oss, inte för rättfärdiga gärningar som vi hade gjort utan på grund av sin barmhärtighet. Han frälste oss genom ett bad till ny födelse och förnyelse i den helige Ande,",
+      "html": "frälste han oss, inte för rättfärdiga gärningar som vi hade gjort utan på grund av sin <strong>barmhärtighet</strong>. Han frälste oss genom ett bad till ny födelse och förnyelse i den helige <strong>Ande</strong>,"
+    },
+    "98": {
+      "reference": "Apostlagärningarna 2:4",
+      "text": "Alla uppfylldes av den helige Ande och började tala främmande språk, allteftersom Anden ingav dem att tala.",
+      "html": "Alla uppfylldes av den helige <strong>Ande</strong> och började tala främmande språk, allteftersom Anden ingav dem att tala."
+    },
+    "99": {
+      "reference": "Lukasevangeliet 11:1",
+      "text": "En gång var Jesus på en plats och bad. När han hade slutat, sade en av hans lärjungar till honom: \"Herre, lär oss att be, liksom Johannes lärde sina lärjungar.\"",
+      "html": "En gång var <strong>Jesus</strong> på en plats och bad. När han hade slutat, sade en av hans lärjungar till honom: \"<strong>Herre</strong>, lär oss att be, liksom Johannes lärde sina lärjungar.\""
+    },
+    "100": {
+      "reference": "Efesierbrevet 4:11",
+      "text": "Och han gav några till apostlar, andra till profeter, andra till evangelister och andra till herdar och lärare,"
+    },
+    "101": {
+      "reference": "Johannesevangeliet 13:34",
+      "text": "Ett nytt bud ger jag er: att ni ska älska varandra. Så som jag har älskat er ska också ni älska varandra."
+    },
+    "102": {
+      "reference": "Första Petrusbrevet 3:18",
+      "text": "Så led också Kristus en gång för era synder. Rättfärdig led han i orättfärdigas ställe för att föra er till Gud. Han blev dödad till kroppen men levandegjord genom Anden.",
+      "html": "Så led också <strong>Kristus</strong> en gång för era synder. Rättfärdig led han i orättfärdigas ställe för att föra er till <strong>Gud</strong>. Han blev dödad till kroppen men levandegjord genom Anden."
+    },
+    "103": {
+      "reference": "Apostlagärningarna 4:12",
+      "text": "Hos ingen annan finns frälsningen, och under himlen finns inget annat namn som människor fått genom vilket vi blir frälsta.\""
+    },
+    "104": {
+      "reference": "Andra Petrusbrevet 1:21",
+      "text": "Ingen profetia har burits fram genom någon människas vilja, utan ledda av den helige Ande har människor talat vad de fått från Gud.",
+      "html": "Ingen profetia har burits fram genom någon människas vilja, utan ledda av den helige <strong>Ande</strong> har människor talat vad de fått från <strong>Gud</strong>."
+    },
+    "105": {
+      "reference": "Johannesevangeliet 14:1",
+      "text": "Låt inte era hjärtan oroas. Tro på Gud och tro på mig.",
+      "html": "Låt inte era hjärtan oroas. <strong>Tro</strong> på <strong>Gud</strong> och tro på mig."
+    },
+    "106": {
+      "reference": "Brevet till Titus 2:13",
+      "text": "medan vi väntar på det saliga hoppet: att vår store Gud och Frälsare Jesus Kristus ska träda fram i härlighet.",
+      "html": "medan vi väntar på det saliga hoppet: att vår store <em>Gud</em> och Frälsare <em>Jesus</em> Kristus ska träda fram i härlighet."
+    },
+    "107": {
+      "reference": "Galaterbrevet 5:22-23",
+      "text": "Andens frukt däremot är kärlek, glädje, frid, tålamod, vänlighet, godhet, trohet, mildhet, självbehärskning. Sådant är lagen inte emot.",
+      "html": "Andens frukt däremot är <em>kärlek</em>, <em>glädje</em>, frid, tålamod, vänlighet, godhet, trohet, mildhet, självbehärskning. Sådant är lagen inte emot."
+    },
+    "108": {
+      "reference": "Romarbrevet 10:13",
+      "text": "Var och en som åkallar Herrens namn ska bli frälst."
+    },
+    "109": {
+      "reference": "Romarbrevet 6:4",
+      "text": "Vi är begravda med honom genom dopet till döden för att leva det nya livet, liksom Kristus är uppväckt från de döda genom Faderns härlighet.",
+      "html": "Vi är begravda med honom genom dopet till döden för att leva det nya livet, liksom <strong>Kristus</strong> är uppväckt från de döda genom Faderns <strong>härlighet</strong>."
+    },
+    "110": {
+      "reference": "Johannesevangeliet 16:13",
+      "text": "Men när han kommer, sanningens Ande, då ska han leda er in i hela sanningen. Han ska inte tala av sig själv utan bara tala det han hör, och han ska förkunna för er vad som kommer att ske.",
+      "html": "Men när han kommer, sanningens <strong>Ande</strong>, då ska han leda er in i hela sanningen. Han ska inte tala av sig själv utan bara tala det han hör, och han ska förkunna för er vad som kommer att ske."
+    },
+    "111": {
+      "reference": "Romarbrevet 13:1",
+      "text": "Varje människa ska underordna sig den överhet hon har över sig. Det finns ingen överhet som inte är av Gud, och den som finns är tillsatt av honom.",
+      "html": "Varje människa ska underordna sig den överhet hon har över sig. Det finns ingen överhet som inte är av <strong>Gud</strong>, och den som finns är tillsatt av honom."
+    },
+    "112": {
+      "reference": "Galaterbrevet 5:1",
+      "text": "Till denna frihet har Kristus gjort oss fria. Stå därför fasta och låt er inte tvingas in under slavoket igen.",
+      "html": "Till denna frihet har <strong>Kristus</strong> gjort oss fria. Stå därför fasta och låt er inte tvingas in under slavoket igen."
+    },
+    "113": {
+      "reference": "Kolosserbrevet 3:12",
+      "text": "Klä er därför som Guds utvalda, heliga och älskade, i innerlig barmhärtighet, godhet, ödmjukhet, mildhet och tålamod.",
+      "html": "Klä er därför som Guds utvalda, heliga och älskade, i innerlig <strong>barmhärtighet</strong>, godhet, ödmjukhet, mildhet och tålamod."
+    },
+    "114": {
+      "reference": "Apostlagärningarna 2:38",
+      "text": "Petrus svarade dem: \"Omvänd er och låt er alla döpas i Jesu Kristi namn, så att era synder blir förlåtna. Då får ni den helige Ande som gåva.",
+      "html": "Petrus svarade dem: \"Omvänd er och låt er alla döpas i Jesu Kristi namn, så att era synder blir förlåtna. Då får ni den helige <strong>Ande</strong> som gåva."
+    },
+    "115": {
+      "reference": "Johannesevangeliet 8:31",
+      "text": "Jesus sade till de judar som hade kommit till tro på honom: \"Om ni förblir i mitt ord är ni verkligen mina lärjungar.",
+      "html": "<strong>Jesus</strong> sade till de judar som hade kommit till <strong>tro</strong> på honom: \"Om ni förblir i mitt ord är ni verkligen mina lärjungar."
+    },
+    "116": {
+      "reference": "Galaterbrevet 5:14",
+      "text": "Hela lagen uppfylls i ett enda budord: Du ska älska din nästa som dig själv."
+    },
+    "117": {
+      "reference": "Romarbrevet 5:8",
+      "text": "Men Gud bevisar sin kärlek till oss genom att Kristus dog för oss medan vi ännu var syndare.",
+      "html": "Men <em>Gud</em> bevisar sin <em>kärlek</em> till oss genom att Kristus dog för oss medan vi ännu var syndare."
+    },
+    "118": {
+      "reference": "Matteusevangeliet 7:7",
+      "text": "Be, och ni ska få. Sök, och ni ska finna. Bulta, och dörren ska öppnas för er."
+    },
+    "119": {
+      "reference": "Andra Timoteusbrevet 2:15",
+      "text": "Gör allt du kan för att bestå provet inför Gud, som en arbetare som inte behöver skämmas utan rätt delar sanningens ord.",
+      "html": "Gör allt du kan för att bestå provet inför <strong>Gud</strong>, som en arbetare som inte behöver skämmas utan rätt delar sanningens ord."
+    },
+    "120": {
+      "reference": "Galaterbrevet 3:26",
+      "text": "Alla är ni Guds barn genom tron på Kristus Jesus.",
+      "html": "Alla är ni Guds barn genom tron på <strong>Kristus</strong> <strong>Jesus</strong>."
+    },
+    "121": {
+      "reference": "Första Moseboken 1:11",
+      "text": "Gud sade: ”Jorden ska frambringa grönska, fröbärande örter och fruktträd, som bär frukt med frö efter sina slag på jorden.” Och det blev så.",
+      "html": "<strong>Gud</strong> sade: ”Jorden ska frambringa grönska, fröbärande örter och fruktträd, som bär frukt med frö efter sina slag på jorden.” Och det blev så."
+    },
+    "122": {
+      "reference": "Första Timoteusbrevet 2:5",
+      "text": "Gud är en, och en är medlare mellan Gud och människor: människan Kristus Jesus,",
+      "html": "<strong>Gud</strong> är en, och en är medlare mellan <strong>Gud</strong> och människor: människan Kristus Jesus,"
+    },
+    "123": {
+      "reference": "Matteusevangeliet 5:7",
+      "text": "Saliga är de barmhärtiga, för de ska få barmhärtighet.",
+      "html": "Saliga är de barmhärtiga, för de ska få <em>barmhärtighet</em>."
+    },
+    "124": {
+      "reference": "Matteusevangeliet 5:16",
+      "text": "På samma sätt ska ert ljus lysa för människorna, så att de ser era goda gärningar och prisar er Far i himlen.",
+      "html": "På samma sätt ska ert <em>ljus</em> lysa för människorna, så att de ser era goda gärningar och prisar er Far i himlen."
+    },
+    "125": {
+      "reference": "Johannesevangeliet 20:19",
+      "text": "På kvällen samma dag, den första veckodagen, var lärjungarna samlade bakom låsta dörrar av rädsla för judarna. Då kom Jesus och stod mitt ibland dem och sade: \"Frid vare med er!\"",
+      "html": "På kvällen samma dag, den första veckodagen, var lärjungarna samlade bakom låsta dörrar av rädsla för judarna. Då kom <em>Jesus</em> och stod mitt ibland dem och sade: \"<em>Frid</em> vare med er!\""
+    },
+    "126": {
+      "reference": "Johannesevangeliet 14:23",
+      "text": "Jesus svarade: \"Om någon älskar mig, håller han fast vid mitt ord. Och min Far ska älska honom, och vi ska komma till honom och ta vår boning hos honom.",
+      "html": "<em>Jesus</em> svarade: \"Om någon älskar mig, håller han fast vid mitt ord. Och min Far ska älska honom, och vi ska komma till honom och ta vår boning hos honom."
+    },
+    "127": {
+      "reference": "Johannesevangeliet 10:27",
+      "text": "Mina får lyssnar till min röst, och jag känner dem, och de följer mig."
+    },
+    "128": {
+      "reference": "Andra Petrusbrevet 3:9",
+      "text": "Herren dröjer inte med att uppfylla sitt löfte, så som en del menar. Nej, han har tålamod med er, eftersom han inte vill att någon ska gå förlorad utan att alla ska få tid att omvända sig.",
+      "html": "<strong>Herren</strong> dröjer inte med att uppfylla sitt löfte, så som en del menar. Nej, han har tålamod med er, eftersom han inte vill att någon ska gå förlorad utan att alla ska få tid att omvända sig."
+    },
+    "129": {
+      "reference": "Johannesevangeliet 1:29",
+      "text": "Nästa dag såg han Jesus komma, och han sade: \"Se Guds Lamm som tar bort världens synd!",
+      "html": "Nästa dag såg han <strong>Jesus</strong> komma, och han sade: \"Se Guds Lamm som tar bort världens synd!"
+    },
+    "130": {
+      "reference": "Första Johannesbrevet 1:7",
+      "text": "Men om vi vandrar i ljuset, liksom han är i ljuset, då har vi gemenskap med varandra och Jesu, hans Sons, blod renar oss från all synd."
+    },
+    "131": {
+      "reference": "Johannesevangeliet 17:3",
+      "text": "Och detta är det eviga livet: att de känner dig, den ende sanne Guden, och den som du har sänt, Jesus Kristus.",
+      "html": "Och detta är det eviga livet: att de känner dig, den ende sanne Guden, och den som du har sänt, <strong>Jesus</strong> <strong>Kristus</strong>."
+    },
+    "132": {
+      "reference": "Lukasevangeliet 18:1",
+      "text": "Jesus berättade för dem en liknelse för att visa att de alltid ska be utan att tröttna:",
+      "html": "<strong>Jesus</strong> berättade för dem en liknelse för att visa att de alltid ska be utan att tröttna:"
+    },
+    "133": {
+      "reference": "Hebreerbrevet 13:8",
+      "text": "Jesus Kristus är densamme i går och i dag och i evighet.",
+      "html": "<strong>Jesus</strong> <strong>Kristus</strong> är densamme i går och i dag och i evighet."
+    },
+    "134": {
+      "reference": "Matteusevangeliet 22:37",
+      "text": "Han svarade: \"Du ska älska Herren din Gud av hela ditt hjärta och av hela din själ och av hela ditt förstånd.",
+      "html": "Han svarade: \"Du ska älska <em>Herren</em> din <em>Gud</em> av hela ditt hjärta och av hela din själ och av hela ditt förstånd."
+    },
+    "135": {
+      "reference": "Andra Korintierbrevet 5:21",
+      "text": "Han som inte visste av synd, honom gjorde Gud till synd i vårt ställe, för att vi i honom skulle bli rättfärdiga inför Gud.",
+      "html": "Han som inte visste av synd, honom gjorde <strong>Gud</strong> till synd i vårt ställe, för att vi i honom skulle bli rättfärdiga inför <strong>Gud</strong>."
+    },
+    "136": {
+      "reference": "Lukasevangeliet 9:23",
+      "text": "Sedan sade han till alla: \"Om någon vill följa mig, ska han förneka sig själv och varje dag ta sitt kors och följa mig."
+    },
+    "137": {
+      "reference": "Johannesevangeliet 14:27",
+      "text": "Frid lämnar jag åt er. Min frid ger jag er. Jag ger er inte det som världen ger. Låt inte era hjärtan oroas och tappa inte modet.",
+      "html": "<strong>Frid</strong> lämnar jag åt er. Min <strong>frid</strong> ger jag er. Jag ger er inte det som världen ger. Låt inte era hjärtan oroas och tappa inte modet."
+    },
+    "138": {
+      "reference": "Romarbrevet 8:26",
+      "text": "Så hjälper också Anden oss i vår svaghet. Vi vet inte vad vi borde be om, men Anden själv vädjar för oss med suckar utan ord."
+    },
+    "139": {
+      "reference": "Johannesevangeliet 15:26",
+      "text": "Men när Hjälparen kommer som jag ska sända er från Fadern, sanningens Ande som utgår från Fadern, då ska han vittna om mig.",
+      "html": "Men när Hjälparen kommer som jag ska sända er från Fadern, sanningens <strong>Ande</strong> som utgår från Fadern, då ska han vittna om mig."
+    },
+    "140": {
+      "reference": "Johannesevangeliet 8:58",
+      "text": "Jesus svarade: \"Jag säger er sanningen: Jag Är, innan Abraham fanns.\"",
+      "html": "<strong>Jesus</strong> svarade: \"Jag säger er sanningen: Jag Är, innan Abraham fanns.\""
+    },
+    "141": {
+      "reference": "Hebreerbrevet 13:5",
+      "text": "Lev inte för pengar, utan nöj er med vad ni har. Gud har själv sagt: Jag ska aldrig lämna dig eller överge dig.",
+      "html": "Lev inte för pengar, utan nöj er med vad ni har. <strong>Gud</strong> har själv sagt: Jag ska aldrig lämna dig eller överge dig."
+    },
+    "142": {
+      "reference": "Kolosserbrevet 1:15",
+      "text": "Han är den osynlige Gudens avbild, förstfödd före allt skapat,"
+    },
+    "143": {
+      "reference": "Efesierbrevet 2:10",
+      "text": "Hans verk är vi, skapade i Kristus Jesus till goda gärningar som Gud har förberett för att vi ska vandra i dem.",
+      "html": "Hans verk är vi, skapade i <strong>Kristus</strong> <strong>Jesus</strong> till goda gärningar som Gud har förberett för att vi ska vandra i dem."
+    },
+    "144": {
+      "reference": "Efesierbrevet 2:1",
+      "text": "Också er har Gud gjort levande, ni som var döda genom era överträdelser och synder.",
+      "html": "Också er har <strong>Gud</strong> gjort levande, ni som var döda genom era överträdelser och synder."
+    },
+    "145": {
+      "reference": "Johannesevangeliet 1:1",
+      "text": "I begynnelsen var Ordet, och Ordet var hos Gud, och Ordet var Gud.",
+      "html": "I begynnelsen var Ordet, och Ordet var hos <strong>Gud</strong>, och Ordet var <strong>Gud</strong>."
+    },
+    "146": {
+      "reference": "Ordspråksboken 3:5",
+      "text": "Förtrösta på Herren av hela ditt hjärta, förlita dig inte på ditt förstånd.",
+      "html": "Förtrösta på <em>Herren</em> av hela ditt <em>hjärta</em>, förlita dig inte på ditt förstånd."
+    },
+    "147": {
+      "reference": "Johannesevangeliet 6:37",
+      "text": "Alla som Fadern ger mig kommer till mig, och den som kommer till mig ska jag aldrig visa bort."
+    },
+    "148": {
+      "reference": "Andra Moseboken 3:14",
+      "text": "Gud sade till Mose: ”Jag är den Jag Är.” Och han fortsatte: ”Så ska du säga till Israels barn: Jag Är har sänt mig till er.”",
+      "html": "<strong>Gud</strong> sade till Mose: ”Jag är den Jag Är.” Och han fortsatte: ”Så ska du säga till Israels barn: Jag Är har sänt mig till er.”"
+    },
+    "149": {
+      "reference": "Andra Korintierbrevet 1:2",
+      "text": "Nåd vare med er och frid från Gud vår Far och Herren Jesus Kristus.",
+      "html": "<strong>Nåd</strong> vare med er och <strong>frid</strong> från Gud vår Far och Herren Jesus Kristus."
+    },
+    "150": {
+      "reference": "Joel 2:28",
+      "text": "Och det ska ske därefter att jag utgjuter min Ande över allt kött. Era söner och era döttrar ska profetera, era gamla ska ha drömmar och era unga ska se syner.",
+      "html": "Och det ska ske därefter att jag utgjuter min <strong>Ande</strong> över allt kött. Era söner och era döttrar ska profetera, era gamla ska ha drömmar och era unga ska se syner."
+    },
+    "151": {
+      "reference": "Johannesevangeliet 5:28",
+      "text": "Var inte förvånade över detta. Det kommer en tid när alla som ligger i gravarna ska höra hans röst"
+    },
+    "152": {
+      "reference": "Filipperbrevet 4:13",
+      "text": "Allt förmår jag i honom som ger mig kraft.",
+      "html": "Allt förmår jag i honom som ger mig <strong>kraft</strong>."
+    },
+    "153": {
+      "reference": "Matteusevangeliet 7:1",
+      "text": "Döm inte, så blir ni inte dömda."
+    },
+    "154": {
+      "reference": "Johannesevangeliet 14:16",
+      "text": "Och jag ska be Fadern, och han ska ge er en annan Hjälpare som ska vara hos er för alltid:"
+    },
+    "155": {
+      "reference": "Efesierbrevet 1:3",
+      "text": "Välsignad är vår Herre Jesu Kristi Gud och Far, som i Kristus har välsignat oss med all andlig välsignelse i himlen!",
+      "html": "Välsignad är vår <em>Herre</em> Jesu Kristi <em>Gud</em> och Far, som i Kristus har välsignat oss med all andlig välsignelse i himlen!"
+    },
+    "156": {
+      "reference": "Galaterbrevet 3:28",
+      "text": "Här är inte jude eller grek, slav eller fri, man och kvinna. Alla är ni ett i Kristus Jesus.",
+      "html": "Här är inte jude eller grek, slav eller fri, man och kvinna. Alla är ni ett i <strong>Kristus</strong> <strong>Jesus</strong>."
+    },
+    "157": {
+      "reference": "Jakobs brev 1:22",
+      "text": "Var ordets görare, inte bara dess hörare, annars bedrar ni er själva."
+    },
+    "158": {
+      "reference": "Johannesevangeliet 6:44",
+      "text": "Ingen kan komma till mig om inte Fadern som har sänt mig drar honom, och jag ska låta honom uppstå på den yttersta dagen."
+    },
+    "159": {
+      "reference": "Johannesevangeliet 3:2",
+      "text": "Han kom till Jesus en natt och sade: \"Rabbi, vi vet att du är en lärare som kommer från Gud. Ingen kan göra de tecken som du gör om inte Gud är med honom.\"",
+      "html": "Han kom till <strong>Jesus</strong> en natt och sade: \"Rabbi, vi vet att du är en lärare som kommer från <strong>Gud</strong>. Ingen kan göra de tecken som du gör om inte Gud är med honom.\""
+    },
+    "160": {
+      "reference": "Apostlagärningarna 3:19",
+      "text": "Ångra er därför och vänd om, så att era synder blir utplånade"
+    },
+    "161": {
+      "reference": "Jeremia 29:11",
+      "text": "Jag vet vilka tankar jag har för er, säger Herren, nämligen fridens tankar och inte ofärdens för att ge er en framtid och ett hopp.",
+      "html": "Jag vet vilka tankar jag har för er, säger <em>Herren</em>, nämligen fridens tankar och inte ofärdens för att ge er en framtid och ett <em>hopp</em>."
+    },
+    "162": {
+      "reference": "Johannesevangeliet 3:8",
+      "text": "Vinden blåser vart den vill, och du hör dess sus, men du vet inte varifrån den kommer eller vart den är på väg. Så är det med var och en som är född av Anden.\""
+    },
+    "163": {
+      "reference": "Första Johannesbrevet 2:1",
+      "text": "Mina barn, detta skriver jag till er för att ni inte ska synda. Men om någon syndar, har vi en som för vår talan inför Fadern: Jesus Kristus, den rättfärdige.",
+      "html": "Mina barn, detta skriver jag till er för att ni inte ska synda. Men om någon syndar, har vi en som för vår talan inför Fadern: <strong>Jesus</strong> <strong>Kristus</strong>, den rättfärdige."
+    },
+    "164": {
+      "reference": "Johannesevangeliet 11:25",
+      "text": "Jesus sade: \"Jag är uppståndelsen och livet. Den som tror på mig ska leva om han än dör,",
+      "html": "<strong>Jesus</strong> sade: \"Jag är uppståndelsen och livet. Den som tror på mig ska leva om han än dör,"
+    },
+    "165": {
+      "reference": "Apostlagärningarna 17:30",
+      "text": "Gud har länge haft överseende med okunnighetens tider, men nu befaller han alla människor överallt att omvända sig.",
+      "html": "<em>Gud</em> har länge haft överseende med okunnighetens tider, men nu befaller han alla människor överallt att omvända sig."
+    },
+    "166": {
+      "reference": "Johannesevangeliet 3:17",
+      "text": "Gud har inte sänt sin Son till världen för att döma världen, utan för att världen ska bli frälst genom honom.",
+      "html": "<strong>Gud</strong> har inte sänt sin Son till världen för att döma världen, utan för att världen ska bli frälst genom honom."
+    },
+    "167": {
+      "reference": "Första Moseboken 1:27",
+      "text": "Och Gud skapade människan till sin avbild, till Guds avbild skapade han henne, till man och kvinna skapade han dem.",
+      "html": "Och <strong>Gud</strong> skapade människan till sin avbild, till Guds avbild skapade han henne, till man och kvinna skapade han dem."
+    },
+    "168": {
+      "reference": "Jakobs brev 4:7",
+      "text": "Underordna er därför Gud. Stå emot djävulen, så ska han fly från er.",
+      "html": "Underordna er därför <strong>Gud</strong>. Stå emot djävulen, så ska han fly från er."
+    },
+    "169": {
+      "reference": "Matteusevangeliet 25:31",
+      "text": "När Människosonen kommer i sin härlighet och alla änglar med honom, då ska han sätta sig på sin härlighets tron.",
+      "html": "När Människosonen kommer i sin <strong>härlighet</strong> och alla änglar med honom, då ska han sätta sig på sin härlighets tron."
+    },
+    "170": {
+      "reference": "Romarbrevet 10:17",
+      "text": "Alltså kommer tron av predikan och predikan genom Kristi ord."
+    },
+    "171": {
+      "reference": "Apostlagärningarna 10:34",
+      "text": "Då började Petrus tala: \"Nu förstår jag verkligen att Gud inte gör skillnad på människor,",
+      "html": "Då började Petrus tala: \"Nu förstår jag verkligen att <strong>Gud</strong> inte gör skillnad på människor,"
+    },
+    "172": {
+      "reference": "Apostlagärningarna 4:31",
+      "text": "När de hade bett skakades platsen där de var samlade, och de uppfylldes alla av den helige Ande och förkunnade Guds ord med frimodighet.",
+      "html": "När de hade bett skakades platsen där de var samlade, och de uppfylldes alla av den helige <strong>Ande</strong> och förkunnade Guds ord med frimodighet."
+    },
+    "173": {
+      "reference": "Romarbrevet 10:9",
+      "text": "För om du med din mun bekänner att Jesus är Herren och i ditt hjärta tror att Gud har uppväckt honom från de döda, ska du bli frälst.",
+      "html": "För om du med din mun bekänner att <strong>Jesus</strong> är <strong>Herren</strong> och i ditt hjärta tror att Gud har uppväckt honom från de döda, ska du bli frälst."
+    },
+    "174": {
+      "reference": "Jakobs brev 1:27",
+      "text": "Men att ta hand om föräldralösa barn och änkor i deras nöd och hålla sig obesmittad av världen, det är en gudstjänst som är ren och fläckfri inför Gud och Fadern.",
+      "html": "Men att ta hand om föräldralösa barn och änkor i deras nöd och hålla sig obesmittad av världen, det är en gudstjänst som är ren och fläckfri inför <strong>Gud</strong> och Fadern."
+    },
+    "175": {
+      "reference": "Johannesevangeliet 5:39",
+      "text": "Ni forskar i Skrifterna, för ni tror att ni har evigt liv i dem. Det är just de som vittnar om mig,",
+      "html": "Ni forskar i Skrifterna, för ni tror att ni har evigt <strong>liv</strong> i dem. Det är just de som vittnar om mig,"
+    },
+    "176": {
+      "reference": "Efesierbrevet 1:13",
+      "text": "I honom har också ni, när ni hörde sanningens ord, evangeliet om er frälsning, i honom har också ni, när ni kom till tro, fått den utlovade helige Ande som ett sigill.",
+      "html": "I honom har också ni, när ni hörde sanningens ord, evangeliet om er <strong>frälsning</strong>, i honom har också ni, när ni kom till <strong>tro</strong>, fått den utlovade helige Ande som ett sigill."
+    },
+    "177": {
+      "reference": "Uppenbarelseboken 21:1",
+      "text": "Och jag såg en ny himmel och en ny jord. Den första himlen och den första jorden var borta, och havet fanns inte mer."
+    },
+    "178": {
+      "reference": "Första Moseboken 1:28",
+      "text": "Och Gud välsignade dem och sade till dem: ”Var fruktsamma och föröka er, uppfyll jorden och lägg den under er. Råd över havets fiskar, himlens fåglar och alla djur som rör sig på jorden.”",
+      "html": "Och <strong>Gud</strong> välsignade dem och sade till dem: ”Var fruktsamma och föröka er, uppfyll jorden och lägg den under er. Råd över havets fiskar, himlens fåglar och alla djur som rör sig på jorden.”"
+    },
+    "179": {
+      "reference": "Andra Moseboken 20:8",
+      "text": "Tänk på sabbatsdagen så att du helgar den."
+    },
+    "180": {
+      "reference": "Efesierbrevet 5:25",
+      "text": "Ni män, älska era hustrur, så som Kristus har älskat församlingen och offrat sig för den.",
+      "html": "Ni män, älska era hustrur, så som <strong>Kristus</strong> har älskat församlingen och offrat sig för den."
+    },
+    "181": {
+      "reference": "Första Petrusbrevet 1:3",
+      "text": "Välsignad är vår Herre Jesu Kristi Gud och Far! I sin stora barmhärtighet har han genom Jesu Kristi uppståndelse från de döda fött oss på nytt till ett levande hopp,",
+      "html": "Välsignad är vår <strong>Herre</strong> Jesu Kristi <strong>Gud</strong> och Far! I sin stora barmhärtighet har han genom Jesu Kristi uppståndelse från de döda fött oss på nytt till ett levande hopp,"
+    },
+    "182": {
+      "reference": "Första Korintierbrevet 13:4",
+      "text": "Kärleken är tålig och mild. Kärleken avundas inte, den skryter inte, den är inte uppblåst."
+    },
+    "183": {
+      "reference": "Johannesevangeliet 6:35",
+      "text": "Jesus svarade: \"Jag är livets bröd. Den som kommer till mig ska aldrig hungra, och den som tror på mig ska aldrig någonsin törsta.",
+      "html": "<strong>Jesus</strong> svarade: \"Jag är livets bröd. Den som kommer till mig ska aldrig hungra, och den som tror på mig ska aldrig någonsin törsta."
+    },
+    "184": {
+      "reference": "Judas brev 1:2",
+      "text": "Barmhärtighet, frid och kärlek vare med er i allt rikare mått.",
+      "html": "<strong>Barmhärtighet</strong>, <strong>frid</strong> och kärlek vare med er i allt rikare mått."
+    },
+    "185": {
+      "reference": "Johannesevangeliet 21:25",
+      "text": "Jesus gjorde också mycket annat. Men om varje händelse skulle skrivas ner, tror jag att inte ens hela världen skulle rymma de böcker som då måste skrivas.",
+      "html": "<strong>Jesus</strong> gjorde också mycket annat. Men om varje händelse skulle skrivas ner, tror jag att inte ens hela världen skulle rymma de böcker som då måste skrivas."
+    },
+    "186": {
+      "reference": "Matteusevangeliet 6:25",
+      "text": "Därför säger jag er: Bekymra er inte för ert liv, vad ni ska äta eller dricka, eller för er kropp, vad ni ska klä er med. Är inte livet mer än maten och kroppen mer än kläderna?",
+      "html": "Därför säger jag er: Bekymra er inte för ert <strong>liv</strong>, vad ni ska äta eller dricka, eller för er kropp, vad ni ska klä er med. Är inte livet mer än maten och kroppen mer än kläderna?"
+    },
+    "187": {
+      "reference": "Romarbrevet 1:6",
+      "text": "Bland dessa är också ni, som är kallade att tillhöra Jesus Kristus.",
+      "html": "Bland dessa är också ni, som är kallade att tillhöra <strong>Jesus</strong> <strong>Kristus</strong>."
+    },
+    "188": {
+      "reference": "Jesaja 53:4",
+      "text": "Men det var våra sjukdomar han bar, våra smärtor tog han på sig, medan vi såg honom som hemsökt, slagen av Gud och pinad.",
+      "html": "Men det var våra sjukdomar han bar, våra smärtor tog han på sig, medan vi såg honom som hemsökt, slagen av <strong>Gud</strong> och pinad."
+    },
+    "189": {
+      "reference": "Efesierbrevet 1:22",
+      "text": "Allt lade han under hans fötter, och honom som är huvud över allting gav han till församlingen"
+    },
+    "190": {
+      "reference": "Första Johannesbrevet 1:1",
+      "text": "Det som var från begynnelsen, det vi har hört, det vi med egna ögon har sett, det vi har skådat och rört med våra händer, om detta vittnar vi: Livets Ord."
+    },
+    "191": {
+      "reference": "Hebreerbrevet 12:2",
+      "text": "Och låt oss ha blicken fäst på Jesus, trons upphovsman och fullkomnare. För att nå den glädje som låg framför honom uthärdade han korset, utan att bry sig om skammen, och sitter nu på högra sidan om Guds tron.",
+      "html": "Och låt oss ha blicken fäst på <strong>Jesus</strong>, trons upphovsman och fullkomnare. För att nå den <strong>glädje</strong> som låg framför honom uthärdade han korset, utan att bry sig om skammen, och sitter nu på högra sidan om Guds tron."
+    },
+    "192": {
+      "reference": "Apostlagärningarna 2:22",
+      "text": "Israeliter, hör dessa ord: Jesus från Nasaret var en man som blev erkänd av Gud inför er genom kraftgärningar, under och tecken. Genom honom gjorde Gud detta mitt ibland er, som ni själva vet.",
+      "html": "Israeliter, hör dessa ord: <strong>Jesus</strong> från Nasaret var en man som blev erkänd av <strong>Gud</strong> inför er genom kraftgärningar, under och tecken. Genom honom gjorde Gud detta mitt ibland er, som ni själva vet."
+    },
+    "193": {
+      "reference": "Romarbrevet 8:18",
+      "text": "Jag menar att den här tidens lidanden inte kan jämföras med den härlighet som ska uppenbaras och bli vår.",
+      "html": "Jag menar att den här tidens lidanden inte kan jämföras med den <em>härlighet</em> som ska uppenbaras och bli vår."
+    },
+    "194": {
+      "reference": "Apostlagärningarna 17:26",
+      "text": "Av en enda människa har han skapat alla människor och folk till att bo över hela jorden, och han har fastställt bestämda tider och gränser inom vilka de ska bo."
+    },
+    "195": {
+      "reference": "Johannesevangeliet 20:21",
+      "text": "Jesus sade än en gång till dem: \"Frid vare med er! Som Fadern har sänt mig sänder jag er.\"",
+      "html": "<strong>Jesus</strong> sade än en gång till dem: \"<strong>Frid</strong> vare med er! Som Fadern har sänt mig sänder jag er.\""
+    },
+    "196": {
+      "reference": "Matteusevangeliet 5:3",
+      "text": "\"Saliga är de som är fattiga i anden, för dem tillhör himmelriket."
+    },
+    "197": {
+      "reference": "Kolosserbrevet 1:13",
+      "text": "Han har frälst oss från mörkrets välde och fört oss in i sin älskade Sons rike.",
+      "html": "Han har frälst oss från mörkrets välde och fört oss in i sin älskade Sons <strong>rike</strong>."
+    },
+    "198": {
+      "reference": "Lukasevangeliet 7:36",
+      "text": "En av fariseerna bjöd hem Jesus på en måltid, och han gick hem till farisén och lade sig till bords.",
+      "html": "En av fariseerna bjöd hem <strong>Jesus</strong> på en måltid, och han gick hem till farisén och lade sig till bords."
+    },
+    "199": {
+      "reference": "Jesaja 6:1",
+      "text": "Året då kung Ussia dog såg jag Herren sitta på en hög och upphöjd tron, och släpet på hans mantel uppfyllde templet.",
+      "html": "Året då kung Ussia dog såg jag <strong>Herren</strong> sitta på en hög och upphöjd tron, och släpet på hans mantel uppfyllde templet."
+    },
+    "200": {
+      "reference": "Markusevangeliet 1:15",
+      "text": "Han sade: \"Tiden är inne och Guds rike är nära. Omvänd er och tro på evangeliet!\"",
+      "html": "Han sade: \"Tiden är inne och Guds <strong>rike</strong> är nära. Omvänd er och <strong>tro</strong> på evangeliet!\""
+    },
+    "201": {
+      "reference": "Efesierbrevet 5:21",
+      "text": "Underordna er varandra i vördnad för Kristus.",
+      "html": "Underordna er varandra i vördnad för <strong>Kristus</strong>."
+    },
+    "202": {
+      "reference": "Första Korintierbrevet 6:19",
+      "text": "Eller vet ni inte att er kropp är ett tempel för den helige Ande som bor i er och som ni har fått av Gud? Ni tillhör inte er själva,",
+      "html": "Eller vet ni inte att er kropp är ett tempel för den helige <strong>Ande</strong> som bor i er och som ni har fått av <strong>Gud</strong>? Ni tillhör inte er själva,"
+    },
+    "203": {
+      "reference": "Lukasevangeliet 19:10",
+      "text": "Människosonen har kommit för att söka upp och frälsa det som var förlorat.\""
+    },
+    "204": {
+      "reference": "Matteusevangeliet 28:20",
+      "text": "och lär dem att hålla allt som jag befallt er. Och se, jag är med er alla dagar till tidens slut.\""
+    },
+    "205": {
+      "reference": "Hebreerbrevet 4:14",
+      "text": "När vi nu har en stor överstepräst som har stigit upp genom himlarna, Jesus, Guds Son, låt oss då hålla fast vid vår bekännelse.",
+      "html": "När vi nu har en stor överstepräst som har stigit upp genom himlarna, <strong>Jesus</strong>, Guds Son, låt oss då hålla fast vid vår bekännelse."
+    },
+    "206": {
+      "reference": "Första Johannesbrevet 3:2",
+      "text": "Mina älskade, nu är vi Guds barn, och än är det inte uppenbarat vad vi ska bli. Men vi vet att när han uppenbaras ska vi bli lika honom, för då får vi se honom sådan han är."
+    },
+    "207": {
+      "reference": "Första Korintierbrevet 15:1",
+      "text": "Bröder, jag vill påminna er om evangeliet som jag predikade för er, som ni tog emot och som ni står fasta i."
+    },
+    "208": {
+      "reference": "Johannesevangeliet 14:12",
+      "text": "Jag säger er sanningen: Den som tror på mig ska göra de gärningar som jag gör. Och större än så ska han göra, för jag går till Fadern."
+    },
+    "209": {
+      "reference": "Johannesevangeliet 15:16",
+      "text": "Ni har inte utvalt mig, utan jag har utvalt er och bestämt er till att gå ut och bära frukt, och er frukt ska bestå. Då ska Fadern ge er vad ni än ber honom om i mitt namn."
+    },
+    "210": {
+      "reference": "Lukasevangeliet 23:34",
+      "text": "Men Jesus sade: \"Far, förlåt dem, för de vet inte vad de gör.\" Och de delade hans kläder mellan sig och kastade lott om dem.",
+      "html": "Men <strong>Jesus</strong> sade: \"Far, förlåt dem, för de vet inte vad de gör.\" Och de delade hans kläder mellan sig och kastade lott om dem."
+    },
+    "211": {
+      "reference": "Matteusevangeliet 6:24",
+      "text": "Ingen kan tjäna två herrar. Antingen kommer han att hata den ene och älska den andre, eller hålla fast vid den ene och förakta den andre. Ni kan inte tjäna både Gud och mammon.",
+      "html": "Ingen kan tjäna två herrar. Antingen kommer han att hata den ene och älska den andre, eller hålla fast vid den ene och förakta den andre. Ni kan inte tjäna både <strong>Gud</strong> och mammon."
+    },
+    "212": {
+      "reference": "Filipperbrevet 4:19",
+      "text": "Så ska min Gud efter sin rikedom på ett härligt sätt i Kristus Jesus ge er allt ni behöver.",
+      "html": "Så ska min <strong>Gud</strong> efter sin rikedom på ett härligt sätt i <strong>Kristus</strong> Jesus ge er allt ni behöver."
+    },
+    "213": {
+      "reference": "Matteusevangeliet 18:20",
+      "text": "För där två eller tre är samlade i mitt namn, där är jag mitt ibland dem.\""
+    },
+    "214": {
+      "reference": "Jakobs brev 4:6",
+      "text": "Men större är nåden som han ger. Därför heter det: Gud står emot de högmodiga men ger nåd åt de ödmjuka.",
+      "html": "Men större är nåden som han ger. Därför heter det: <strong>Gud</strong> står emot de högmodiga men ger <strong>nåd</strong> åt de ödmjuka."
+    },
+    "215": {
+      "reference": "Psaltaren 19:1",
+      "text": "För körledaren. En psalm av David."
+    },
+    "216": {
+      "reference": "Lukasevangeliet 6:27",
+      "text": "Men till er som lyssnar säger jag: Älska era fiender och gör gott mot dem som hatar er."
+    },
+    "217": {
+      "reference": "Matteusevangeliet 24:14",
+      "text": "Och detta evangelium om riket ska förkunnas i hela världen till ett vittnesbörd för alla folk. Sedan ska slutet komma."
+    },
+    "218": {
+      "reference": "Matteusevangeliet 4:4",
+      "text": "Jesus svarade: \"Det står skrivet: Människan lever inte bara av bröd, utan av varje ord som utgår från Guds mun.\"",
+      "html": "<strong>Jesus</strong> svarade: \"Det står skrivet: Människan lever inte bara av bröd, utan av varje ord som utgår från Guds mun.\""
+    },
+    "219": {
+      "reference": "Markusevangeliet 12:30",
+      "text": "Och du ska älska Herren din Gud av hela ditt hjärta, av hela din själ, av hela ditt förstånd och av hela din kraft.",
+      "html": "Och du ska älska <em>Herren</em> din <em>Gud</em> av hela ditt hjärta, av hela din själ, av hela ditt förstånd och av hela din kraft."
+    },
+    "220": {
+      "reference": "Predikaren 3:1",
+      "text": "Allt har sin tid, det finns en tid för allt som sker under himlen:"
+    },
+    "221": {
+      "reference": "Apostlagärningarna 2:17",
+      "text": "Och det ska ske i de sista dagarna, säger Gud, att jag utgjuter av min Ande över allt kött. Era söner och era döttrar ska profetera, era unga ska se syner och era gamla ska ha drömmar.",
+      "html": "Och det ska ske i de sista dagarna, säger <em>Gud</em>, att jag utgjuter av min <em>Ande</em> över allt kött. Era söner och era döttrar ska profetera, era unga ska se syner och era gamla ska ha drömmar."
+    },
+    "222": {
+      "reference": "Filipperbrevet 4:4",
+      "text": "Gläd er alltid i Herren. Än en gång säger jag: gläd er!",
+      "html": "Gläd er alltid i <em>Herren</em>. Än en gång säger jag: gläd er!"
+    },
+    "223": {
+      "reference": "Lukasevangeliet 6:38",
+      "text": "Ge, så ska ni få. Ett gott mått, packat, skakat och rågat, ska ni få i er famn. Med det mått som ni mäter med ska det mätas upp åt er.\""
+    },
+    "224": {
+      "reference": "Romarbrevet 3:21",
+      "text": "Men nu har det uppenbarats en rättfärdighet från Gud utan lag, en som lagen och profeterna vittnar om,",
+      "html": "Men nu har det uppenbarats en <strong>rättfärdighet</strong> från <strong>Gud</strong> utan lag, en som lagen och profeterna vittnar om,"
+    },
+    "225": {
+      "reference": "Johannesevangeliet 13:35",
+      "text": "Om ni har kärlek till varandra ska alla förstå att ni är mina lärjungar.\"",
+      "html": "Om ni har <em>kärlek</em> till varandra ska alla förstå att ni är mina lärjungar.\""
+    },
+    "226": {
+      "reference": "Romarbrevet 15:4",
+      "text": "Allt som har skrivits tidigare är skrivet till vår undervisning, för att vi ska bevara vårt hopp genom den uthållighet och tröst som Skrifterna ger.",
+      "html": "Allt som har skrivits tidigare är skrivet till vår undervisning, för att vi ska bevara vårt <strong>hopp</strong> genom den uthållighet och <strong>tröst</strong> som Skrifterna ger."
+    },
+    "227": {
+      "reference": "Första Johannesbrevet 4:8",
+      "text": "Den som inte älskar har inte lärt känna Gud, för Gud är kärlek.",
+      "html": "Den som inte älskar har inte lärt känna <strong>Gud</strong>, för <strong>Gud</strong> är kärlek."
+    },
+    "228": {
+      "reference": "Första Johannesbrevet 2:2",
+      "text": "Han är försoningen för våra synder, och inte bara för våra utan också för hela världens."
+    },
+    "229": {
+      "reference": "Johannesevangeliet 15:12",
+      "text": "Detta är mitt bud: att ni ska älska varandra så som jag har älskat er."
+    },
+    "230": {
+      "reference": "Första Korintierbrevet 13:1",
+      "text": "Om jag talar både människors och änglars språk men inte har kärlek, är jag bara ekande brons eller en skrällande cymbal.",
+      "html": "Om jag talar både människors och änglars språk men inte har <strong>kärlek</strong>, är jag bara ekande brons eller en skrällande cymbal."
+    },
+    "231": {
+      "reference": "Jakobs brev 1:13",
+      "text": "Ingen som blir frestad ska säga: \"Det är Gud som frestar mig.\" Gud frestas inte av det onda och frestar inte heller någon.",
+      "html": "Ingen som blir frestad ska säga: \"Det är <strong>Gud</strong> som frestar mig.\" <strong>Gud</strong> frestas inte av det onda och frestar inte heller någon."
+    },
+    "232": {
+      "reference": "Efesierbrevet 2:19",
+      "text": "Därför är ni inte längre gäster och främlingar, utan medborgare med de heliga och medlemmar i Guds familj."
+    },
+    "233": {
+      "reference": "Johannesevangeliet 10:28",
+      "text": "Jag ger dem evigt liv. De ska aldrig någonsin gå förlorade, och ingen ska rycka dem ur min hand.",
+      "html": "Jag ger dem evigt <strong>liv</strong>. De ska aldrig någonsin gå förlorade, och ingen ska rycka dem ur min hand."
+    },
+    "234": {
+      "reference": "Jakobs brev 1:19",
+      "text": "Detta vet ni, mina älskade bröder. Varje människa ska vara snar att höra, sen att tala och sen till vrede,"
+    },
+    "235": {
+      "reference": "Andra Petrusbrevet 1:3",
+      "text": "Hans gudomliga makt har skänkt oss allt vi behöver för liv och gudsfruktan genom kunskapen om honom som har kallat oss med sin härlighet och godhet.",
+      "html": "Hans gudomliga makt har skänkt oss allt vi behöver för <strong>liv</strong> och gudsfruktan genom kunskapen om honom som har kallat oss med sin <strong>härlighet</strong> och godhet."
+    },
+    "236": {
+      "reference": "Lukasevangeliet 5:1",
+      "text": "En gång stod Jesus vid Gennesarets sjö, och folket trängde sig inpå honom för att få höra Guds ord.",
+      "html": "En gång stod <strong>Jesus</strong> vid Gennesarets sjö, och folket trängde sig inpå honom för att få höra Guds ord."
+    },
+    "237": {
+      "reference": "Kolosserbrevet 1:18",
+      "text": "Och han är huvudet för sin kropp, församlingen. Han är begynnelsen, den förstfödde från de döda, för att han i allt skulle vara den främste."
+    },
+    "238": {
+      "reference": "Jakobs brev 5:13",
+      "text": "Får någon av er lida, ska han be. Är någon glad, ska han sjunga lovsång."
+    },
+    "239": {
+      "reference": "Jakobs brev 1:12",
+      "text": "Salig är den som håller ut i prövningen, för när han har bestått provet ska han få livets krona som Gud har lovat dem som älskar honom.",
+      "html": "<strong>Salig</strong> är den som håller ut i prövningen, för när han har bestått provet ska han få livets krona som <strong>Gud</strong> har lovat dem som älskar honom."
+    },
+    "240": {
+      "reference": "Andra Timoteusbrevet 1:7",
+      "text": "Gud har inte gett oss modlöshetens ande, utan kraftens, kärlekens och självbehärskningens Ande.",
+      "html": "<strong>Gud</strong> har inte gett oss modlöshetens <strong>ande</strong>, utan kraftens, kärlekens och självbehärskningens Ande."
+    },
+    "241": {
+      "reference": "Apostlagärningarna 4:32",
+      "text": "Hela skaran av dem som kommit till tro var ett hjärta och en själ, och ingen kallade något av det han ägde för sitt utan de hade allt gemensamt.",
+      "html": "Hela skaran av dem som kommit till <strong>tro</strong> var ett <strong>hjärta</strong> och en själ, och ingen kallade något av det han ägde för sitt utan de hade allt gemensamt."
+    },
+    "242": {
+      "reference": "Hebreerbrevet 7:25",
+      "text": "Därför kan han också helt och fullt frälsa dem som kommer till Gud genom honom, eftersom han alltid lever för att be för dem.",
+      "html": "Därför kan han också helt och fullt frälsa dem som kommer till <em>Gud</em> genom honom, eftersom han alltid lever för att be för dem."
+    },
+    "243": {
+      "reference": "Romarbrevet 12:3",
+      "text": "I kraft av den nåd jag har fått säger jag till var och en av er: ha inte högre tankar om er själva än ni bör utan tänk förståndigt, efter det mått av tro som Gud har tilldelat var och en.",
+      "html": "I <strong>kraft</strong> av den <strong>nåd</strong> jag har fått säger jag till var och en av er: ha inte högre tankar om er själva än ni bör utan tänk förståndigt, efter det mått av tro som Gud har tilldelat var och en."
+    },
+    "244": {
+      "reference": "Johannesevangeliet 15:7",
+      "text": "Om ni förblir i mig och mina ord förblir i er, så be om vad ni vill och ni ska få det."
+    },
+    "245": {
+      "reference": "Markusevangeliet 10:45",
+      "text": "Människosonen har inte kommit för att bli betjänad, utan för att tjäna och ge sitt liv till lösen för många.\"",
+      "html": "Människosonen har inte kommit för att bli betjänad, utan för att tjäna och ge sitt <strong>liv</strong> till lösen för många.\""
+    },
+    "246": {
+      "reference": "Tredje Moseboken 19:18",
+      "text": "Du ska inte hämnas och inte hysa agg mot någon i ditt folk, utan du ska älska din nästa som dig själv. Jag är Herren.",
+      "html": "Du ska inte hämnas och inte hysa agg mot någon i ditt folk, utan du ska älska din nästa som dig själv. Jag är <strong>Herren</strong>."
+    },
+    "247": {
+      "reference": "Första Johannesbrevet 1:5",
+      "text": "Detta är det budskap som vi har hört från honom och förkunnar för er: att Gud är ljus och att inget mörker finns i honom.",
+      "html": "Detta är det budskap som vi har hört från honom och förkunnar för er: att <strong>Gud</strong> är <strong>ljus</strong> och att inget mörker finns i honom."
+    },
+    "248": {
+      "reference": "Apostlagärningarna 17:28",
+      "text": "För i honom är det vi lever och rör oss och är till, så som även några av era egna skalder har sagt: Vi är av hans släkt."
+    },
+    "249": {
+      "reference": "Första Petrusbrevet 4:10",
+      "text": "Tjäna varandra, var och en med den nådegåva han har fått, som goda förvaltare av Guds mångfaldiga nåd.",
+      "html": "Tjäna varandra, var och en med den nådegåva han har fått, som goda förvaltare av Guds mångfaldiga <em>nåd</em>."
+    },
+    "250": {
+      "reference": "Filipperbrevet 2:3",
+      "text": "Sök inte konflikt eller tom ära. Var i stället ödmjuka och sätt andra högre än er själva."
+    },
+    "251": {
+      "reference": "Efesierbrevet 6:1",
+      "text": "Ni barn, lyd era föräldrar i Herren, för det är rätt och riktigt.",
+      "html": "Ni barn, lyd era föräldrar i <em>Herren</em>, för det är rätt och riktigt."
+    },
+    "252": {
+      "reference": "Jesaja 55:8",
+      "text": "Mina tankar är inte era tankar, och era vägar är inte mina vägar, säger Herren.",
+      "html": "Mina tankar är inte era tankar, och era vägar är inte mina vägar, säger <em>Herren</em>."
+    },
+    "253": {
+      "reference": "Första Petrusbrevet 5:7",
+      "text": "Och kasta alla era bekymmer på honom, för han har omsorg om er."
+    },
+    "254": {
+      "reference": "Första Timoteusbrevet 2:1",
+      "text": "Först av allt uppmanar jag till bön, åkallan, förbön och tacksägelse för alla människor,"
+    },
+    "255": {
+      "reference": "Johannesevangeliet 6:63",
+      "text": "Det är Anden som ger liv, köttet hjälper inte. De ord som jag har talat till er är Ande och liv.",
+      "html": "Det är Anden som ger <em>liv</em>, köttet hjälper inte. De ord som jag har talat till er är <em>Ande</em> och liv."
+    },
+    "256": {
+      "reference": "Jesaja 51:1",
+      "text": "Hör på mig, ni som strävar efter rättfärdighet, ni som söker Herren! Se på klippan ni är uthuggna ur och på gruvan ni grävts fram ur.",
+      "html": "Hör på mig, ni som strävar efter <strong>rättfärdighet</strong>, ni som söker <strong>Herren</strong>! Se på klippan ni är uthuggna ur och på gruvan ni grävts fram ur."
+    },
+    "257": {
+      "reference": "Matteusevangeliet 25:40",
+      "text": "Då ska Kungen svara dem: Jag säger er sanningen: Allt vad ni har gjort för en av dessa mina minsta bröder, det har ni gjort för mig."
+    },
+    "258": {
+      "reference": "Första Moseboken 1:29",
+      "text": "Och Gud sade: ”Se, jag ger er alla fröbärande örter på hela jorden och alla träd med frukt som har frö. Det ska ni ha till föda.",
+      "html": "Och <strong>Gud</strong> sade: ”Se, jag ger er alla fröbärande örter på hela jorden och alla träd med frukt som har frö. Det ska ni ha till föda."
+    },
+    "259": {
+      "reference": "Johannesevangeliet 4:14",
+      "text": "Men den som dricker av det vatten jag ger honom ska aldrig någonsin törsta. Det vatten jag ger blir en källa i honom med vatten som flödar fram till evigt liv.\"",
+      "html": "Men den som dricker av det vatten jag ger honom ska aldrig någonsin törsta. Det vatten jag ger blir en källa i honom med vatten som flödar fram till evigt <strong>liv</strong>.\""
+    },
+    "260": {
+      "reference": "Matteusevangeliet 7:24",
+      "text": "Den som hör dessa mina ord och handlar efter dem liknar alltså en klok man som byggde sitt hus på klippan."
+    },
+    "261": {
+      "reference": "Andra Korintierbrevet 12:9",
+      "text": "men han svarade mig: \"Min nåd är nog för dig, för min kraft fullkomnas i svaghet.\" Därför vill jag hellre berömma mig av min svaghet, för att Kristi kraft ska vila över mig.",
+      "html": "men han svarade mig: \"Min <strong>nåd</strong> är nog för dig, för min <strong>kraft</strong> fullkomnas i svaghet.\" Därför vill jag hellre berömma mig av min svaghet, för att Kristi kraft ska vila över mig."
+    },
+    "262": {
+      "reference": "Romarbrevet 3:24",
+      "text": "och de förklaras rättfärdiga som en gåva, av hans nåd, därför att de är friköpta av Kristus Jesus.",
+      "html": "och de förklaras rättfärdiga som en gåva, av hans <strong>nåd</strong>, därför att de är friköpta av <strong>Kristus</strong> Jesus."
+    },
+    "263": {
+      "reference": "Matteusevangeliet 5:9",
+      "text": "Saliga är de som skapar frid, för de ska kallas Guds barn.",
+      "html": "Saliga är de som skapar <strong>frid</strong>, för de ska kallas Guds barn."
+    },
+    "264": {
+      "reference": "Josua 1:9",
+      "text": "Har jag inte befallt dig att vara stark och frimodig? Var inte rädd eller förfärad, för Herren din Gud är med dig vart än du går.”",
+      "html": "Har jag inte befallt dig att vara stark och frimodig? Var inte rädd eller förfärad, för <strong>Herren</strong> din <strong>Gud</strong> är med dig vart än du går.”"
+    },
+    "265": {
+      "reference": "Första Korintierbrevet 10:31",
+      "text": "Alltså: om ni äter eller dricker eller vad ni än gör, så gör allt till Guds ära."
+    },
+    "266": {
+      "reference": "Kolosserbrevet 3:23",
+      "text": "Vad ni än gör, gör det av hjärtat, som för Herren och inte för människor.",
+      "html": "Vad ni än gör, gör det av hjärtat, som för <strong>Herren</strong> och inte för människor."
+    },
+    "267": {
+      "reference": "Josua 1:8",
+      "text": "Låt inte denna lagbok vara skild från din mun. Tänk på den både dag och natt, så att du håller fast vid och följer allt som är skrivet i den. Då ska du lyckas på din väg och då ska du ha framgång."
+    },
+    "268": {
+      "reference": "Efesierbrevet 5:1",
+      "text": "Bli därför Guds efterföljare, som hans älskade barn."
+    },
+    "269": {
+      "reference": "Romarbrevet 12:9",
+      "text": "Älska varandra uppriktigt. Avsky det onda, håll fast vid det goda."
+    },
+    "270": {
+      "reference": "Johannesevangeliet 20:31",
+      "text": "Men dessa har blivit nerskrivna för att ni ska tro att Jesus är Messias, Guds Son, och för att ni genom tron ska ha liv i hans namn.",
+      "html": "Men dessa har blivit nerskrivna för att ni ska <strong>tro</strong> att <strong>Jesus</strong> är Messias, Guds Son, och för att ni genom tron ska ha liv i hans namn."
+    },
+    "271": {
+      "reference": "Efesierbrevet 6:18",
+      "text": "Gör detta under ständig bön och åkallan och be alltid i Anden. Var därför vakna och håll ut i bön för alla de heliga."
+    },
+    "272": {
+      "reference": "Matteusevangeliet 3:16",
+      "text": "När Jesus hade blivit döpt, steg han genast upp ur vattnet. Då öppnades himlen, och han såg Guds Ande sänka sig ner som en duva och komma över honom.",
+      "html": "När <strong>Jesus</strong> hade blivit döpt, steg han genast upp ur vattnet. Då öppnades himlen, och han såg Guds <strong>Ande</strong> sänka sig ner som en duva och komma över honom."
+    },
+    "273": {
+      "reference": "Kolosserbrevet 1:28",
+      "text": "Honom predikar vi genom att förmana varje människa och undervisa varje människa med all vishet, för att föra fram varje människa som fullkomlig i Kristus.",
+      "html": "Honom predikar vi genom att förmana varje människa och undervisa varje människa med all <strong>vishet</strong>, för att föra fram varje människa som fullkomlig i <strong>Kristus</strong>."
+    },
+    "274": {
+      "reference": "Johannesevangeliet 14:21",
+      "text": "Den som har mina bud och håller fast vid dem är den som älskar mig. Den som älskar mig ska bli älskad av min Far, och jag ska älska honom och uppenbara mig för honom.\""
+    },
+    "275": {
+      "reference": "Lukasevangeliet 12:32",
+      "text": "Var inte rädd, du lilla hjord, för er Far har beslutat att ge er riket."
+    },
+    "276": {
+      "reference": "Jakobs brev 2:1",
+      "text": "Mina bröder, var inte partiska i er tro på vår Herre Jesus Kristus, härlighetens Herre.",
+      "html": "Mina bröder, var inte partiska i er <strong>tro</strong> på vår <strong>Herre</strong> Jesus Kristus, härlighetens Herre."
+    },
+    "277": {
+      "reference": "Första Johannesbrevet 5:11",
+      "text": "Och detta är vittnesbördet: Gud har gett oss evigt liv, och det livet är i hans Son.",
+      "html": "Och detta är vittnesbördet: <strong>Gud</strong> har gett oss evigt <strong>liv</strong>, och det livet är i hans Son."
+    },
+    "278": {
+      "reference": "Uppenbarelseboken 14:6",
+      "text": "Och jag såg en annan ängel flyga uppe på himlen. Han hade ett evigt evangelium att förkunna för jordens invånare, för alla folk och stammar och språk och länder,"
+    },
+    "279": {
+      "reference": "Första Petrusbrevet 2:21",
+      "text": "Till detta är ni kallade. Kristus led i ert ställe och efterlämnade ett exempel åt er, för att ni ska följa i hans fotspår.",
+      "html": "Till detta är ni kallade. <strong>Kristus</strong> led i ert ställe och efterlämnade ett exempel åt er, för att ni ska följa i hans fotspår."
+    },
+    "280": {
+      "reference": "Romarbrevet 1:17",
+      "text": "I evangeliet uppenbaras rättfärdighet från Gud, av tro till tro, som det står skrivet: Den rättfärdige ska leva av tro.",
+      "html": "I evangeliet uppenbaras <em>rättfärdighet</em> från <em>Gud</em>, av tro till tro, som det står skrivet: Den rättfärdige ska leva av tro."
+    },
+    "281": {
+      "reference": "Kolosserbrevet 1:9",
+      "text": "Från den dag vi hörde det har vi därför inte upphört att be för er. Vi ber att ni ska bli fyllda av kunskapen om hans vilja, med all andlig vishet och insikt.",
+      "html": "Från den dag vi hörde det har vi därför inte upphört att be för er. Vi ber att ni ska bli fyllda av kunskapen om hans vilja, med all andlig <strong>vishet</strong> och insikt."
+    },
+    "282": {
+      "reference": "Efesierbrevet 4:32",
+      "text": "Var i stället goda och barmhärtiga mot varandra och förlåt varandra, så som Gud i Kristus har förlåtit er.",
+      "html": "Var i stället goda och barmhärtiga mot varandra och förlåt varandra, så som <strong>Gud</strong> i <strong>Kristus</strong> har förlåtit er."
+    },
+    "283": {
+      "reference": "Jesaja 41:10",
+      "text": "Var inte rädd, för jag är med dig, se dig inte ängsligt om, för jag är din Gud. Jag styrker dig, jag hjälper dig, jag stöder dig med min rättfärdighets högra hand.",
+      "html": "Var inte rädd, för jag är med dig, se dig inte ängsligt om, för jag är din <strong>Gud</strong>. Jag styrker dig, jag hjälper dig, jag stöder dig med min rättfärdighets högra hand."
+    },
+    "284": {
+      "reference": "Psaltaren 37:4",
+      "text": "och ha din glädje i Herren. Då ska han ge dig vad ditt hjärta begär.",
+      "html": "och ha din <strong>glädje</strong> i <strong>Herren</strong>. Då ska han ge dig vad ditt hjärta begär."
+    },
+    "285": {
+      "reference": "Första Johannesbrevet 5:14",
+      "text": "Och den tilliten har vi till honom, att om vi ber om något efter hans vilja så hör han oss."
+    },
+    "286": {
+      "reference": "Uppenbarelseboken 21:4",
+      "text": "Och han ska torka alla tårar från deras ögon. Döden ska inte finnas mer, och ingen sorg och ingen gråt och ingen plåga, för det som förr var är borta.\""
+    },
+    "287": {
+      "reference": "Galaterbrevet 6:9",
+      "text": "Låt oss inte tröttna på att göra gott, för när tiden är inne får vi skörda om vi inte ger upp."
+    },
+    "288": {
+      "reference": "Lukasevangeliet 10:27",
+      "text": "Han svarade: \"Du ska älska Herren din Gud av hela ditt hjärta och av hela din själ och av hela din kraft och av hela ditt förstånd, och din nästa som dig själv.\"",
+      "html": "Han svarade: \"Du ska älska <strong>Herren</strong> din <strong>Gud</strong> av hela ditt hjärta och av hela din själ och av hela din kraft och av hela ditt förstånd, och din nästa som dig själv.\""
+    },
+    "289": {
+      "reference": "Andra Timoteusbrevet 1:13",
+      "text": "Som mönster för en sund förkunnelse ska du ha de ord som du har hört av mig, i tro och kärlek i Kristus Jesus.",
+      "html": "Som mönster för en sund förkunnelse ska du ha de ord som du har hört av mig, i <strong>tro</strong> och <strong>kärlek</strong> i Kristus Jesus."
+    },
+    "290": {
+      "reference": "Kolosserbrevet 3:17",
+      "text": "Och allt vad ni gör i ord eller handling, gör det i Herren Jesu namn och tacka Gud Fadern genom honom.",
+      "html": "Och allt vad ni gör i ord eller handling, gör det i <strong>Herren</strong> Jesu namn och tacka <strong>Gud</strong> Fadern genom honom."
+    },
+    "291": {
+      "reference": "Efesierbrevet 4:29",
+      "text": "Låt inga smutsiga ord komma över era läppar, utan bara det som är gott och bygger upp där det behövs, så att det blir till glädje för dem som hör det.",
+      "html": "Låt inga smutsiga ord komma över era läppar, utan bara det som är gott och bygger upp där det behövs, så att det blir till <strong>glädje</strong> för dem som hör det."
+    },
+    "292": {
+      "reference": "Apostlagärningarna 2:44",
+      "text": "Alla de troende var tillsammans och hade allt gemensamt."
+    },
+    "293": {
+      "reference": "Första Johannesbrevet 4:16",
+      "text": "Och vi har lärt känna den kärlek som Gud har till oss och tror på den. Gud är kärlek. Den som förblir i kärleken förblir i Gud, och Gud förblir i honom.",
+      "html": "Och vi har lärt känna den <strong>kärlek</strong> som <strong>Gud</strong> har till oss och tror på den. Gud är kärlek. Den som förblir i kärleken förblir i Gud, och Gud förblir i honom."
+    },
+    "294": {
+      "reference": "Andra Petrusbrevet 3:18",
+      "text": "Väx i stället i nåd och kunskap om vår Herre och Frälsare Jesus Kristus. Hans är äran, nu och till evighetens dag. Amen.",
+      "html": "Väx i stället i <strong>nåd</strong> och kunskap om vår <strong>Herre</strong> och Frälsare Jesus Kristus. Hans är äran, nu och till evighetens dag. Amen."
+    },
+    "295": {
+      "reference": "Andra Korintierbrevet 1:3",
+      "text": "Välsignad är vår Herre Jesu Kristi Gud och Far, barmhärtighetens Far och all trösts Gud!",
+      "html": "Välsignad är vår <em>Herre</em> Jesu Kristi <em>Gud</em> och Far, barmhärtighetens Far och all trösts Gud!"
+    },
+    "296": {
+      "reference": "Apostlagärningarna 20:35",
+      "text": "I allt har jag visat er att man så ska arbeta och ta hand om de svaga och komma ihåg de ord som Herren Jesus själv har sagt: Det är saligare att ge än att ta.\"",
+      "html": "I allt har jag visat er att man så ska arbeta och ta hand om de svaga och komma ihåg de ord som <em>Herren</em> <em>Jesus</em> själv har sagt: Det är saligare att ge än att ta.\""
+    },
+    "297": {
+      "reference": "Andra Korintierbrevet 13:14",
+      "text": ""
+    },
+    "298": {
+      "reference": "Jeremia 33:3",
+      "text": "Ropa till mig, så ska jag svara dig och låta dig höra om stora och ofattbara ting som du inte känner till."
+    },
+    "299": {
+      "reference": "Andra Petrusbrevet 1:19",
+      "text": "Så mycket fastare står nu det profetiska ordet för oss, och ni gör rätt i att hålla er till det som till ett ljus som lyser på en dyster plats tills dagen gryr och morgonstjärnan går upp i era hjärtan.",
+      "html": "Så mycket fastare står nu det profetiska ordet för oss, och ni gör rätt i att hålla er till det som till ett <strong>ljus</strong> som lyser på en dyster plats tills dagen gryr och morgonstjärnan går upp i era hjärtan."
+    },
+    "300": {
+      "reference": "Efesierbrevet 5:15",
+      "text": "Tänk alltså noga på hur ni lever, inte som ovisa människor utan som visa."
+    },
+    "301": {
+      "reference": "Andra Korintierbrevet 3:4",
+      "text": "En sådan tillit till Gud har vi genom Kristus.",
+      "html": "En sådan tillit till <strong>Gud</strong> har vi genom <strong>Kristus</strong>."
+    },
+    "302": {
+      "reference": "Johannesevangeliet 8:36",
+      "text": "Om nu Sonen gör er fria blir ni verkligen fria."
+    },
+    "303": {
+      "reference": "Jesaja 26:3",
+      "text": "Den som är fast i sitt sinne bevarar du i frid, i frid, för han förtröstar på dig.",
+      "html": "Den som är fast i sitt sinne bevarar du i <strong>frid</strong>, i <strong>frid</strong>, för han förtröstar på dig."
+    },
+    "304": {
+      "reference": "Romarbrevet 13:8",
+      "text": "Var inte skyldiga någon något, utom i detta att älska varandra. Den som älskar sin nästa har uppfyllt lagen."
+    },
+    "305": {
+      "reference": "Första Timoteusbrevet 4:14",
+      "text": "Försumma inte nådegåvan i dig, den som du fick genom profetord när de äldste lade händerna på dig."
+    },
+    "306": {
+      "reference": "Apostlagärningarna 2:21",
+      "text": "Och det ska ske att var och en som åkallar Herrens namn ska bli frälst."
+    },
+    "307": {
+      "reference": "Lukasevangeliet 6:20",
+      "text": "Jesus lyfte blicken, såg på sina lärjungar och sade: \"Saliga är ni som är fattiga, för Guds rike tillhör er.",
+      "html": "<strong>Jesus</strong> lyfte blicken, såg på sina lärjungar och sade: \"Saliga är ni som är fattiga, för Guds <strong>rike</strong> tillhör er."
+    },
+    "308": {
+      "reference": "Galaterbrevet 6:2",
+      "text": "Bär varandras bördor, så uppfyller ni Kristi lag."
+    },
+    "309": {
+      "reference": "Ordspråksboken 4:23",
+      "text": "Mer än allt som ska bevaras, bevara ditt hjärta, för därifrån utgår livet.",
+      "html": "Mer än allt som ska bevaras, bevara ditt <strong>hjärta</strong>, för därifrån utgår livet."
+    },
+    "310": {
+      "reference": "Hebreerbrevet 4:16",
+      "text": "Låt oss därför frimodigt gå fram till nådens tron för att få barmhärtighet och finna nåd till hjälp i rätt tid.",
+      "html": "Låt oss därför frimodigt gå fram till nådens tron för att få <em>barmhärtighet</em> och finna <em>nåd</em> till hjälp i rätt tid."
+    },
+    "311": {
+      "reference": "Brevet till Titus 1:9",
+      "text": "Han ska hålla sig till lärans tillförlitliga ord, så att han både kan uppmuntra med sund undervisning och tillrättavisa motståndarna."
+    },
+    "312": {
+      "reference": "Romarbrevet 16:17",
+      "text": "Jag uppmanar er, bröder, att se upp för dem som skapar splittring och väcker anstöt mot den lära som ni har fått undervisning i. Håll er borta från dem,"
+    },
+    "313": {
+      "reference": "Efesierbrevet 5:19",
+      "text": "och tala till varandra med psalmer, hymner och andliga sånger. Sjung och spela för Herren i era hjärtan.",
+      "html": "och tala till varandra med psalmer, hymner och andliga sånger. Sjung och spela för <strong>Herren</strong> i era hjärtan."
+    },
+    "314": {
+      "reference": "Romarbrevet 11:33",
+      "text": "O vilket djup av rikedom och vishet och kunskap hos Gud! Hur outgrundliga är inte hans domar, hur ofattbara hans vägar!",
+      "html": "O vilket djup av rikedom och <em>vishet</em> och kunskap hos <em>Gud</em>! Hur outgrundliga är inte hans domar, hur ofattbara hans vägar!"
+    },
+    "315": {
+      "reference": "Första Korintierbrevet 2:9",
+      "text": "Men som Skriften säger: Vad ögat inte sett och örat inte hört och människans hjärta inte anat, det har Gud berett åt dem som älskar honom.",
+      "html": "Men som Skriften säger: Vad ögat inte sett och örat inte hört och människans <strong>hjärta</strong> inte anat, det har <strong>Gud</strong> berett åt dem som älskar honom."
+    },
+    "316": {
+      "reference": "Apostlagärningarna 20:24",
+      "text": "Men jag anser inte mitt liv vara värt något för mig själv, bara jag får fullborda mitt lopp och den uppgift jag fått av Herren Jesus: att vittna om Guds nåds evangelium.",
+      "html": "Men jag anser inte mitt <strong>liv</strong> vara värt något för mig själv, bara jag får fullborda mitt lopp och den uppgift jag fått av <strong>Herren</strong> Jesus: att vittna om Guds nåds evangelium."
+    },
+    "317": {
+      "reference": "Johannesevangeliet 14:3",
+      "text": "Och om jag nu går bort och bereder plats för er, så ska jag komma tillbaka och hämta er till mig, för att ni ska vara där jag är."
+    },
+    "318": {
+      "reference": "Matteusevangeliet 10:32",
+      "text": "Den som bekänner mig inför människorna ska också jag bekänna inför min Far i himlen."
+    },
+    "319": {
+      "reference": "Job 19:25",
+      "text": "Men jag vet att min återlösare lever, att han till sist ska träda fram över stoftet."
+    },
+    "320": {
+      "reference": "Psaltaren 46:10",
+      "text": "Han stillar strider över hela jorden, han bryter bågen och bräcker spjutet, bränner upp vagnarna i eld."
+    },
+    "321": {
+      "reference": "Första Tessalonikerbrevet 5:23",
+      "text": "Må fridens Gud själv helga er helt och fullt, och må er ande, själ och kropp bevaras hela så att ni är utan fläck när vår Herre Jesus Kristus kommer.",
+      "html": "Må fridens <strong>Gud</strong> själv helga er helt och fullt, och må er <strong>ande</strong>, själ och kropp bevaras hela så att ni är utan fläck när vår Herre Jesus Kristus kommer."
+    },
+    "322": {
+      "reference": "Romarbrevet 5:5",
+      "text": "Och hoppet sviker oss inte, för Guds kärlek är utgjuten i våra hjärtan genom den helige Ande som han har gett oss.",
+      "html": "Och hoppet sviker oss inte, för Guds <strong>kärlek</strong> är utgjuten i våra hjärtan genom den helige <strong>Ande</strong> som han har gett oss."
+    },
+    "323": {
+      "reference": "Apostlagärningarna 2:46",
+      "text": "Varje dag var de troget och enigt tillsammans i templet, och i hemmen bröt de bröd och delade måltid med varandra i jublande, innerlig glädje.",
+      "html": "Varje dag var de troget och enigt tillsammans i templet, och i hemmen bröt de bröd och delade måltid med varandra i jublande, innerlig <strong>glädje</strong>."
+    },
+    "324": {
+      "reference": "Johannesevangeliet 12:32",
+      "text": "Och när jag blivit upphöjd från jorden, ska jag dra alla till mig.\""
+    },
+    "325": {
+      "reference": "Johannesevangeliet 5:20",
+      "text": "Fadern älskar Sonen och visar honom allt han gör, och större gärningar än dessa ska han visa honom så att ni blir förundrade."
+    },
+    "326": {
+      "reference": "Uppenbarelseboken 2:3",
+      "text": "Ja, du är uthållig, och du har uthärdat mycket för mitt namns skull utan att tröttna."
+    },
+    "327": {
+      "reference": "Filipperbrevet 2:13",
+      "text": "för det är Gud som verkar i er, både vilja och gärning, för att hans goda vilja ska ske.",
+      "html": "för det är <strong>Gud</strong> som verkar i er, både vilja och gärning, för att hans goda vilja ska ske."
+    },
+    "328": {
+      "reference": "Första Petrusbrevet 1:13",
+      "text": "Spänn därför bältet om livet, var vakna och hoppas helt och fullt på den nåd ni ska få när Jesus Kristus uppenbarar sig.",
+      "html": "Spänn därför bältet om livet, var vakna och hoppas helt och fullt på den <strong>nåd</strong> ni ska få när <strong>Jesus</strong> Kristus uppenbarar sig."
+    },
+    "329": {
+      "reference": "Hebreerbrevet 13:1",
+      "text": "Håll syskonkärleken levande."
+    },
+    "330": {
+      "reference": "Kolosserbrevet 2:6",
+      "text": "Liksom ni tog emot Kristus Jesus som Herren, så lev i honom,",
+      "html": "Liksom ni tog emot <strong>Kristus</strong> <strong>Jesus</strong> som Herren, så lev i honom,"
+    },
+    "331": {
+      "reference": "Romarbrevet 12:15",
+      "text": "Gläd er med dem som är glada, gråt med dem som gråter."
+    },
+    "332": {
+      "reference": "Matteusevangeliet 6:14",
+      "text": "För om ni förlåter människorna deras överträdelser, ska er himmelske Far också förlåta er.",
+      "html": "För om ni förlåter människorna deras överträdelser, ska er himmelske Far också <em>förlåta</em> er."
+    },
+    "333": {
+      "reference": "Lukasevangeliet 4:14",
+      "text": "I Andens kraft återvände Jesus till Galileen, och ryktet om honom gick ut i hela området.",
+      "html": "I Andens <em>kraft</em> återvände <em>Jesus</em> till Galileen, och ryktet om honom gick ut i hela området."
+    },
+    "334": {
+      "reference": "Psaltaren 46:1",
+      "text": "För körledaren. En sång av Koras söner, till alamót."
+    },
+    "335": {
+      "reference": "Tredje Johannesbrevet 1:3",
+      "text": "Jag blev mycket glad när bröderna kom och vittnade om den sanning som finns hos dig, hur du lever i sanningen.",
+      "html": "Jag blev mycket glad när bröderna kom och vittnade om den <strong>sanning</strong> som finns hos dig, hur du lever i sanningen."
+    },
+    "336": {
+      "reference": "Johannesevangeliet 14:13",
+      "text": "Och vad ni än ber om i mitt namn ska jag göra, för att Fadern ska bli förhärligad i Sonen."
+    },
+    "337": {
+      "reference": "Hebreerbrevet 6:1",
+      "text": "Låt oss därför lämna bakom oss de första grunderna i Kristi lära och föras mot fullkomningen, och inte lägga grunden igen med omvändelse från döda gärningar och tro på Gud,",
+      "html": "Låt oss därför lämna bakom oss de första grunderna i Kristi lära och föras mot fullkomningen, och inte lägga grunden igen med omvändelse från döda gärningar och <strong>tro</strong> på <strong>Gud</strong>,"
+    },
+    "338": {
+      "reference": "Första Johannesbrevet 4:4",
+      "text": "Ni, kära barn, är från Gud och har besegrat dem, för han som är i er är större än den som är i världen.",
+      "html": "Ni, kära barn, är från <strong>Gud</strong> och har besegrat dem, för han som är i er är större än den som är i världen."
+    },
+    "339": {
+      "reference": "Psaltaren 139:1",
+      "text": "För körledaren. En psalm av David. Herre, du rannsakar mig och känner mig.",
+      "html": "För körledaren. En psalm av David. <strong>Herre</strong>, du rannsakar mig och känner mig."
+    },
+    "340": {
+      "reference": "Första Johannesbrevet 2:3",
+      "text": "Vi vet att vi har lärt känna honom när vi håller fast vid hans bud."
+    },
+    "341": {
+      "reference": "Andra Timoteusbrevet 2:2",
+      "text": "Det du har hört av mig inför många vittnen ska du anförtro åt pålitliga personer som i sin tur ska kunna undervisa andra."
+    },
+    "342": {
+      "reference": "Johannesevangeliet 10:9",
+      "text": "Jag är porten. Den som går in genom mig ska bli frälst, och han ska gå in och gå ut och finna bete."
+    },
+    "343": {
+      "reference": "Uppenbarelseboken 4:11",
+      "text": "\"Värdig är du, vår Herre och Gud, att ta emot lov och ära och makt, för du har skapat allt. Genom din vilja kom det till och blev skapat.\"",
+      "html": "\"Värdig är du, vår <strong>Herre</strong> och <strong>Gud</strong>, att ta emot lov och ära och makt, för du har skapat allt. Genom din vilja kom det till och blev skapat.\""
+    },
+    "344": {
+      "reference": "Uppenbarelseboken 22:12",
+      "text": "\"Se, jag kommer snart, och jag har min lön med mig för att ge åt var och en efter hans gärningar."
+    },
+    "345": {
+      "reference": "Brevet till Titus 3:1",
+      "text": "Påminn dem om att de ska underordna sig och lyda myndigheter och makthavare och vara redo till varje god gärning,"
+    },
+    "346": {
+      "reference": "Lukasevangeliet 1:32",
+      "text": "Han ska bli stor och kallas den Högstes Son, och Herren Gud ska ge honom hans fader Davids tron.",
+      "html": "Han ska bli stor och kallas den Högstes Son, och <strong>Herren</strong> <strong>Gud</strong> ska ge honom hans fader Davids tron."
+    },
+    "347": {
+      "reference": "Matteusevangeliet 25:34",
+      "text": "Då ska Kungen säga till dem som står på hans högra sida: Kom, ni min Fars välsignade, och ta emot det rike som stått berett för er sedan världens skapelse.",
+      "html": "Då ska Kungen säga till dem som står på hans högra sida: Kom, ni min Fars välsignade, och ta emot det <strong>rike</strong> som stått berett för er sedan världens skapelse."
+    },
+    "348": {
+      "reference": "Psaltaren 23:1",
+      "text": "En psalm av David. Herren är min herde, mig ska inget fattas.",
+      "html": "En psalm av David. <strong>Herren</strong> är min <strong>herde</strong>, mig ska inget fattas."
+    },
+    "349": {
+      "reference": "Första Korintierbrevet 1:10",
+      "text": "I vår Herre Jesu Kristi namn uppmanar jag er, bröder, att ni alla ska vara eniga i det ni säger och inte låta splittring finnas bland er, utan stå enade i samma sinne och samma mening.",
+      "html": "I vår <em>Herre</em> Jesu Kristi namn uppmanar jag er, bröder, att ni alla ska vara eniga i det ni säger och inte låta splittring finnas bland er, utan stå enade i samma sinne och samma mening."
+    },
+    "350": {
+      "reference": "Jesaja 9:6",
+      "text": "För ett barn blir oss fött, en son blir oss given. På hans axlar vilar herradömet, och hans namn är: Under, Rådgivare, Mäktig Gud, Evig Far, Fridsfurste.",
+      "html": "För ett barn blir oss fött, en son blir oss given. På hans axlar vilar herradömet, och hans namn är: Under, Rådgivare, Mäktig <strong>Gud</strong>, <strong>Evig</strong> Far, Fridsfurste."
+    },
+    "351": {
+      "reference": "Jesaja 7:14",
+      "text": "Därför ska Herren själv ge er ett tecken: Se, jungfrun ska bli havande och föda en son, och hon ska ge honom namnet Immanuel.",
+      "html": "Därför ska <em>Herren</em> själv ge er ett tecken: Se, jungfrun ska bli havande och föda en son, och hon ska ge honom namnet Immanuel."
+    },
+    "352": {
+      "reference": "Mika 5:2",
+      "text": "Men du, Betlehem Efrata som är så liten bland Juda tusenden, från dig ska det åt mig komma en som ska härska över Israel. Hans ursprung är före tiden, från evighetens dagar."
+    },
+    "353": {
+      "reference": "Lukasevangeliet 2:8",
+      "text": "I samma trakt fanns några herdar som låg ute och vaktade sin hjord om natten."
+    },
+    "354": {
+      "reference": "Johannesevangeliet 1:9",
+      "text": "Det sanna ljuset, som ger ljus åt alla människor, skulle nu komma in i världen.",
+      "html": "Det sanna ljuset, som ger <strong>ljus</strong> åt alla människor, skulle nu komma in i världen."
+    },
+    "355": {
+      "reference": "Matteusevangeliet 1:18",
+      "text": "Med Jesu Kristi födelse gick det till så: hans mor Maria var trolovad med Josef, men innan de hade varit tillsammans visade det sig att hon var havande genom den helige Ande.",
+      "html": "Med Jesu Kristi födelse gick det till så: hans mor Maria var trolovad med Josef, men innan de hade varit tillsammans visade det sig att hon var havande genom den helige <strong>Ande</strong>."
+    },
+    "356": {
+      "reference": "Lukasevangeliet 1:35",
+      "text": "Ängeln svarade henne: \"Den helige Ande ska komma över dig, och den Högstes kraft ska vila över dig. Därför ska barnet som föds kallas heligt och Guds Son.",
+      "html": "Ängeln svarade henne: \"Den helige <strong>Ande</strong> ska komma över dig, och den Högstes <strong>kraft</strong> ska vila över dig. Därför ska barnet som föds kallas heligt och Guds Son."
+    },
+    "357": {
+      "reference": "Matteusevangeliet 1:21",
+      "text": "Hon ska föda en son, och du ska ge honom namnet Jesus, för han ska frälsa sitt folk från deras synder.\"",
+      "html": "Hon ska föda en son, och du ska ge honom namnet <strong>Jesus</strong>, för han ska frälsa sitt folk från deras synder.\""
+    },
+    "358": {
+      "reference": "Galaterbrevet 4:4",
+      "text": "Men när tiden var inne sände Gud sin Son, född av kvinna och ställd under lagen,",
+      "html": "Men när tiden var inne sände <strong>Gud</strong> sin Son, född av kvinna och ställd under lagen,"
+    },
+    "359": {
+      "reference": "Kolosserbrevet 2:9",
+      "text": "I honom bor gudomens hela fullhet i kroppslig gestalt,"
+    },
+    "360": {
+      "reference": "Lukasevangeliet 1:46",
+      "text": "Då sade Maria: \"Min själ upphöjer Herren",
+      "html": "Då sade Maria: \"Min själ upphöjer <strong>Herren</strong>"
+    },
+    "361": {
+      "reference": "Hebreerbrevet 1:2",
+      "text": "men nu i den sista tiden har han talat till oss genom sin Son. Honom har han insatt som arvinge till allt, och genom honom har han också skapat universum."
+    },
+    "362": {
+      "reference": "Lukasevangeliet 12:15",
+      "text": "Sedan sade han till dem: \"Se till att ni aktar er för all slags girighet, för livet handlar inte om att ha överflöd på ägodelar.\""
+    },
+    "363": {
+      "reference": "Markusevangeliet 13:32",
+      "text": "Men den dagen eller stunden känner ingen – inte änglarna i himlen, inte ens Sonen, ingen utom Fadern."
+    },
+    "364": {
+      "reference": "Uppenbarelseboken 1:8",
+      "text": "Jag är A och O, säger Herren Gud, han som är och som var och som kommer, den Allsmäktige.",
+      "html": "Jag är A och O, säger <strong>Herren</strong> <strong>Gud</strong>, han som är och som var och som kommer, den Allsmäktige."
+    },
+    "365": {
+      "reference": "Första Moseboken 2:1",
+      "text": "Så fullbordades himlen och jorden med hela sin härskara."
+    },
+    "366": {
+      "reference": "Johannesevangeliet 11:35",
+      "text": "Jesus grät.",
+      "html": "<em>Jesus</em> grät."
+    }
+  }
+}

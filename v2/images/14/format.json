@@ -1,0 +1,10 @@
+{
+  "style": "",
+  "verse": { "style": "font-family: Antonio; font-weight: 600; text-align: center; color: #ffffff; text-transform: uppercase; line-height: 1.32; text-shadow: 0 3px 14px rgba(0, 0, 0, 0.7); padding: 2%;", "em": "font-family: Radicalis; font-size: 1.75em; text-transform: none;" },
+  "reference": { "style": "font-family: Antonio; font-weight: 600; text-align: center; color: #ffffff; background: #8a5a2b; text-transform: uppercase; text-shadow: none; padding: 1%;" },
+  "aspects": {
+    "16x9": { "crop": { "x": 0.5, "y": 0.5, "zoom": 1 }, "verse": { "x": 0.08, "y": 0.14, "width": 0.84, "height": 0.56 }, "reference": { "x": 0.78, "y": 0.03, "width": 0.22, "height": 0.075 } },
+    "9x16": { "crop": { "x": 0.5, "y": 0.5, "zoom": 1 }, "verse": { "x": 0.08, "y": 0.18, "width": 0.84, "height": 0.52 }, "reference": { "x": 0.25, "y": 0.86, "width": 0.5, "height": 0.045 } },
+    "1x1": { "crop": { "x": 0.5, "y": 0.5, "zoom": 1 }, "verse": { "x": 0.08, "y": 0.14, "width": 0.84, "height": 0.58 }, "reference": { "x": 0.68, "y": 0.04, "width": 0.28, "height": 0.06 } }
+  }
+}

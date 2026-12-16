@@ -1,0 +1,10 @@
+{
+  "style": "",
+  "verse": { "style": "font-family: Alegreya; font-weight: 600; text-align: center; color: #111827; line-height: 1.32; text-shadow: none; padding: 2%;", "em": "font-family: Arkipelago-MxRJ; font-size: 1.6em; text-transform: none; color: #7c2d12;" },
+  "reference": { "style": "font-family: Alegreya; font-weight: 600; text-align: center; color: #111827; text-shadow: none; padding: 1%;" },
+  "aspects": {
+    "16x9": { "crop": { "x": 0.5, "y": 0.5, "zoom": 1 }, "verse": { "x": 0.04, "y": 0.04, "width": 0.93, "height": 0.739 }, "reference": { "x": 0.04, "y": 0.799, "width": 0.93, "height": 0.075 } },
+    "9x16": { "crop": { "x": 0.5, "y": 0.5, "zoom": 1 }, "verse": { "x": 0.04, "y": 0.04, "width": 0.901, "height": 0.781 }, "reference": { "x": 0.04, "y": 0.841, "width": 0.901, "height": 0.05 } },
+    "1x1": { "crop": { "x": 0.5, "y": 0.5, "zoom": 1 }, "verse": { "x": 0.04, "y": 0.04, "width": 0.93, "height": 0.772 }, "reference": { "x": 0.04, "y": 0.832, "width": 0.93, "height": 0.065 } }
+  }
+}

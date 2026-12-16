@@ -102,3 +102,8 @@ dist
 
 # TernJS port file
 .tern-port
+
+# Raw source images for v2
+v2/images/*/original.*
+v2/images/fonts/*.ttf
+v2/images/fonts/*.otf

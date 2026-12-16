@@ -1,0 +1,10 @@
+{
+  "style": "",
+  "box": { "style": "font-family: engebrechtre.rg-regular; font-weight: 600; text-align: left; color: #ffffff; text-shadow: rgba(0, 0, 0, 0.65); padding: 2%; line-height: 0.94; letter-spacing: 2.5px;", "em": "font-family: Allura; font-weight: 500; font-size: 1.05em;", "strong": "font-size: 1.5em;" },
+  "reference": { "style": "font-family: Anton; font-weight: 500; text-align: center; color: #ffffff; background: #bd7841; text-shadow: none; padding: 2%; line-height: 1.2; text-transform: uppercase;" },
+  "aspects": {
+    "16x9": { "crop": { "x": 0.5, "y": 0.484, "zoom": 1 }, "reference": { "x": 0.068, "y": 0.814, "width": 0.224, "height": 0.113 }, "box": { "x": 0.018, "y": 0.052, "width": 0.93, "height": 0.867 } },
+    "9x16": { "crop": { "x": 0.619, "y": 0.5, "zoom": 1 }, "reference": { "x": 0.274, "y": 0.895, "width": 0.397, "height": 0.047 }, "box": { "x": 0.034, "y": 0.134, "width": 0.931, "height": 0.558, "style": "text-align: center; line-height: 1.26;", "em": "font-size: 1.45em;", "strong": "font-size: 2em; letter-spacing: 3.5px;" } },
+    "1x1": { "crop": { "x": 0.498, "y": 0.5, "zoom": 1 }, "reference": { "x": 0.001, "y": 0.912, "width": 0.244, "height": 0.057 }, "box": { "x": 0.087, "y": 0.127, "width": 0.787, "height": 0.744, "style": "text-align: center; line-height: 1.28;", "strong": "font-size: 2.05em;", "em": "font-size: 1.45em;" } }
+  }
+}

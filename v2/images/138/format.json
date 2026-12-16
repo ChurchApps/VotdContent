@@ -1,0 +1,10 @@
+{
+  "style": "",
+  "verse": { "style": "font-family: Azonix; font-weight: 600; text-align: center; color: #ffffff; text-transform: uppercase; line-height: 1.32; text-shadow: 0 3px 14px rgba(0, 0, 0, 0.65); padding: 2%;", "strong": "color: #fde68a;" },
+  "reference": { "style": "font-family: Galderglynn Titling Rg; font-weight: 500; text-align: center; color: rgba(255, 255, 255, 0.9); text-shadow: 0 2px 10px rgba(0, 0, 0, 0.65); padding: 1%;" },
+  "aspects": {
+    "16x9": { "crop": { "x": 0.5, "y": 0.32, "zoom": 1 }, "verse": { "x": 0.04, "y": 0.04, "width": 0.649, "height": 0.739 }, "reference": { "x": 0.04, "y": 0.799, "width": 0.649, "height": 0.075 } },
+    "9x16": { "crop": { "x": 0.5, "y": 0.5, "zoom": 1 }, "verse": { "x": 0.04, "y": 0.558, "width": 0.901, "height": 0.346 }, "reference": { "x": 0.04, "y": 0.92, "width": 0.901, "height": 0.05 } },
+    "1x1": { "crop": { "x": 0.5, "y": 0.35, "zoom": 1 }, "verse": { "x": 0.04, "y": 0.438, "width": 0.769, "height": 0.431 }, "reference": { "x": 0.04, "y": 0.889, "width": 0.769, "height": 0.065 } }
+  }
+}

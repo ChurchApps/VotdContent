@@ -1,0 +1,10 @@
+{
+  "style": "",
+  "verse": { "style": "font-family: Galderglynn Titling Rg; font-weight: 600; text-align: left; color: #111827; line-height: 1.32; text-shadow: none; padding: 2%;", "strong": "color: #fde68a;" },
+  "reference": { "style": "font-family: Galderglynn Titling Rg; font-weight: 600; text-align: left; color: #111827; text-shadow: none; padding: 1%;" },
+  "aspects": {
+    "16x9": { "crop": { "x": 0.5, "y": 0.32, "zoom": 1 }, "verse": { "x": 0.042, "y": 0.091, "width": 0.928, "height": 0.694 }, "reference": { "x": 0.042, "y": 0.805, "width": 0.928, "height": 0.075 } },
+    "9x16": { "crop": { "x": 0.5, "y": 0.5, "zoom": 1 }, "verse": { "x": 0.063, "y": 0.04, "width": 0.873, "height": 0.781 }, "reference": { "x": 0.063, "y": 0.841, "width": 0.873, "height": 0.05 } },
+    "1x1": { "crop": { "x": 0.5, "y": 0.35, "zoom": 1 }, "verse": { "x": 0.084, "y": 0.063, "width": 0.873, "height": 0.742 }, "reference": { "x": 0.084, "y": 0.825, "width": 0.873, "height": 0.065 } }
+  }
+}

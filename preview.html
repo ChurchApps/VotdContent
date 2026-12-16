@@ -33,7 +33,10 @@
             <img src="images/logo-temp.png" alt="Verse of the Day" class="logo">
           </a>
         </div>
-        <div class="col-6 col-lg-9-5 text-end">
+        <div class="col-6 col-lg-9-5 text-end d-flex justify-content-end align-items-center gap-2">
+          <select id="v2Translation" class="form-select d-none" style="width:82px;"></select>
+          <button id="versionToggle" type="button" class="btn btn-outline-secondary">v1</button>
+          <a href="api.html" class="btn btn-outline-secondary">API</a>
           <a href="index.html" class="btn btn-outline-primary">Today's Verse</a>
         </div>
       </div>
@@ -50,13 +53,13 @@
           </div>
           <div class="col-md-6 text-md-end">
             <div class="btn-group" role="group">
-              <button type="button" class="btn btn-primary" onclick="updateContents('16x9')">
+              <button type="button" class="btn btn-primary" data-shape="16x9">
                 <i class="bi bi-aspect-ratio"></i> 16:9
               </button>
-              <button type="button" class="btn btn-primary" onclick="updateContents('1x1')">
+              <button type="button" class="btn btn-primary" data-shape="1x1">
                 <i class="bi bi-square"></i> 1:1
               </button>
-              <button type="button" class="btn btn-primary" onclick="updateContents('9x16')">
+              <button type="button" class="btn btn-primary" data-shape="9x16">
                 <i class="bi bi-aspect-ratio-fill"></i> 9:16
               </button>
             </div>
@@ -69,14 +72,86 @@
   </main>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-  <script>
+  <script type="module">
+    import { getVotd, renderVotd } from "./v2/votd.js";
+
+    const params = new URLSearchParams(window.location.search);
+    let version = params.get("v") === "2" ? "v2" : "v1";
+    let currentShape = "16x9";
+    const versionBtn = document.getElementById("versionToggle");
+    const transSelect = document.getElementById("v2Translation");
+    let observer = null;
+
+    const getV2Query = () => {
+      if (version !== "v2") return "";
+      const p = new URLSearchParams();
+      p.set("v", "2");
+      const [l, t] = (transSelect.value || "").split("/");
+      if (l) p.set("lang", l);
+      if (t) p.set("translation", t);
+      return p.toString();
+    };
+
+    const updateNavLinks = () => {
+      const qs = getV2Query();
+      const href = qs ? `index.html?${qs}` : "index.html";
+      document.querySelectorAll('a[href^="index.html"]').forEach((a) => (a.href = href));
+    };
+
+    const updateToggleLabel = () => {
+      versionBtn.textContent = version;
+      versionBtn.title = version === "v1" ? "Switch to v2" : "Switch to v1";
+      transSelect.classList.toggle("d-none", version !== "v2");
+      updateNavLinks();
+    }
+
+    const expandTransLabels = () => {
+      for (const opt of transSelect.options) opt.textContent = opt.dataset.full;
+    };
+    const collapseTransLabel = () => {
+      for (const opt of transSelect.options) {
+        opt.textContent = opt.selected ? opt.dataset.short : opt.dataset.full;
+      }
+    };
+    transSelect.addEventListener("mousedown", expandTransLabels);
+    transSelect.addEventListener("focus", expandTransLabels);
+    transSelect.addEventListener("blur", collapseTransLabel);
+
+    const ensureTranslations = async () => {
+      if (transSelect.options.length) return;
+      const sample = await getVotd({
+        day: 1,
+        lang: params.get("lang") || undefined,
+        translation: params.get("translation") || undefined,
+        baseUrl: "./v2/",
+      });
+      const opts = [];
+      for (const [lCode, lInfo] of Object.entries(sample.data.locales || {})) {
+        for (const [tCode, tName] of Object.entries(lInfo.translations || {})) {
+          const short = tCode.toUpperCase();
+          const full = `${lInfo.name || lCode} — ${tName} (${short})`;
+          opts.push(`<option value="${lCode}/${tCode}" data-short="${short}" data-full="${full}">${full}</option>`);
+        }
+      }
+      transSelect.innerHTML = opts.join("");
+      transSelect.value = `${sample.lang}/${sample.translation}`;
+      collapseTransLabel();
+    }
+
     const getDay = (verse, shape) => {
       const colSize = (shape === "9x16") ? "col-6 col-md-4 col-lg-2" : "col-6 col-md-4 col-lg-3";
+      const qs = getV2Query();
+      const linkHref = qs
+        ? `./index.html?day=${verse.day}&${qs}`
+        : `./index.html?day=${verse.day}`;
+      const media = version === "v2"
+        ? `<canvas class="img-fluid rounded w-100 v2-thumb" data-day="${verse.day}" style="aspect-ratio:${shape.replace("x", "/")};background:#18181b;"></canvas>`
+        : `<img src="v1/${verse.day}/thumbs/${shape}.jpg" loading="lazy" class="img-fluid rounded" alt="${verse.reference}" />`;
       return `
         <div class="${colSize} mb-4">
           <div class="verse-card">
-            <a href="./index.html?day=${verse.day}" class="verse-link">
-              <img src="v1/${verse.day}/thumbs/${shape}.jpg" class="img-fluid rounded" alt="${verse.reference}" />
+            <a href="${linkHref}" class="verse-link">
+              ${media}
               <div class="verse-info">
                 <div class="verse-day">Day ${verse.day}</div>
                 <div class="verse-reference">${verse.reference}</div>
@@ -87,14 +162,76 @@
       `;
     }
 
-    const updateContents = (shape) => {
-      fetch("https://churchapps.github.io/VotdContent/v1/verses.json")
+    const observeV2Thumbs = (shape) => {
+      if (observer) observer.disconnect();
+      const [selLang, selTrans] = (transSelect.value || "en/net").split("/");
+      observer = new IntersectionObserver((entries) => {
+        for (const entry of entries) {
+          if (!entry.isIntersecting) continue;
+          const canvas = entry.target;
+          observer.unobserve(canvas);
+          const day = Number(canvas.dataset.day);
+          getVotd({ day, lang: selLang || "en", translation: selTrans || undefined, baseUrl: "./v2/" })
+            .then((votd) => renderVotd(votd, { aspect: shape, resolution: "thumb", canvas }))
+            .catch(() => {});
+        }
+      }, { rootMargin: "200px" });
+
+      document.querySelectorAll(".v2-thumb").forEach((c) => observer.observe(c));
+    }
+
+    const updateContents = async (shape) => {
+      currentShape = shape;
+      updateToggleLabel();
+      if (version === "v2") {
+        await ensureTranslations();
+        updateNavLinks();
+        const [selLang, selTrans] = (transSelect.value || "en/net").split("/");
+        const baseData = await fetch("v2/verses/en/net.json").then(r => r.json());
+        const langData = (selLang === "en" && selTrans === "net")
+          ? baseData
+          : await fetch(`v2/verses/${selLang}/${selTrans}.json`).then(r => r.json()).catch(() => baseData);
+        const list = Object.entries(baseData.verses).map(([day, fallback]) => {
+          const localized = langData.verses?.[day];
+          const v = (localized && localized.text) ? localized : fallback;
+          return { day: Number(day), ...v };
+        });
+        document.getElementById("verseContent").innerHTML = list.map(v => getDay(v, shape)).join("");
+        observeV2Thumbs(shape);
+        return;
+      }
+
+      fetch("v1/verses.json")
         .then(resp => resp.json())
         .then(data => {
-          const snippets = data.verses.map(v => getDay(v, shape));
-          document.getElementById("verseContent").innerHTML = snippets.join("");
+          document.getElementById("verseContent").innerHTML = data.verses.map(v => getDay(v, shape)).join("");
         });
     }
+
+    transSelect.addEventListener("change", () => {
+      collapseTransLabel();
+      const [lang, translation] = transSelect.value.split("/");
+      const next = new URLSearchParams(window.location.search);
+      next.set("v", "2");
+      next.set("lang", lang);
+      next.set("translation", translation);
+      history.replaceState(null, "", `?${next.toString()}`);
+      updateContents(currentShape);
+    });
+
+    document.querySelectorAll("[data-shape]").forEach((btn) => {
+      btn.addEventListener("click", () => updateContents(btn.dataset.shape));
+    });
+
+    versionBtn.addEventListener("click", () => {
+      version = version === "v1" ? "v2" : "v1";
+      const next = new URLSearchParams(window.location.search);
+      if (version === "v2") next.set("v", "2");
+      else next.delete("v");
+      const qs = next.toString();
+      history.replaceState(null, "", qs ? `?${qs}` : window.location.pathname);
+      updateContents(currentShape);
+    });
 
     updateContents("16x9");
   </script>
