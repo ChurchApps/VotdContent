@@ -26,7 +26,11 @@ const DEFAULT_VERSE = {
 const RESERVED_KEYS = new Set(["style", "x", "y", "width", "height"]);
 const MANAGED_CSS_KEYS = new Set([
   "font-family", "font-weight", "text-align", "vertical-align", "color", "background",
-  "border", "text-shadow", "padding", "line-height", "letter-spacing", "text-transform",
+  "border", "border-radius", "text-shadow", "padding", "line-height", "letter-spacing", "text-transform",
+]);
+const TAG_MANAGED_CSS_KEYS = new Set([
+  "font-family", "font-weight", "font-size", "color", "background", "background-color",
+  "text-shadow", "letter-spacing", "text-transform",
 ]);
 
 let customFonts = [];
@@ -223,6 +227,12 @@ function applyTextTransform(str, transform) {
   return str;
 }
 
+function parsePadding(raw) {
+  const v = String(raw || "").trim().split(/\s+/).filter(Boolean).map((s) => (s.endsWith("%") ? parseFloat(s) / 100 : parseFloat(s)) || 0);
+  const [t = 0, r = t, b = t, l = r] = v;
+  return { top: t, right: r, bottom: b, left: l };
+}
+
 function computeTagHitsForPart(ctx, html, targetKey, baseObj, aspectObj, defaultBox) {
   if (!html || !/<[a-zA-Z]/.test(html)) return [];
 
@@ -251,7 +261,7 @@ function computeTagHitsForPart(ctx, html, targetKey, baseObj, aspectObj, default
     valign: css["vertical-align"] || "center",
     lineHeight: parseFloat(css["line-height"]) || 1.35,
     textTransform: css["text-transform"] || "",
-    padding: padRaw ? (padRaw.endsWith("%") ? parseFloat(padRaw) / 100 : parseFloat(padRaw)) : 0,
+    padding: parsePadding(padRaw),
     tags,
   };
 
@@ -291,6 +301,7 @@ function computeTagHitsForPart(ctx, html, targetKey, baseObj, aspectObj, default
       weight: activeCss["font-weight"] || cfg.weight,
       fontStyle: activeCss["font-style"] ?? cfg.fontStyle,
       textTransform: activeCss["text-transform"] ?? cfg.textTransform,
+      lineHeight: activeCss["line-height"] !== undefined ? parseFloat(activeCss["line-height"]) : null,
       sizeScale,
     };
     const activeTag = stack.length ? stack[stack.length - 1] : null;
@@ -315,9 +326,13 @@ function computeTagHitsForPart(ctx, html, targetKey, baseObj, aspectObj, default
   const w = canvas.width;
   const h = canvas.height;
   const bx = cfg.x * w, by = cfg.y * h, bw = cfg.width * w, bh = cfg.height * h;
-  const pad = (cfg.padding || 0) * Math.min(w, h);
-  const innerW = Math.max(10, bw - pad * 2);
-  const innerH = Math.max(10, bh - pad * 2);
+  const minDim = Math.min(w, h);
+  const padT = (cfg.padding?.top ?? cfg.padding ?? 0) * minDim;
+  const padR = (cfg.padding?.right ?? cfg.padding ?? 0) * minDim;
+  const padB = (cfg.padding?.bottom ?? cfg.padding ?? 0) * minDim;
+  const padL = (cfg.padding?.left ?? cfg.padding ?? 0) * minDim;
+  const innerW = Math.max(10, bw - padL - padR);
+  const innerH = Math.max(10, bh - padT - padB);
   const lineHeightRatio = cfg.lineHeight || 1.35;
 
   const fontFor = (t, baseSize) => {
@@ -327,9 +342,12 @@ function computeTagHitsForPart(ctx, html, targetKey, baseObj, aspectObj, default
   };
 
   ctx.save();
-  const layout = (baseSize) => {
+  const layout = (baseSize, force = false) => {
     const lines = [];
-    let cur = [], curW = 0, curMaxS = baseSize;
+    let cur = [], curW = 0, curMaxS = baseSize, curLh = null;
+    const flushLine = () => {
+      lines.push({ items: cur, width: curW, height: curMaxS * (curLh ?? lineHeightRatio), maxSize: curMaxS });
+    };
     const trimIndent = (amount, flexOnly = false) => {
       let rem = amount;
       for (const it of cur) {
@@ -342,10 +360,11 @@ function computeTagHitsForPart(ctx, html, targetKey, baseObj, aspectObj, default
     };
     for (const tok of tokens) {
       if (tok.br) {
-        lines.push({ items: cur, width: curW, height: curMaxS * lineHeightRatio, maxSize: curMaxS });
+        flushLine();
         cur = [];
         curW = 0;
         curMaxS = baseSize;
+        curLh = null;
         continue;
       }
       if (tok.indent) {
@@ -371,7 +390,7 @@ function computeTagHitsForPart(ctx, html, targetKey, baseObj, aspectObj, default
       const ww = ctx.measureText(tok.word).width;
       const spaceW = cur.length && !cur[cur.length - 1].tok.indent ? ctx.measureText(" ").width : 0;
       const tokS = baseSize * tok.cfg.sizeScale;
-      if (ww > innerW) return null;
+      if (!force && ww > innerW) return null;
       if (cur.length && curW + spaceW + ww > innerW) {
         const indentW = cur.reduce((acc, it) => acc + (it.tok.indent ? it.w : 0), 0);
         const overflow = curW + spaceW + ww - innerW;
@@ -380,44 +399,47 @@ function computeTagHitsForPart(ctx, html, targetKey, baseObj, aspectObj, default
           cur.push({ tok, w: ww, space: spaceW });
           curW += spaceW + ww;
           curMaxS = Math.max(curMaxS, tokS);
+          if (tok.cfg.lineHeight !== null && !Number.isNaN(tok.cfg.lineHeight)) curLh = tok.cfg.lineHeight;
         } else {
-          lines.push({ items: cur, width: curW, height: curMaxS * lineHeightRatio, maxSize: curMaxS });
+          flushLine();
           cur = [{ tok, w: ww, space: 0 }];
           curW = ww;
           curMaxS = tokS;
+          curLh = tok.cfg.lineHeight !== null && !Number.isNaN(tok.cfg.lineHeight) ? tok.cfg.lineHeight : null;
         }
       } else {
         cur.push({ tok, w: ww, space: spaceW });
         curW += spaceW + ww;
         curMaxS = Math.max(curMaxS, tokS);
+        if (tok.cfg.lineHeight !== null && !Number.isNaN(tok.cfg.lineHeight)) curLh = tok.cfg.lineHeight;
       }
     }
-    if (cur.length) lines.push({ items: cur, width: curW, height: curMaxS * lineHeightRatio, maxSize: curMaxS });
+    if (cur.length) flushLine();
     const totalH = lines.reduce((acc, l) => acc + l.height, 0);
-    return totalH <= innerH ? { lines, totalH } : null;
+    return force || totalH <= innerH ? { lines, totalH } : null;
   };
 
-  const minSize = Math.round(Math.min(w, h) * 0.02);
-  let lo = minSize, hi = Math.round(innerH), bestSize = lo, best = null;
+  const minSize = 4;
+  let lo = minSize, hi = Math.min(Math.max(w, h) * 2, Math.round(innerH / Math.min(1, lineHeightRatio))), bestSize = lo, best = null;
   while (lo <= hi) {
     const mid = (lo + hi) >> 1;
     const res = layout(mid);
     if (res) { bestSize = mid; best = res; lo = mid + 1; }
     else hi = mid - 1;
   }
-  if (!best) best = layout(minSize) || { lines: [], totalH: 0 };
+  if (!best) best = layout(minSize, true);
   ctx.restore();
 
   const hits = [];
   const align = cfg.align || "center";
   let y = cfg.valign === "top"
-    ? by + pad
+    ? by + padT
     : cfg.valign === "bottom"
-      ? by + bh - pad - best.totalH
-      : by + pad + (innerH - best.totalH) / 2;
+      ? by + bh - padB - best.totalH
+      : by + padT + (innerH - best.totalH) / 2;
 
   for (const line of best.lines) {
-    let x = align === "left" ? bx + pad : align === "right" ? bx + bw - pad - line.width : bx + (bw - line.width) / 2;
+    let x = align === "left" ? bx + padL : align === "right" ? bx + bw - padR - line.width : bx + padL + (innerW - line.width) / 2;
     const baseline = y + line.maxSize * 0.85;
     for (const item of line.items) {
       x += item.space;
@@ -479,6 +501,7 @@ function syncPanels() {
   $("sAlign").closest(".field").hidden = isTag;
   $("sValign").closest(".field").hidden = isTag;
   $("sBorderW").closest(".field").hidden = isTag;
+  $("sRadius").closest(".field").hidden = isTag;
   $("sPadding").closest(".field").hidden = isTag;
   $("sLine").closest(".field").hidden = isTag;
   $("sScale").closest(".field").hidden = !isTag;
@@ -509,14 +532,18 @@ function syncPanels() {
   $("sBorderW").value = bd.width;
   $("sBorder").value = bd.hex;
   $("sBorderA").value = bd.alpha;
+  $("sRadius").value = round(parseFloat(css["border-radius"]) || 0);
 
   const sh = parseColor(css["text-shadow"], "#000000", 0.45);
   $("sShadow").value = sh.hex;
   $("sShadowA").value = sh.alpha;
-  const padRaw = css["padding"];
-  $("sPadding").value = padRaw
-    ? (padRaw.endsWith("%") ? parseFloat(padRaw) / 100 : parseFloat(padRaw))
-    : (isVerse ? 0.02 : 0.015);
+  const padRaw = css["padding"] || "";
+  const isMultiPad = /\s/.test(padRaw.trim());
+  $("sPadding").value = isMultiPad
+    ? ""
+    : padRaw
+      ? (padRaw.endsWith("%") ? parseFloat(padRaw) / 100 : parseFloat(padRaw))
+      : (isVerse ? 0.02 : 0.015);
   const lh = round(parseFloat(css["line-height"]) || (isVerse ? 1.38 : 1.2));
   $("sLine").value = lh;
   $("sLineVal").textContent = lh;
@@ -533,8 +560,9 @@ function syncPanels() {
   }
 
   const extraSource = isTag ? tagCss : css;
+  const managedKeys = isTag ? TAG_MANAGED_CSS_KEYS : MANAGED_CSS_KEYS;
   const extra = Object.entries(extraSource)
-    .filter(([k]) => !MANAGED_CSS_KEYS.has(k) && !(isTag && k === "font-size"))
+    .filter(([k]) => !managedKeys.has(k) || (!isTag && k === "padding" && isMultiPad))
     .map(([k, v]) => `${k}: ${v}`)
     .join("; ");
   $("sCustom").value = extra;
@@ -551,8 +579,10 @@ function applyStyleInputs() {
   const color = formatColor($("sColor").value, +$("sColorA").value);
   const bg = formatColor($("sBg").value, +$("sBgA").value);
   const border = formatBorder($("sBorderW").value, $("sBorder").value, +$("sBorderA").value);
+  const radius = Math.max(0, round(+$("sRadius").value || 0));
   const shadow = formatColor($("sShadow").value, +$("sShadowA").value);
-  const pad = +$("sPadding").value || 0;
+  const padVal = $("sPadding").value.trim();
+  const pad = padVal !== "" ? (+padVal || 0) : null;
   const lh = round(+$("sLine").value || (isVerse ? 1.38 : 1.2));
   $("sLineVal").textContent = lh;
   const ls = round(+$("sLetter").value || 0);
@@ -618,6 +648,7 @@ function applyStyleInputs() {
     const baseBg = formatColor(baseBgCol.hex, baseBgCol.alpha);
     const baseBd = parseBorder(baseCss["border"]);
     const baseBorder = formatBorder(baseBd.width, baseBd.hex, baseBd.alpha);
+    const baseRadius = Math.max(0, round(parseFloat(baseCss["border-radius"]) || 0));
     const baseSh = parseColor(baseCss["text-shadow"], "#000000", 0.45);
     const baseShadow = formatColor(baseSh.hex, baseSh.alpha) || "none";
     const basePadRaw = baseCss["padding"];
@@ -633,8 +664,9 @@ function applyStyleInputs() {
     if (color && color !== baseColor) parts.push(`color: ${color}`);
     if (bg !== baseBg) parts.push(`background: ${bg || "none"}`);
     if (border !== baseBorder) parts.push(`border: ${border || "none"}`);
+    if (radius !== baseRadius) parts.push(`border-radius: ${radius}px`);
     if ((shadow || "none") !== baseShadow) parts.push(`text-shadow: ${shadow || "none"}`);
-    if (round(pad) !== basePad) parts.push(`padding: ${round(pad * 100)}%`);
+    if (pad !== null && round(pad) !== basePad) parts.push(`padding: ${round(pad * 100)}%`);
     if (lh !== baseLh) parts.push(`line-height: ${lh}`);
     if (ls !== baseLs) parts.push(`letter-spacing: ${ls}px`);
     if (upper !== baseUpper) parts.push(`text-transform: ${upper ? "uppercase" : "none"}`);
@@ -652,6 +684,7 @@ function applyStyleInputs() {
   if (color) parts.push(`color: ${color}`);
   if (bg) parts.push(`background: ${bg}`);
   if (border) parts.push(`border: ${border}`);
+  if (radius) parts.push(`border-radius: ${radius}px`);
   parts.push(`text-shadow: ${shadow || "none"}`);
   if (pad) parts.push(`padding: ${round(pad * 100)}%`);
   if (lh) parts.push(`line-height: ${lh}`);
@@ -1010,7 +1043,7 @@ $("resetCropBtn").onclick = () => {
 for (const id of ["sFont", "sWeight", "sAlign", "sValign", "sUpper"]) {
   $(id).onchange = () => { applyStyleInputs(); scheduleDraw(); };
 }
-for (const id of ["sScale", "sLine", "sLetter", "sColor", "sColorA", "sBg", "sBgA", "sBorderW", "sBorder", "sBorderA", "sShadow", "sShadowA", "sPadding", "sCustom"]) {
+for (const id of ["sScale", "sLine", "sLetter", "sColor", "sColorA", "sBg", "sBgA", "sBorderW", "sBorder", "sBorderA", "sRadius", "sShadow", "sShadowA", "sPadding", "sCustom"]) {
   $(id).oninput = () => { applyStyleInputs(); scheduleDraw(); };
 }
 

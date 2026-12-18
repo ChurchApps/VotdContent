@@ -34,7 +34,7 @@
           </a>
         </div>
         <div class="col-6 col-lg-9-5 text-end d-flex justify-content-end align-items-center gap-2">
-          <select id="v2Translation" class="form-select d-none" style="width:82px;"></select>
+          <select id="v2Translation" class="form-select d-none" style="width:85px;"></select>
           <button id="versionToggle" type="button" class="btn btn-outline-secondary">v1</button>
           <a href="api.html" class="btn btn-outline-secondary">API</a>
           <a href="index.html" class="btn btn-outline-primary">Today's Verse</a>
@@ -145,7 +145,7 @@
         ? `./index.html?day=${verse.day}&${qs}`
         : `./index.html?day=${verse.day}`;
       const media = version === "v2"
-        ? `<canvas class="img-fluid rounded w-100 v2-thumb" data-day="${verse.day}" style="aspect-ratio:${shape.replace("x", "/")};background:#18181b;"></canvas>`
+        ? `<canvas class="img-fluid rounded w-100 d-block v2-thumb" data-day="${verse.day}" style="aspect-ratio:${shape.replace("x", "/")};background:#18181b;"></canvas>`
         : `<img src="v1/${verse.day}/thumbs/${shape}.jpg" loading="lazy" class="img-fluid rounded" alt="${verse.reference}" />`;
       return `
         <div class="${colSize} mb-4">

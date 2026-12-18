@@ -171,6 +171,12 @@ function parseCss(css) {
 
 const RESERVED_KEYS = new Set(["style", "x", "y", "width", "height"]);
 
+function parsePadding(raw) {
+  const v = String(raw || "").trim().split(/\s+/).filter(Boolean).map((s) => (s.endsWith("%") ? parseFloat(s) / 100 : parseFloat(s)) || 0);
+  const [t = 0, r = t, b = t, l = r] = v;
+  return { top: t, right: r, bottom: b, left: l };
+}
+
 function mergeTextCfg(defaults, base = {}, aspect = {}) {
   const css = { ...parseCss(defaults.style), ...parseCss(base.style), ...parseCss(aspect.style) };
   const pad = css["padding"];
@@ -198,9 +204,10 @@ function mergeTextCfg(defaults, base = {}, aspect = {}) {
     letterSpacing: css["letter-spacing"] || "0px",
     background: css["background"] || css["background-color"] || "",
     border: css["border"] || "",
+    borderRadius: css["border-radius"] || "",
     textShadow: css["text-shadow"] || "",
     opacity: css["opacity"] !== undefined ? parseFloat(css["opacity"]) : undefined,
-    padding: pad ? (pad.endsWith("%") ? parseFloat(pad) / 100 : parseFloat(pad)) : 0,
+    padding: parsePadding(pad),
     tags,
   };
 }
@@ -267,6 +274,7 @@ function parseRichTokens(html, baseCfg) {
       textTransform: activeCss["text-transform"] ?? baseCfg.textTransform,
       textShadow: activeCss["text-shadow"] ?? baseCfg.textShadow,
       letterSpacing: activeCss["letter-spacing"] ?? baseCfg.letterSpacing,
+      lineHeight: activeCss["line-height"] !== undefined ? parseFloat(activeCss["line-height"]) : null,
       sizeScale,
     };
 
@@ -298,11 +306,25 @@ function scaleLetterSpacing(ls, w, h) {
 
 function drawBoxDecoration(ctx, cfg, w, h) {
   const bx = cfg.x * w, by = cfg.y * h, bw = cfg.width * w, bh = cfg.height * h;
+  const brRaw = String(cfg.borderRadius || "").trim();
+  let r = 0;
+  if (brRaw && brRaw !== "0" && brRaw !== "0px") {
+    r = brRaw.endsWith("%")
+      ? (parseFloat(brRaw) / 100) * Math.min(bw, bh)
+      : (parseFloat(brRaw) || 0) * (Math.min(w, h) / 1080);
+    r = Math.max(0, Math.min(r, bw / 2, bh / 2));
+  }
+  const traceRect = () => {
+    ctx.beginPath();
+    if (r > 0 && typeof ctx.roundRect === "function") ctx.roundRect(bx, by, bw, bh, r);
+    else ctx.rect(bx, by, bw, bh);
+  };
   if (cfg.background && cfg.background !== "none" && cfg.background !== "transparent") {
     ctx.save();
     if (typeof cfg.opacity === "number" && !Number.isNaN(cfg.opacity)) ctx.globalAlpha = cfg.opacity;
     ctx.fillStyle = cfg.background;
-    ctx.fillRect(bx, by, bw, bh);
+    traceRect();
+    ctx.fill();
     ctx.restore();
   }
   if (cfg.border && cfg.border !== "none") {
@@ -316,7 +338,8 @@ function drawBoxDecoration(ctx, cfg, w, h) {
       ctx.lineWidth = width * (Math.min(w, h) / 1080);
       if (/\bdashed\b/i.test(cfg.border)) ctx.setLineDash([ctx.lineWidth * 3, ctx.lineWidth * 2]);
       else if (/\bdotted\b/i.test(cfg.border)) ctx.setLineDash([ctx.lineWidth, ctx.lineWidth * 1.5]);
-      ctx.strokeRect(bx, by, bw, bh);
+      traceRect();
+      ctx.stroke();
       ctx.restore();
     }
   }
@@ -328,9 +351,13 @@ function drawRichTextBox(ctx, html, cfg, w, h) {
   if (!tokens.length) return;
 
   const bx = cfg.x * w, by = cfg.y * h, bw = cfg.width * w, bh = cfg.height * h;
-  const pad = (cfg.padding || 0) * Math.min(w, h);
-  const innerW = Math.max(10, bw - pad * 2);
-  const innerH = Math.max(10, bh - pad * 2);
+  const minDim = Math.min(w, h);
+  const padT = (cfg.padding?.top ?? cfg.padding ?? 0) * minDim;
+  const padR = (cfg.padding?.right ?? cfg.padding ?? 0) * minDim;
+  const padB = (cfg.padding?.bottom ?? cfg.padding ?? 0) * minDim;
+  const padL = (cfg.padding?.left ?? cfg.padding ?? 0) * minDim;
+  const innerW = Math.max(10, bw - padL - padR);
+  const innerH = Math.max(10, bh - padT - padB);
 
   const fontFor = (t, baseSize) => {
     const s = Math.round(baseSize * t.cfg.sizeScale);
@@ -340,9 +367,12 @@ function drawRichTextBox(ctx, html, cfg, w, h) {
 
   const lineHeightRatio = cfg.lineHeight || 1.35;
 
-  const layout = (baseSize) => {
+  const layout = (baseSize, force = false) => {
     const lines = [];
-    let cur = [], curW = 0, curMaxS = baseSize;
+    let cur = [], curW = 0, curMaxS = baseSize, curLh = null;
+    const flushLine = () => {
+      lines.push({ items: cur, width: curW, height: curMaxS * (curLh ?? lineHeightRatio), maxSize: curMaxS });
+    };
     const trimIndent = (amount, flexOnly = false) => {
       let rem = amount;
       for (const it of cur) {
@@ -355,10 +385,11 @@ function drawRichTextBox(ctx, html, cfg, w, h) {
     };
     for (const tok of tokens) {
       if (tok.br) {
-        lines.push({ items: cur, width: curW, height: curMaxS * lineHeightRatio, maxSize: curMaxS });
+        flushLine();
         cur = [];
         curW = 0;
         curMaxS = baseSize;
+        curLh = null;
         continue;
       }
       if (tok.indent) {
@@ -385,7 +416,7 @@ function drawRichTextBox(ctx, html, cfg, w, h) {
       const ww = ctx.measureText(tok.word).width;
       const spaceW = cur.length && !cur[cur.length - 1].tok.indent ? ctx.measureText(" ").width : 0;
       const tokS = baseSize * tok.cfg.sizeScale;
-      if (ww > innerW) return null;
+      if (!force && ww > innerW) return null;
       if (cur.length && curW + spaceW + ww > innerW) {
         const indentW = cur.reduce((acc, it) => acc + (it.tok.indent ? it.w : 0), 0);
         const overflow = curW + spaceW + ww - innerW;
@@ -394,46 +425,49 @@ function drawRichTextBox(ctx, html, cfg, w, h) {
           cur.push({ tok, w: ww, space: spaceW });
           curW += spaceW + ww;
           curMaxS = Math.max(curMaxS, tokS);
+          if (tok.cfg.lineHeight !== null && !Number.isNaN(tok.cfg.lineHeight)) curLh = tok.cfg.lineHeight;
         } else {
-          lines.push({ items: cur, width: curW, height: curMaxS * lineHeightRatio, maxSize: curMaxS });
+          flushLine();
           cur = [{ tok, w: ww, space: 0 }];
           curW = ww;
           curMaxS = tokS;
+          curLh = tok.cfg.lineHeight !== null && !Number.isNaN(tok.cfg.lineHeight) ? tok.cfg.lineHeight : null;
         }
       } else {
         cur.push({ tok, w: ww, space: spaceW });
         curW += spaceW + ww;
         curMaxS = Math.max(curMaxS, tokS);
+        if (tok.cfg.lineHeight !== null && !Number.isNaN(tok.cfg.lineHeight)) curLh = tok.cfg.lineHeight;
       }
     }
-    if (cur.length) lines.push({ items: cur, width: curW, height: curMaxS * lineHeightRatio, maxSize: curMaxS });
+    if (cur.length) flushLine();
     const totalH = lines.reduce((acc, l) => acc + l.height, 0);
-    return totalH <= innerH ? { lines, totalH } : null;
+    return force || totalH <= innerH ? { lines, totalH } : null;
   };
 
-  const minSize = Math.round(Math.min(w, h) * 0.02);
-  let lo = minSize, hi = Math.round(innerH), bestSize = lo, best = null;
+  const minSize = 4;
+  let lo = minSize, hi = Math.min(Math.max(w, h) * 2, Math.round(innerH / Math.min(1, lineHeightRatio))), bestSize = lo, best = null;
   while (lo <= hi) {
     const mid = (lo + hi) >> 1;
     const res = layout(mid);
     if (res) { bestSize = mid; best = res; lo = mid + 1; }
     else hi = mid - 1;
   }
-  if (!best) best = layout(minSize) || { lines: [], totalH: 0 };
+  if (!best) best = layout(minSize, true);
 
   const align = cfg.align || "center";
   let y = cfg.valign === "top"
-    ? by + pad
+    ? by + padT
     : cfg.valign === "bottom"
-      ? by + bh - pad - best.totalH
-      : by + pad + (innerH - best.totalH) / 2;
+      ? by + bh - padB - best.totalH
+      : by + padT + (innerH - best.totalH) / 2;
 
   ctx.save();
   if (typeof cfg.opacity === "number" && !Number.isNaN(cfg.opacity)) ctx.globalAlpha = cfg.opacity;
   ctx.textAlign = "left";
 
   for (const line of best.lines) {
-    let x = align === "left" ? bx + pad : align === "right" ? bx + bw - pad - line.width : bx + (bw - line.width) / 2;
+    let x = align === "left" ? bx + padL : align === "right" ? bx + bw - padR - line.width : bx + padL + (innerW - line.width) / 2;
     const baseline = y + line.maxSize * 0.85;
 
     for (const item of line.items) {
@@ -496,9 +530,13 @@ function drawTextBox(ctx, text, cfg, w, h) {
   const by = cfg.y * h;
   const bw = cfg.width * w;
   const bh = cfg.height * h;
-  const pad = (cfg.padding || 0) * Math.min(w, h);
-  const innerW = Math.max(10, bw - pad * 2);
-  const innerH = Math.max(10, bh - pad * 2);
+  const minDim = Math.min(w, h);
+  const padT = (cfg.padding?.top ?? cfg.padding ?? 0) * minDim;
+  const padR = (cfg.padding?.right ?? cfg.padding ?? 0) * minDim;
+  const padB = (cfg.padding?.bottom ?? cfg.padding ?? 0) * minDim;
+  const padL = (cfg.padding?.left ?? cfg.padding ?? 0) * minDim;
+  const innerW = Math.max(10, bw - padL - padR);
+  const innerH = Math.max(10, bh - padT - padB);
 
   drawBoxDecoration(ctx, cfg, w, h);
   if (!text || !text.trim()) return;
@@ -514,9 +552,9 @@ function drawTextBox(ctx, text, cfg, w, h) {
   const makeFont = (s) => `${fontStyle}${cfg.weight || 600} ${s}px ${quotedFont}`;
 
   const lineHeightRatio = cfg.lineHeight || 1.35;
-  const minSize = Math.round(Math.min(w, h) * 0.02);
+  const minSize = 4;
   let lo = minSize;
-  let hi = Math.round(innerH);
+  let hi = Math.min(Math.max(w, h) * 2, Math.round(innerH / Math.min(1, lineHeightRatio)));
   let size = lo;
   let lines = [];
 
@@ -551,12 +589,12 @@ function drawTextBox(ctx, text, cfg, w, h) {
   const lineH = size * lineHeightRatio;
   const totalH = lines.length * lineH;
   const align = cfg.align || "center";
-  const tx = align === "left" ? bx + pad : align === "right" ? bx + bw - pad : bx + bw / 2;
+  const tx = align === "left" ? bx + padL : align === "right" ? bx + bw - padR : bx + padL + innerW / 2;
   let ty = (cfg.valign === "top"
-    ? by + pad
+    ? by + padT
     : cfg.valign === "bottom"
-      ? by + bh - pad - totalH
-      : by + pad + (innerH - totalH) / 2) + size * 0.82;
+      ? by + bh - padB - totalH
+      : by + padT + (innerH - totalH) / 2) + size * 0.82;
 
   ctx.save();
   if (typeof cfg.opacity === "number" && !Number.isNaN(cfg.opacity)) ctx.globalAlpha = cfg.opacity;

@@ -1,10 +1,10 @@
 {
   "style": "",
-  "verse": { "style": "font-family: Leorio; font-weight: 400; text-align: center; color: #111827; line-height: 1.32; text-shadow: none; padding: 2%;", "em": "font-family: Arkipelago-MxRJ; font-size: 1.55em; color: #000000;" },
-  "reference": { "style": "font-family: Leorio; font-weight: 500; text-align: center; color: #ffffff; background: #111827; text-transform: uppercase; text-shadow: none; padding: 1%;" },
+  "box": { "style": "font-family: Leorio; font-weight: 400; text-align: center; color: #ffffff; text-shadow: rgba(0, 0, 0, 0.71); padding: 2%; line-height: 1.12;", "em": "font-family: Radicalis; font-size: 2.95em;" },
+  "reference": { "style": "font-family: Teen; font-weight: 700; text-align: center; color: #000000; background: #ffffff; text-shadow: none; padding: 1%; line-height: 1.2; text-transform: uppercase;" },
   "aspects": {
-    "16x9": { "crop": { "x": 0.5, "y": 0.38, "zoom": 1 }, "verse": { "x": 0.08, "y": 0.05, "width": 0.84, "height": 0.32 }, "reference": { "x": 0.34, "y": 0.86, "width": 0.32, "height": 0.075 } },
-    "9x16": { "crop": { "x": 0.5, "y": 0.5, "zoom": 1 }, "verse": { "x": 0.08, "y": 0.06, "width": 0.84, "height": 0.22 }, "reference": { "x": 0.24, "y": 0.88, "width": 0.52, "height": 0.045 } },
-    "1x1": { "crop": { "x": 0.5, "y": 0.4, "zoom": 1 }, "verse": { "x": 0.08, "y": 0.05, "width": 0.84, "height": 0.26 }, "reference": { "x": 0.28, "y": 0.88, "width": 0.44, "height": 0.06 } }
+    "16x9": { "crop": { "x": 0.5, "y": 0.501, "zoom": 1 }, "reference": { "x": 0.813, "y": 0.936, "width": 0.179, "height": 0.053 }, "box": { "x": 0.028, "y": 0.051, "width": 0.818, "height": 0.949 } },
+    "9x16": { "crop": { "x": 0.452, "y": 0.5, "zoom": 1 }, "reference": { "x": 0.298, "y": 0.942, "width": 0.391, "height": 0.037, "style": "padding: 0.5%;" }, "box": { "x": 0.011, "y": 0.029, "width": 0.973, "height": 0.912 } },
+    "1x1": { "crop": { "x": 0.5, "y": 0.51, "zoom": 1 }, "reference": { "x": 0.389, "y": 0.916, "width": 0.218, "height": 0.04, "style": "padding: 0.5%;" }, "box": { "x": 0.008, "y": 0.011, "width": 0.985, "height": 0.906 } }
   }
 }

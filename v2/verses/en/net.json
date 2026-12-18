@@ -4,7 +4,8 @@
   "verses": {
     "1": {
       "reference": "Matthew 5:6",
-      "text": "“Blessed are those who hunger and thirst for righteousness, for they will be satisfied."
+      "text": "“Blessed are those who hunger and thirst for righteousness, for they will be satisfied.",
+      "html": "Blessed are those who hunger and thirst for righteousness,<split/>for they will be satisfied."
     },
     "2": {
       "reference": "1 John 3:16",
@@ -14,40 +15,42 @@
     "3": {
       "reference": "Isaiah 40:29",
       "text": "He gives strength to those who are tired; to the ones who lack power, he gives renewed energy.",
-      "html": "He gives <strong>strength</strong> to those who are <strong>tired</strong>; to the ones who <strong>lack power</strong>, he gives renewed <strong>energy</strong>."
+      "html": "<h1>He gives <strong>strength</strong> </h1><br/>to those who are <strong>tired;</strong> <br/>to the ones who <strong>lack power,</strong> <br/><right/><h2>he gives renewed <strong>energy.</strong></h2><split/>"
     },
     "4": {
       "reference": "James 1:5",
-      "text": "But if anyone is deficient in wisdom, he should ask God, who gives to all generously and without reprimand, and it will be given to him."
+      "text": "But if anyone is deficient in wisdom, he should ask God, who gives to all generously and without reprimand, and it will be given to him.",
+      "html": "But if anyone is deficient in <em>wisdom </em><br/><indent/><indent/><indent/><indent/>he should ask <em>God</em> <br/>who gives to all generously and without reprimand, <br/><indent/><indent/>and it will be given to him."
     },
     "5": {
       "reference": "Luke 6:45",
-      "text": "The good person out of the good treasury of his heart produces good, and the evil person out of his evil treasury produces evil, for his mouth speaks from what fills his heart."
+      "text": "The good person out of the good treasury of his heart produces good, and the evil person out of his evil treasury produces evil, for his mouth speaks from what fills his heart.",
+      "html": "The good person out of the good treasury of his heart produces good, and the evil person out of his evil treasury produces evil, for his mouth speaks from what fills his heart.<split/>”"
     },
     "6": {
       "reference": "1 John 2:15-16",
       "text": "Do not love the world or the things in the world. If anyone loves the world, the love of the Father is not in him, because all that is in the world (the desire of the flesh and the desire of the eyes and the arrogance produced by material possessions) is not from the Father, but is from the world.",
-      "html": "Do not <strong>love</strong> the world or the things in the world. If anyone loves the world, the <strong>love</strong> of the <strong>Father</strong> is not in him, because all that is in the world (the desire of the flesh and the desire of the eyes and the arrogance produced by material possessions) is not from the <strong>Father</strong>, but is from the world."
+      "html": "Do not love the world or the things in the world. If anyone loves the world, the love of the Father is not in him, <split/>because all that is in the world (the desire of the flesh and the desire of the eyes and the arrogance produced by material possessions) is not from the Father, but is from the world."
     },
     "7": {
       "reference": "Psalm 34:8",
       "text": "Taste and see that the Lord is good. How blessed is the one who takes shelter in him.",
-      "html": "Taste and see that the Lord is <em>good</em>. How <em>blessed</em> is the one who takes shelter in him."
+      "html": "Taste and see that the <br/><em>Lord is good.</em><br/>How blessed is the one who takes <br/><em>shelter in him.</em>"
     },
     "8": {
       "reference": "2 Corinthians 1:4",
       "text": "who comforts us in all our troubles so that we may be able to comfort those experiencing any trouble with the comfort with which we ourselves are comforted by God.",
-      "html": "who comforts us in all our troubles so that we may be able to comfort those experiencing any trouble with the comfort with which we ourselves are comforted by <em>God</em>."
+      "html": "who comforts us in all our troubles so that we may be able to comfort those experiencing any trouble with the comfort with which we ourselves are comforted by <br/><em>God</em>."
     },
     "9": {
       "reference": "Ephesians 3:16",
       "text": "I pray that according to the wealth of his glory he will grant you to be strengthened with power through his Spirit in the inner person,",
-      "html": "I pray that according to the wealth of his <strong>glory</strong> he will grant you to be strengthened with <strong>power</strong> through his <strong>Spirit</strong> in the inner person,"
+      "html": "I pray<br/>that according to the wealth of his <strong>glory</strong> he will grant you to be strengthened with <strong>power</strong> through his <strong>Spirit</strong> in the inner person,"
     },
     "10": {
       "reference": "Psalm 121:2",
       "text": "My help comes from the Lord, the Creator of heaven and earth.",
-      "html": "My help comes from the <em>Lord</em>, the <em>Creator</em> of heaven and earth."
+      "html": "My help comes from the Lord, the Creator of heaven and earth.<split/>”"
     },
     "11": {
       "reference": "Matthew 6:33",
@@ -57,7 +60,7 @@
     "12": {
       "reference": "Mark 16:15",
       "text": "He said to them, “Go into all the world and preach the gospel to every creature.",
-      "html": "He said to them, “Go into all the <em>world</em> and preach the <em>gospel</em> to every creature."
+      "html": "He said to them,<split/>Go into all the world and preach the gospel to every creature.<split/>“"
     },
     "13": {
       "reference": "2 Timothy 3:16",

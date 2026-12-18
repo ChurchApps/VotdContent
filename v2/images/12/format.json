@@ -1,10 +1,12 @@
 {
   "style": "",
-  "verse": { "style": "font-family: Anton; font-weight: 400; text-align: left; color: #1c1917; text-transform: uppercase; line-height: 1.28; text-shadow: none; padding: 2%;", "em": "font-family: Arkipelago-MxRJ; font-size: 1.65em; text-transform: none; color: #7c2d12;" },
-  "reference": { "style": "font-family: Anton; font-weight: 400; text-align: center; color: #ffffff; background: #1c1917; text-transform: uppercase; text-shadow: none; padding: 1%;" },
+  "box": { "style": "font-family: Anton; font-weight: 400; text-align: left; color: #1c1917; text-shadow: none; padding: 2%; line-height: 1.28; text-transform: uppercase;", "em": "font-family: Arkipelago-MxRJ; font-size: 1.65em; color: #000000; text-transform: none;", "p": "font-family: Anton; font-size: 0.65em;" },
+  "box2": { "style": "font-family: Arkipelago-MxRJ; font-weight: 400; text-align: center; color: #1c1917; text-shadow: none; padding: 2%; line-height: 0.84;" },
+  "box3": { "style": "font-family: Leorio; font-weight: 400; text-align: left; color: rgba(255, 255, 255, 0.71); text-shadow: none; padding: 2%; line-height: 1.14; letter-spacing: -20px; text-transform: uppercase;" },
+  "reference": { "style": "font-family: Anton; font-weight: 400; text-align: center; color: #ffffff; background: #8b7e88; text-shadow: none; padding: 3%; line-height: 1.2; text-transform: uppercase;" },
   "aspects": {
-    "16x9": { "crop": { "x": 0.5, "y": 0.5, "zoom": 1 }, "verse": { "x": 0.05, "y": 0.52, "width": 0.46, "height": 0.34 }, "reference": { "x": 0.05, "y": 0.88, "width": 0.24, "height": 0.07 } },
-    "9x16": { "crop": { "x": 0.6, "y": 0.5, "zoom": 1 }, "verse": { "x": 0.08, "y": 0.56, "width": 0.84, "height": 0.28, "style": "text-align: center; background: rgba(255, 255, 255, 0.82);" }, "reference": { "x": 0.24, "y": 0.87, "width": 0.52, "height": 0.045 } },
-    "1x1": { "crop": { "x": 0.55, "y": 0.5, "zoom": 1 }, "verse": { "x": 0.05, "y": 0.54, "width": 0.48, "height": 0.32 }, "reference": { "x": 0.05, "y": 0.88, "width": 0.32, "height": 0.06 } }
+    "16x9": { "crop": { "x": 0.5, "y": 0.5, "zoom": 1 }, "reference": { "x": 0, "y": 0.044, "width": 0.256, "height": 0.141 }, "box": { "x": 0.035, "y": 0.577, "width": 0.297, "height": 0.095 }, "box3": { "x": 0.756, "y": 0, "width": 0.244, "height": 0.882 }, "box2": { "x": 0.014, "y": 0.591, "width": 0.495, "height": 0.389 } },
+    "9x16": { "crop": { "x": 0.499, "y": 0.5, "zoom": 1 }, "reference": { "x": 0, "y": 0.035, "width": 0.384, "height": 0.055, "style": "padding: 2%;" }, "box": { "x": 0.029, "y": 0.652, "width": 0.738, "height": 0.06, "p": "font-size: 0.75em;" }, "box3": { "x": 0.411, "y": 0, "width": 0.589, "height": 0.717 }, "box2": { "x": 0, "y": 0.689, "width": 0.755, "height": 0.298, "style": "line-height: 1.14;" } },
+    "1x1": { "crop": { "x": 0.501, "y": 0.5, "zoom": 1 }, "reference": { "x": 0.02, "y": 0.023, "width": 0.239, "height": 0.065, "style": "padding: 1.5%;" }, "box": { "x": 0.038, "y": 0.552, "width": 0.48, "height": 0.078 }, "box3": { "x": 0.561, "y": 0, "width": 0.439, "height": 0.978 }, "box2": { "x": 0.003, "y": 0.585, "width": 0.549, "height": 0.413, "style": "line-height: 1.2;" } }
   }
 }
