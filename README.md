@@ -29,3 +29,23 @@ If you would like to contribute in any way, head over to our [Slack Channel](htt
 - Also upload the source file (.ai, .psd, etc) to a /source folder under the folder you created (/v1/27/source/day27.ai)
 
 *If the verse selection in the json file is not a good choice, you may choose another.  Search the file to make sure it's not already in use and then update the reference field in verses.json to state the new verse.*
+
+## Publish v2 to votd.org
+
+In GitHub Actions, select **Deploy votd.org v2** and run it on **main**.
+Leave the preview box checked for the first run. Review the S3 destination
+and file list, then rerun from **Run workflow** with the box unchecked to publish.
+
+The workflow reads the enabled CloudFront distribution for `votd.org` and
+requires a single S3 origin at the bucket root with no additional cache
+behaviors. It stops if the routing needs manual review. It syncs only `v2/`,
+never deletes objects, invalidates `/v2/*`, and checks the public metadata,
+a daily image and a Spanish verse file against the commit. GitHub Pages,
+the homepage and v1 are independent of this workflow.
+
+Provide the Actions secrets `AWS_ACCESS_KEY_ID` and `AWS_SECRET_ACCESS_KEY`
+through the repository or organization. The deployment identity needs
+`cloudfront:ListDistributions`, `s3:GetBucketLocation`, and `s3:ListBucket`
+for the preview. Publishing also needs `s3:PutObject` under the bucket's
+`v2/*` prefix and `cloudfront:CreateInvalidation` and
+`cloudfront:GetInvalidation` on the votd.org distribution.
